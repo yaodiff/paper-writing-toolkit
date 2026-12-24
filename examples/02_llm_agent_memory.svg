@@ -30,7 +30,7 @@
 <rect x="528.0" y="215.0" width="12.0" height="15.0" rx="2" fill="#1D4ED8" stroke="#475569" stroke-width="0.9"/>
 <rect x="542.0" y="215.0" width="12.0" height="15.0" rx="2" fill="#60A5FA" stroke="#475569" stroke-width="0.9"/>
 <rect x="342.0" y="244.0" width="224.0" height="28.0" rx="4" fill="#EEF4FE" stroke="#8DA9DC" stroke-width="1.0"/>
-<text x="454.0" y="263.0" font-size="13" text-anchor="middle" fill="#1E3A6D"><tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="70%">ij</tspan> = cos(<tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">i</tspan>, <tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">j</tspan>) · 𝟙[<tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="70%">ij</tspan> &gt; τ]</text>
+<text x="454.0" y="262.5" font-size="11.5" text-anchor="middle" fill="#1E3A6D"><tspan font-style="italic">w</tspan><tspan baseline-shift="sub" font-size="70%">ij</tspan> = cos(<tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">i</tspan>,<tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">j</tspan>)·𝟙[cos(<tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">i</tspan>,<tspan font-style="italic">e</tspan><tspan baseline-shift="sub" font-size="70%">j</tspan>) &gt; τ]</text>
 <line x1="584.0" y1="179.0" x2="628.0" y2="179.0" stroke="#6B3FA0" stroke-width="1.6" marker-end="url(#p)" data-connector="true"/>
 <text x="606.0" y="165.0" font-size="13.5" text-anchor="middle" font-style="italic" fill="#6B3FA0">Write</text>
 <rect x="626.0" y="62.0" width="456.0" height="228.0" rx="9" fill="#FFFFFF" stroke="#6B3FA0" stroke-width="1.8"/>
@@ -176,7 +176,7 @@
 <rect x="1014.0" y="594.0" width="184.0" height="52.0" rx="6" fill="#FBE2E2" stroke="#B33030" stroke-width="1.2"/>
 <text x="1106.0" y="614.0" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#B33030">× Conflict / Missing</text>
 <text x="1106.0" y="634.0" font-size="12.5" text-anchor="middle" fill="#7F1D1D">Refine query (t ≤ 3)</text>
-<path d="M1106 644 V672 H432 V664" fill="none" stroke="#B33030" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#r)" data-connector="true"/>
+<path d="M1106 646.5 V672 H432 V664" fill="none" stroke="#B33030" stroke-width="1.7" stroke-dasharray="6 4" marker-end="url(#r)" data-connector="true"/>
 <text x="780.0" y="687.0" font-size="12.8" text-anchor="middle" font-weight="bold" font-style="italic" fill="#B33030">Reflect &amp; Re-query if unsupported</text>
 <line x1="1214.0" y1="557.0" x2="1246.0" y2="557.0" stroke="#3A7C22" stroke-width="1.8" marker-end="url(#g)" data-connector="true"/>
 <rect x="1250.0" y="444.0" width="192.0" height="218.0" rx="8" fill="#E1F0D9" stroke="#3A7C22" stroke-width="1.7"/>

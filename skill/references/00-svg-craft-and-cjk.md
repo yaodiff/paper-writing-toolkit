@@ -39,13 +39,15 @@
 ## 3. PPTX 100% 原生可编辑保真规范
 
 1. **禁止依赖 `<clipPath>` 裁切越界元素**：PowerPoint DrawingML 无法直接复现 SVG `<clipPath>`。画缩略图、街景、电极剖面时，所有坐标必须严格位于矩形框内部。
-2. **变换与竖排文字**：`svg_to_pptx.py` 完整支持嵌套 `<g transform="translate(...) scale(...) rotate(...)">`。画竖排模块条时，标准写法为：
+2. **所有图标一律矢量绘制，严禁在 `<text>` 中使用 Emoji**：火焰（可训练）、雪花（冻结）、锁头、告警等小图标必须用原生 `<path>`/`<line>`/`<circle>` 绘制，禁止写 `🔥`/`❄`/`✅`/`❌` 等 Emoji（转 PPTX 后会丢失或变方框；`audit_svg.py` 已内置 Emoji 硬拦截）。
+3. **变换与竖排文字**：`svg_to_pptx.py` 完整支持嵌套 `<g transform="translate(...) scale(...) rotate(...)">`。画竖排模块条时，标准写法为：
    ```xml
    <rect x="X" y="Y" width="W" height="H" rx="5" .../>
    <text x="X + W/2 + fs*0.34" y="Y + H/2" font-size="fs" text-anchor="middle" transform="rotate(-90 X+W/2+fs*0.34 Y+H/2)">Self-Attn</text>
    ```
    该写法在浏览器渲染与 PPTX 中心旋转文本框中均严格居中。
-3. **文字颜色只写一处**：CSS class 的 `fill` 优先级高于同元素 `fill="..."` 属性；局部变色请用内联 `style="fill:..."` 或 `<tspan fill="...">`。
+4. **文字颜色只写一处**：CSS class 的 `fill` 优先级高于同元素 `fill="..."` 属性；局部变色请用内联 `style="fill:..."` 或 `<tspan fill="...">`。
+5. **高发逻辑自查四项**：交付前须逐项确认 ① 引线末端准确指到对应颜色/结构实体、箭头不悬空不穿框；② 重排/筛选前后总数与各色个数守恒；③ 时间轴/柱图工作量一致且像素比例与标注数字精确对平；④ 公式每一项在图上均有对应连线、无自引用条件。
 
 ## 4. 防遮挡与走线纪律
 

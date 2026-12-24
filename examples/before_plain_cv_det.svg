@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="310" viewBox="0 0 1120 310" font-family="'Noto Sans CJK SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 1 L9.5 5 L0 9 Z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="310" fill="#FFFFFF"/>
+  <!-- Top row: plain generic rounded boxes (typical product flowchart look) -->
+  <rect x="28" y="34" width="180" height="86" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+  <text x="118" y="72" font-size="22" font-weight="700" text-anchor="middle" fill="#334155">输入图像</text>
+  <text x="118" y="102" font-size="16" text-anchor="middle" fill="#64748B">切块并提取特征</text>
+
+  <line x1="208" y1="77" x2="254" y2="77" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="258" y="34" width="212" height="86" rx="10" fill="#EFF6FF" stroke="#93C5FD" stroke-width="2"/>
+  <text x="364" y="72" font-size="22" font-weight="700" text-anchor="middle" fill="#1E3A8A">三阶段骨干网络</text>
+  <text x="364" y="102" font-size="16" text-anchor="middle" fill="#475569">自注意力 + 特征提取</text>
+
+  <line x1="470" y1="77" x2="516" y2="77" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="520" y="34" width="212" height="86" rx="10" fill="#F0FDF4" stroke="#86EFAC" stroke-width="2"/>
+  <text x="626" y="72" font-size="22" font-weight="700" text-anchor="middle" fill="#166534">Token 路由模块</text>
+  <text x="626" y="102" font-size="16" text-anchor="middle" fill="#475569">打分筛选重要区域</text>
+
+  <line x1="732" y1="77" x2="778" y2="77" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="782" y="34" width="310" height="86" rx="10" fill="#F1F5F9" stroke="#94A3B8" stroke-width="2"/>
+  <text x="937" y="72" font-size="22" font-weight="700" text-anchor="middle" fill="#334155">检测头与预测结果</text>
+  <text x="937" y="102" font-size="16" text-anchor="middle" fill="#64748B">输出目标框 + 计算损失</text>
+
+  <!-- Bottom row: dual-path explanation as generic flat boxes -->
+  <line x1="626" y1="120" x2="626" y2="162" stroke="#64748B" stroke-width="2.2"/>
+  <line x1="364" y1="162" x2="880" y2="162" stroke="#64748B" stroke-width="2.2"/>
+  <line x1="364" y1="162" x2="364" y2="192" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr)"/>
+  <line x1="880" y1="162" x2="880" y2="192" stroke="#64748B" stroke-width="2.2" marker-end="url(#arr)"/>
+
+  <rect x="190" y="196" width="348" height="80" rx="10" fill="#FFF7ED" stroke="#FDBA74" stroke-width="2"/>
+  <text x="364" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#9A3412">保留分支：进入完整 FFN</text>
+  <text x="364" y="260" font-size="16" text-anchor="middle" fill="#64748B">重要 Token 做精细计算</text>
+
+  <rect x="706" y="196" width="348" height="80" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <text x="880" y="232" font-size="21" font-weight="700" text-anchor="middle" fill="#334155">跳过分支：进入轻量 Adapter</text>
+  <text x="880" y="260" font-size="16" text-anchor="middle" fill="#64748B">背景 Token 减少计算开销</text>
+</svg>

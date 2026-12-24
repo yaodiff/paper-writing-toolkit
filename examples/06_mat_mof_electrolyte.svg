@@ -1,306 +1,306 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1480" height="760" viewBox="0 0 1480 760" font-family="'Arial','Liberation Sans','Helvetica Neue',sans-serif"><defs><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 1 L9.5 5 L0 9 Z" fill="#2563EB"/></marker><marker id="r" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 1 L9.5 5 L0 9 Z" fill="#DC2626"/></marker><linearGradient id="liMetal" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#9CA3AF"/><stop offset="65%" stop-color="#CBD5E1"/><stop offset="100%" stop-color="#94A3B8"/></linearGradient><linearGradient id="arr1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#94B6CB"/><stop offset="100%" stop-color="#F2B980"/></linearGradient><linearGradient id="arr2" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#F2B980"/><stop offset="100%" stop-color="#E58B84"/></linearGradient><radialGradient id="liSphere" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#DBEAFE"/><stop offset="45%" stop-color="#3B82F6"/><stop offset="100%" stop-color="#1D4ED8"/></radialGradient><radialGradient id="anSphere" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#FECACA"/><stop offset="45%" stop-color="#EF4444"/><stop offset="100%" stop-color="#991B1B"/></radialGradient><radialGradient id="omsSphere" cx="35%" cy="30%" r="65%"><stop offset="0%" stop-color="#BBF7D0"/><stop offset="50%" stop-color="#22C55E"/><stop offset="100%" stop-color="#15803D"/></radialGradient></defs><rect x="0" y="0" width="1480" height="760" fill="#FFFFFF"/><g id="panel-a-conventional">
-<text x="20.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">a</text>
-<rect x="36.0" y="24.0" width="408.0" height="36.0" rx="4" fill="#B8D0DF" stroke="none" stroke-width="0"/>
-<text x="240.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#1B3A4B">Conventional liquid / disordered electrolyte</text>
-<rect x="36.0" y="84.0" width="408.0" height="424.0" fill="#EFF6FA" stroke="#94A3B8" stroke-width="1.2"/>
-<path d="M36 84 H82 L88 126 L122 146 L86 166 L92 222 L140 246 L90 268 L86 334 L130 366 L86 392 L90 458 L82 508 H36 Z" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
-<path d="M86 124 L126 146 L90 168" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5 3"/>
-<path d="M94 222 L144 246 L92 270" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5 3"/>
-<text x="162.0" y="118.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#991B1B">Li dendrite growth</text>
-<text x="162.0" y="134.0" font-size="12" text-anchor="middle" fill="#B45309">&amp; unstable SEI</text>
-<rect x="404.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
-<circle cx="420.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="420.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="432.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="326.0" cy="198.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
-<circle cx="337.3" cy="204.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="314.7" cy="204.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="326.0" cy="185.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="326.0" cy="198.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<path d="M308 198 Q234 186 154 238" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
-<circle cx="314.0" cy="328.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
-<circle cx="325.3" cy="334.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="302.7" cy="334.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="314.0" cy="315.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="314.0" cy="328.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<path d="M296 330 Q226 344 144 364" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
-<circle cx="252.0" cy="434.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
-<circle cx="263.3" cy="440.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="240.7" cy="440.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="252.0" cy="421.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
-<circle cx="252.0" cy="434.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<path d="M234 434 Q182 418 140 380" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
-<circle cx="184.0" cy="280.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<path d="M198 280 Q272 266 368 282" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#r)"/>
-<circle cx="194.0" cy="402.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<path d="M208 402 Q284 416 370 394" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#r)"/>
-<text x="270.0" y="478.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#991B1B">Free TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> drift → polarization (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.3)</text>
-<text x="58.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
-<rect x="36.0" y="524.0" width="408.0" height="120.0" rx="5" fill="#E3EEF4" stroke="#B8D0DF" stroke-width="1.2"/>
-<text x="52.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#1B3A4B">▪ Non-uniform Li<tspan baseline-shift="super" font-size="72%">+</tspan> flux &amp; tip dendrite growth</text>
-<text x="52.0" y="582.0" font-size="12.5" text-anchor="start" fill="#1B3A4B">▪ Mobile TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> anions build space-charge field</text>
-<text x="52.0" y="612.0" font-size="12.5" text-anchor="start" fill="#1B3A4B">▪ Continuous SEI cracking &amp; electrolyte loss</text>
+<text x="36.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">a</text>
+<rect x="52.0" y="24.0" width="400.0" height="36.0" rx="4" fill="#B8D0DF" stroke="none" stroke-width="0"/>
+<text x="252.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#1B3A4B">Conventional liquid / disordered electrolyte</text>
+<rect x="52.0" y="84.0" width="400.0" height="424.0" fill="#EFF6FA" stroke="#94A3B8" stroke-width="1.2"/>
+<path d="M52 84 H98 L104 126 L138 146 L102 166 L108 222 L156 246 L106 268 L102 334 L146 366 L102 392 L106 458 L98 508 H52 Z" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
+<path d="M102 124 L142 146 L106 168" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5 3"/>
+<path d="M110 222 L160 246 L108 270" fill="none" stroke="#D97706" stroke-width="2.2" stroke-dasharray="5 3"/>
+<text x="178.0" y="118.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#991B1B">Li dendrite growth</text>
+<text x="178.0" y="134.0" font-size="12" text-anchor="middle" fill="#B45309">&amp; unstable SEI</text>
+<rect x="412.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
+<circle cx="428.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="428.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="440.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="342.0" cy="198.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
+<circle cx="353.3" cy="204.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="330.7" cy="204.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="342.0" cy="185.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="342.0" cy="198.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<path d="M324 198 Q250 186 170 238" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<circle cx="330.0" cy="328.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
+<circle cx="341.3" cy="334.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="318.7" cy="334.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="330.0" cy="315.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="330.0" cy="328.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<path d="M312 330 Q242 344 160 364" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<circle cx="268.0" cy="434.0" r="14.5" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="0.9"/>
+<circle cx="279.3" cy="440.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="256.7" cy="440.5" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="268.0" cy="421.0" r="2.8" fill="#FFFFFF" stroke="#0284C7" stroke-width="0.8"/>
+<circle cx="268.0" cy="434.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<path d="M250 434 Q198 418 156 380" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<circle cx="200.0" cy="280.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<path d="M214 280 Q288 266 384 282" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<circle cx="210.0" cy="402.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<path d="M224 402 Q300 416 386 394" fill="none" stroke="#DC2626" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="286.0" y="478.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#991B1B">Free TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> drift → polarization (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.3)</text>
+<text x="74.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
+<rect x="52.0" y="524.0" width="400.0" height="120.0" rx="5" fill="#E3EEF4" stroke="#B8D0DF" stroke-width="1.2"/>
+<text x="68.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#1B3A4B">▪ Non-uniform Li<tspan baseline-shift="super" font-size="72%">+</tspan> flux &amp; tip dendrite growth</text>
+<text x="68.0" y="582.0" font-size="12.5" text-anchor="start" fill="#1B3A4B">▪ Mobile TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> anions build space-charge field</text>
+<text x="68.0" y="612.0" font-size="12.5" text-anchor="start" fill="#1B3A4B">▪ Continuous SEI cracking &amp; electrolyte loss</text>
 </g>
-<polygon points="454,277.96 500.08,277.96 500.08,266 526,289.0 500.08,312 500.08,300.04 454,300.04" fill="url(#arr1)" stroke="none"/>
-<text x="488.6" y="330.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Polymer /</text>
-<text x="488.6" y="346.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">inorganic</text>
-<text x="488.6" y="362.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">composite</text>
+<polygon points="460,277.96 506.08,277.96 506.08,266 532,289.0 506.08,312 506.08,300.04 460,300.04" fill="url(#arr1)" stroke="none"/>
+<text x="494.6" y="330.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Polymer /</text>
+<text x="494.6" y="346.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">inorganic</text>
+<text x="494.6" y="362.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">composite</text>
 <g id="panel-b-composite">
-<text x="520.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">b</text>
-<rect x="536.0" y="24.0" width="408.0" height="36.0" rx="4" fill="#FCDEBC" stroke="none" stroke-width="0"/>
-<text x="740.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Polymer / inorganic composite electrolyte</text>
-<rect x="536.0" y="84.0" width="408.0" height="424.0" fill="#FFF8EE" stroke="#D9A875" stroke-width="1.2"/>
-<path d="M536 84 H582 Q596 154 584 224 Q600 294 584 364 Q594 434 582 508 H536 Z" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
-<text x="558.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
-<rect x="904.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
-<circle cx="920.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="920.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="932.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<rect x="650.0" y="168.0" width="58.0" height="38.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
-<text x="679.0" y="191.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
-<rect x="766.0" y="210.0" width="62.0" height="42.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
-<text x="797.0" y="235.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
-<rect x="668.0" y="294.0" width="64.0" height="40.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
-<text x="700.0" y="318.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
-<rect x="794.0" y="362.0" width="54.0" height="42.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
-<text x="821.0" y="387.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
-<rect x="662.0" y="408.0" width="56.0" height="36.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
-<text x="690.0" y="430.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
-<text x="746.0" y="120.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Tortuous Li<tspan baseline-shift="super" font-size="72%">+</tspan> pathways around fillers</text>
-<circle cx="860.0" cy="176.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<path d="M848 176 Q780 144 732 206 T602 218" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
-<circle cx="860.0" cy="308.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<path d="M848 308 Q778 266 730 350 T602 354" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
-<circle cx="640.0" cy="256.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<path d="M654 256 Q740 278 868 268" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#r)"/>
-<circle cx="732.0" cy="392.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<path d="M746 392 Q810 430 870 428" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#r)"/>
-<text x="748.0" y="478.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#9A3412">Weak anion trapping (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.45)</text>
-<rect x="536.0" y="524.0" width="408.0" height="120.0" rx="5" fill="#FDECD8" stroke="#FCDEBC" stroke-width="1.2"/>
-<text x="552.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#7C3D0C">▪ Mechanical barrier moderates dendrite growth</text>
-<text x="552.0" y="582.0" font-size="12.5" text-anchor="start" fill="#7C3D0C">▪ Disordered fillers create tortuous ion paths</text>
-<text x="552.0" y="612.0" font-size="12.5" text-anchor="start" fill="#7C3D0C">▪ Lack of Lewis-acid sites limits t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> gain</text>
+<text x="526.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">b</text>
+<rect x="542.0" y="24.0" width="400.0" height="36.0" rx="4" fill="#FCDEBC" stroke="none" stroke-width="0"/>
+<text x="742.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Polymer / inorganic composite electrolyte</text>
+<rect x="542.0" y="84.0" width="400.0" height="424.0" fill="#FFF8EE" stroke="#D9A875" stroke-width="1.2"/>
+<path d="M542 84 H588 Q602 154 590 224 Q606 294 590 364 Q600 434 588 508 H542 Z" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
+<text x="564.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
+<rect x="902.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
+<circle cx="918.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="918.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="930.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<rect x="656.0" y="168.0" width="58.0" height="38.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
+<text x="685.0" y="191.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
+<rect x="772.0" y="210.0" width="62.0" height="42.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
+<text x="803.0" y="235.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
+<rect x="674.0" y="294.0" width="64.0" height="40.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
+<text x="706.0" y="318.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
+<rect x="800.0" y="362.0" width="54.0" height="42.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
+<text x="827.0" y="387.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
+<rect x="668.0" y="408.0" width="56.0" height="36.0" rx="8" fill="#F6C89F" stroke="#B45309" stroke-width="1.2"/>
+<text x="696.0" y="430.0" font-size="11" text-anchor="middle" fill="#7C3D0C">Filler</text>
+<text x="752.0" y="120.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#7C3D0C">Tortuous Li<tspan baseline-shift="super" font-size="72%">+</tspan> pathways around fillers</text>
+<circle cx="866.0" cy="176.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<path d="M854 176 Q786 144 738 206 T608 218" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<circle cx="866.0" cy="308.0" r="8.0" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<path d="M854 308 Q784 266 736 350 T608 354" fill="none" stroke="#2563EB" stroke-width="1.7" stroke-dasharray="5 3" marker-end="url(#b)"/>
+<circle cx="646.0" cy="256.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<path d="M660 256 Q746 278 874 268" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<circle cx="738.0" cy="392.0" r="8.5" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<path d="M752 392 Q816 430 876 428" fill="none" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#r)"/>
+<text x="754.0" y="478.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#9A3412">Weak anion trapping (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.45)</text>
+<rect x="542.0" y="524.0" width="400.0" height="120.0" rx="5" fill="#FDECD8" stroke="#FCDEBC" stroke-width="1.2"/>
+<text x="558.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#7C3D0C">▪ Mechanical barrier moderates dendrite growth</text>
+<text x="558.0" y="582.0" font-size="12.5" text-anchor="start" fill="#7C3D0C">▪ Disordered fillers create tortuous ion paths</text>
+<text x="558.0" y="612.0" font-size="12.5" text-anchor="start" fill="#7C3D0C">▪ Lack of Lewis-acid sites limits t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> gain</text>
 </g>
-<polygon points="954,277.96 1000.08,277.96 1000.08,266 1026,289.0 1000.08,312 1000.08,300.04 954,300.04" fill="url(#arr2)" stroke="none"/>
-<text x="988.6" y="330.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">Ordered MOF</text>
-<text x="988.6" y="346.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">+ open metal</text>
-<text x="988.6" y="362.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">sites (OMS)</text>
+<polygon points="950,277.96 996.08,277.96 996.08,266 1022,289.0 996.08,312 996.08,300.04 950,300.04" fill="url(#arr2)" stroke="none"/>
+<text x="984.6" y="330.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">Ordered MOF</text>
+<text x="984.6" y="346.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">+ open metal</text>
+<text x="984.6" y="362.0" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">sites (OMS)</text>
 <g id="panel-c-mof-ours">
-<text x="1020.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">c</text>
-<rect x="1036.0" y="24.0" width="408.0" height="36.0" rx="4" fill="#F5C0BC" stroke="none" stroke-width="0"/>
-<text x="1240.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">Ordered OMS-MOF solid electrolyte (Ours)</text>
-<rect x="1036.0" y="84.0" width="408.0" height="424.0" fill="#F3F8FC" stroke="#94A3B8" stroke-width="1.2"/>
-<rect x="1036.0" y="84.0" width="46.0" height="424.0" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
-<rect x="1082.0" y="84.0" width="7.0" height="424.0" fill="#BBF7D0" stroke="#16A34A" stroke-width="0.8"/>
-<text x="1059.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
-<rect x="1404.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
-<circle cx="1420.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<circle cx="1420.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
-<circle cx="1432.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
-<text x="1250.0" y="112.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1E3A8A">Straight 1D MOF channels · uniform Li plating</text>
-<line x1="1132.0" y1="150.0" x2="1368.0" y2="150.0" stroke="#4C1D95" stroke-width="1.4"/>
-<polygon points="1184.5,150.0 1178.8,160.0 1167.2,160.0 1161.5,150.0 1167.2,140.0 1178.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1173.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1266.5,150.0 1260.8,160.0 1249.2,160.0 1243.5,150.0 1249.2,140.0 1260.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1255.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1343.5,150.0 1337.8,160.0 1326.2,160.0 1320.5,150.0 1326.2,140.0 1337.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1332.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1132.0,136.5 1144.4,150.0 1132.0,163.5 1119.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1132.0" y1="136.5" x2="1135.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="163.5" x2="1135.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1119.6" y1="150.0" x2="1135.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1144.4" y1="150.0" x2="1135.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1214.0,136.5 1226.4,150.0 1214.0,163.5 1201.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1214.0" y1="136.5" x2="1217.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1214.0" y1="163.5" x2="1217.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1201.6" y1="150.0" x2="1217.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1226.4" y1="150.0" x2="1217.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1296.0,136.5 1308.4,150.0 1296.0,163.5 1283.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1296.0" y1="136.5" x2="1299.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1296.0" y1="163.5" x2="1299.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1283.6" y1="150.0" x2="1299.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1308.4" y1="150.0" x2="1299.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1368.0,136.5 1380.4,150.0 1368.0,163.5 1355.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1368.0" y1="136.5" x2="1371.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1368.0" y1="163.5" x2="1371.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1355.6" y1="150.0" x2="1371.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1380.4" y1="150.0" x2="1371.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="252.0" x2="1368.0" y2="252.0" stroke="#4C1D95" stroke-width="1.4"/>
-<polygon points="1184.5,252.0 1178.8,262.0 1167.2,262.0 1161.5,252.0 1167.2,242.0 1178.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1173.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1266.5,252.0 1260.8,262.0 1249.2,262.0 1243.5,252.0 1249.2,242.0 1260.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1255.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1343.5,252.0 1337.8,262.0 1326.2,262.0 1320.5,252.0 1326.2,242.0 1337.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1332.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1132.0,238.5 1144.4,252.0 1132.0,265.5 1119.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1132.0" y1="238.5" x2="1135.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="265.5" x2="1135.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1119.6" y1="252.0" x2="1135.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1144.4" y1="252.0" x2="1135.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1214.0,238.5 1226.4,252.0 1214.0,265.5 1201.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1214.0" y1="238.5" x2="1217.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1214.0" y1="265.5" x2="1217.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1201.6" y1="252.0" x2="1217.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1226.4" y1="252.0" x2="1217.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1296.0,238.5 1308.4,252.0 1296.0,265.5 1283.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1296.0" y1="238.5" x2="1299.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1296.0" y1="265.5" x2="1299.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1283.6" y1="252.0" x2="1299.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1308.4" y1="252.0" x2="1299.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1368.0,238.5 1380.4,252.0 1368.0,265.5 1355.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1368.0" y1="238.5" x2="1371.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1368.0" y1="265.5" x2="1371.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1355.6" y1="252.0" x2="1371.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1380.4" y1="252.0" x2="1371.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="354.0" x2="1368.0" y2="354.0" stroke="#4C1D95" stroke-width="1.4"/>
-<polygon points="1184.5,354.0 1178.8,364.0 1167.2,364.0 1161.5,354.0 1167.2,344.0 1178.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1173.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1266.5,354.0 1260.8,364.0 1249.2,364.0 1243.5,354.0 1249.2,344.0 1260.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1255.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1343.5,354.0 1337.8,364.0 1326.2,364.0 1320.5,354.0 1326.2,344.0 1337.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1332.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1132.0,340.5 1144.4,354.0 1132.0,367.5 1119.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1132.0" y1="340.5" x2="1135.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="367.5" x2="1135.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1119.6" y1="354.0" x2="1135.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1144.4" y1="354.0" x2="1135.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1214.0,340.5 1226.4,354.0 1214.0,367.5 1201.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1214.0" y1="340.5" x2="1217.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1214.0" y1="367.5" x2="1217.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1201.6" y1="354.0" x2="1217.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1226.4" y1="354.0" x2="1217.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1296.0,340.5 1308.4,354.0 1296.0,367.5 1283.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1296.0" y1="340.5" x2="1299.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1296.0" y1="367.5" x2="1299.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1283.6" y1="354.0" x2="1299.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1308.4" y1="354.0" x2="1299.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1368.0,340.5 1380.4,354.0 1368.0,367.5 1355.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1368.0" y1="340.5" x2="1371.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1368.0" y1="367.5" x2="1371.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1355.6" y1="354.0" x2="1371.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1380.4" y1="354.0" x2="1371.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="456.0" x2="1368.0" y2="456.0" stroke="#4C1D95" stroke-width="1.4"/>
-<polygon points="1184.5,456.0 1178.8,466.0 1167.2,466.0 1161.5,456.0 1167.2,446.0 1178.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1173.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1266.5,456.0 1260.8,466.0 1249.2,466.0 1243.5,456.0 1249.2,446.0 1260.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1255.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1343.5,456.0 1337.8,466.0 1326.2,466.0 1320.5,456.0 1326.2,446.0 1337.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
-<circle cx="1332.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
-<polygon points="1132.0,442.5 1144.4,456.0 1132.0,469.5 1119.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1132.0" y1="442.5" x2="1135.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1132.0" y1="469.5" x2="1135.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1119.6" y1="456.0" x2="1135.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1144.4" y1="456.0" x2="1135.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1214.0,442.5 1226.4,456.0 1214.0,469.5 1201.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1214.0" y1="442.5" x2="1217.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1214.0" y1="469.5" x2="1217.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1201.6" y1="456.0" x2="1217.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1226.4" y1="456.0" x2="1217.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1296.0,442.5 1308.4,456.0 1296.0,469.5 1283.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1296.0" y1="442.5" x2="1299.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1296.0" y1="469.5" x2="1299.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1283.6" y1="456.0" x2="1299.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1308.4" y1="456.0" x2="1299.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<polygon points="1368.0,442.5 1380.4,456.0 1368.0,469.5 1355.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
-<line x1="1368.0" y1="442.5" x2="1371.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1368.0" y1="469.5" x2="1371.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1355.6" y1="456.0" x2="1371.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<line x1="1380.4" y1="456.0" x2="1371.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
-<circle cx="1214.0" cy="170.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
-<line x1="1214.0" y1="176.0" x2="1214.0" y2="180.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
-<circle cx="1214.0" cy="188.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<line x1="1224.0" y1="188.0" x2="1242.0" y2="188.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
-<line x1="1242.0" y1="183.0" x2="1252.0" y2="193.0" stroke="#DC2626" stroke-width="2.3"/>
-<line x1="1252.0" y1="183.0" x2="1242.0" y2="193.0" stroke="#DC2626" stroke-width="2.3"/>
-<circle cx="1296.0" cy="272.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
-<line x1="1296.0" y1="278.0" x2="1296.0" y2="282.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
-<circle cx="1296.0" cy="290.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<line x1="1306.0" y1="290.0" x2="1324.0" y2="290.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
-<line x1="1324.0" y1="285.0" x2="1334.0" y2="295.0" stroke="#DC2626" stroke-width="2.3"/>
-<line x1="1334.0" y1="285.0" x2="1324.0" y2="295.0" stroke="#DC2626" stroke-width="2.3"/>
-<circle cx="1214.0" cy="374.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
-<line x1="1214.0" y1="380.0" x2="1214.0" y2="384.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
-<circle cx="1214.0" cy="392.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
-<line x1="1224.0" y1="392.0" x2="1242.0" y2="392.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
-<line x1="1242.0" y1="387.0" x2="1252.0" y2="397.0" stroke="#DC2626" stroke-width="2.3"/>
-<line x1="1252.0" y1="387.0" x2="1242.0" y2="397.0" stroke="#DC2626" stroke-width="2.3"/>
-<line x1="1390.0" y1="216.0" x2="1098.0" y2="216.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
-<circle cx="1160.0" cy="216.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<circle cx="1332.0" cy="216.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<line x1="1390.0" y1="318.0" x2="1098.0" y2="318.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
-<circle cx="1160.0" cy="318.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<circle cx="1332.0" cy="318.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<line x1="1390.0" y1="420.0" x2="1098.0" y2="420.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
-<circle cx="1160.0" cy="420.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<circle cx="1332.0" cy="420.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
-<text x="1250.0" y="488.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#15803D">OMS anchors TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> · single-ion Li<tspan baseline-shift="super" font-size="72%">+</tspan> (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.85)</text>
-<rect x="1036.0" y="524.0" width="408.0" height="120.0" rx="5" fill="#FADCD9" stroke="#F5C0BC" stroke-width="1.2"/>
-<text x="1052.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#7F1D1D">▪ Straight MOF channels accelerate Li<tspan baseline-shift="super" font-size="72%">+</tspan> hopping</text>
-<text x="1052.0" y="582.0" font-size="12.5" text-anchor="start" fill="#7F1D1D">▪ Lewis-acidic OMS anchors TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> (high t<tspan baseline-shift="sub" font-size="72%">Li+</tspan>)</text>
-<text x="1052.0" y="612.0" font-size="12.5" text-anchor="start" fill="#7F1D1D">▪ Uniform interfacial flux → dendrite-free Li<tspan baseline-shift="super" font-size="72%">0</tspan></text>
+<text x="1016.0" y="48.0" font-size="22" text-anchor="end" font-weight="bold" fill="#111">c</text>
+<rect x="1032.0" y="24.0" width="400.0" height="36.0" rx="4" fill="#F5C0BC" stroke="none" stroke-width="0"/>
+<text x="1232.0" y="47.0" font-size="14.5" text-anchor="middle" font-weight="bold" fill="#7F1D1D">Ordered OMS-MOF solid electrolyte (Ours)</text>
+<rect x="1032.0" y="84.0" width="400.0" height="424.0" fill="#F3F8FC" stroke="#94A3B8" stroke-width="1.2"/>
+<rect x="1032.0" y="84.0" width="46.0" height="424.0" fill="url(#liMetal)" stroke="#475569" stroke-width="1.3"/>
+<rect x="1078.0" y="84.0" width="7.0" height="424.0" fill="#BBF7D0" stroke="#16A34A" stroke-width="0.8"/>
+<text x="1055.0" y="298.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1E293B">Li</text>
+<rect x="1392.0" y="84.0" width="40.0" height="424.0" fill="#27303D" stroke="#111827" stroke-width="1.2"/>
+<circle cx="1408.8" cy="102.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="116.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="136.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="150.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="170.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="184.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="204.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="218.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="238.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="252.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="272.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="286.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="306.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="320.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="340.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="354.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="374.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="388.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="408.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="422.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="442.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="456.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<circle cx="1408.8" cy="476.0" r="7.5" fill="#64748B" stroke="#94A3B8" stroke-width="0.9"/>
+<circle cx="1420.8" cy="490.0" r="5.2" fill="#475569" stroke="#94A3B8" stroke-width="0.8"/>
+<text x="1246.0" y="112.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1E3A8A">Straight 1D MOF channels · uniform Li plating</text>
+<line x1="1128.0" y1="150.0" x2="1364.0" y2="150.0" stroke="#4C1D95" stroke-width="1.4"/>
+<polygon points="1180.5,150.0 1174.8,160.0 1163.2,160.0 1157.5,150.0 1163.2,140.0 1174.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1169.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1262.5,150.0 1256.8,160.0 1245.2,160.0 1239.5,150.0 1245.2,140.0 1256.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1251.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1339.5,150.0 1333.8,160.0 1322.2,160.0 1316.5,150.0 1322.2,140.0 1333.8,140.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1328.0" cy="150.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1128.0,136.5 1140.4,150.0 1128.0,163.5 1115.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1128.0" y1="136.5" x2="1131.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="163.5" x2="1131.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1115.6" y1="150.0" x2="1131.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1140.4" y1="150.0" x2="1131.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1210.0,136.5 1222.4,150.0 1210.0,163.5 1197.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1210.0" y1="136.5" x2="1213.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1210.0" y1="163.5" x2="1213.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1197.6" y1="150.0" x2="1213.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1222.4" y1="150.0" x2="1213.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1292.0,136.5 1304.4,150.0 1292.0,163.5 1279.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1292.0" y1="136.5" x2="1295.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1292.0" y1="163.5" x2="1295.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1279.6" y1="150.0" x2="1295.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1304.4" y1="150.0" x2="1295.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1364.0,136.5 1376.4,150.0 1364.0,163.5 1351.6,150.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1364.0" y1="136.5" x2="1367.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1364.0" y1="163.5" x2="1367.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1351.6" y1="150.0" x2="1367.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1376.4" y1="150.0" x2="1367.0" y2="153.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="252.0" x2="1364.0" y2="252.0" stroke="#4C1D95" stroke-width="1.4"/>
+<polygon points="1180.5,252.0 1174.8,262.0 1163.2,262.0 1157.5,252.0 1163.2,242.0 1174.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1169.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1262.5,252.0 1256.8,262.0 1245.2,262.0 1239.5,252.0 1245.2,242.0 1256.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1251.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1339.5,252.0 1333.8,262.0 1322.2,262.0 1316.5,252.0 1322.2,242.0 1333.8,242.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1328.0" cy="252.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1128.0,238.5 1140.4,252.0 1128.0,265.5 1115.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1128.0" y1="238.5" x2="1131.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="265.5" x2="1131.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1115.6" y1="252.0" x2="1131.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1140.4" y1="252.0" x2="1131.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1210.0,238.5 1222.4,252.0 1210.0,265.5 1197.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1210.0" y1="238.5" x2="1213.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1210.0" y1="265.5" x2="1213.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1197.6" y1="252.0" x2="1213.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1222.4" y1="252.0" x2="1213.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1292.0,238.5 1304.4,252.0 1292.0,265.5 1279.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1292.0" y1="238.5" x2="1295.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1292.0" y1="265.5" x2="1295.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1279.6" y1="252.0" x2="1295.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1304.4" y1="252.0" x2="1295.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1364.0,238.5 1376.4,252.0 1364.0,265.5 1351.6,252.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1364.0" y1="238.5" x2="1367.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1364.0" y1="265.5" x2="1367.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1351.6" y1="252.0" x2="1367.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1376.4" y1="252.0" x2="1367.0" y2="255.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="354.0" x2="1364.0" y2="354.0" stroke="#4C1D95" stroke-width="1.4"/>
+<polygon points="1180.5,354.0 1174.8,364.0 1163.2,364.0 1157.5,354.0 1163.2,344.0 1174.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1169.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1262.5,354.0 1256.8,364.0 1245.2,364.0 1239.5,354.0 1245.2,344.0 1256.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1251.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1339.5,354.0 1333.8,364.0 1322.2,364.0 1316.5,354.0 1322.2,344.0 1333.8,344.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1328.0" cy="354.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1128.0,340.5 1140.4,354.0 1128.0,367.5 1115.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1128.0" y1="340.5" x2="1131.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="367.5" x2="1131.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1115.6" y1="354.0" x2="1131.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1140.4" y1="354.0" x2="1131.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1210.0,340.5 1222.4,354.0 1210.0,367.5 1197.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1210.0" y1="340.5" x2="1213.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1210.0" y1="367.5" x2="1213.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1197.6" y1="354.0" x2="1213.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1222.4" y1="354.0" x2="1213.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1292.0,340.5 1304.4,354.0 1292.0,367.5 1279.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1292.0" y1="340.5" x2="1295.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1292.0" y1="367.5" x2="1295.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1279.6" y1="354.0" x2="1295.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1304.4" y1="354.0" x2="1295.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1364.0,340.5 1376.4,354.0 1364.0,367.5 1351.6,354.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1364.0" y1="340.5" x2="1367.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1364.0" y1="367.5" x2="1367.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1351.6" y1="354.0" x2="1367.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1376.4" y1="354.0" x2="1367.0" y2="357.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="456.0" x2="1364.0" y2="456.0" stroke="#4C1D95" stroke-width="1.4"/>
+<polygon points="1180.5,456.0 1174.8,466.0 1163.2,466.0 1157.5,456.0 1163.2,446.0 1174.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1169.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1262.5,456.0 1256.8,466.0 1245.2,466.0 1239.5,456.0 1245.2,446.0 1256.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1251.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1339.5,456.0 1333.8,466.0 1322.2,466.0 1316.5,456.0 1322.2,446.0 1333.8,446.0" fill="#F5F3FF" stroke="#4C1D95" stroke-width="1.3"/>
+<circle cx="1328.0" cy="456.0" r="5.5" fill="none" stroke="#6D28D9" stroke-width="0.9"/>
+<polygon points="1128.0,442.5 1140.4,456.0 1128.0,469.5 1115.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1128.0" y1="442.5" x2="1131.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1128.0" y1="469.5" x2="1131.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1115.6" y1="456.0" x2="1131.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1140.4" y1="456.0" x2="1131.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1210.0,442.5 1222.4,456.0 1210.0,469.5 1197.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1210.0" y1="442.5" x2="1213.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1210.0" y1="469.5" x2="1213.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1197.6" y1="456.0" x2="1213.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1222.4" y1="456.0" x2="1213.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1292.0,442.5 1304.4,456.0 1292.0,469.5 1279.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1292.0" y1="442.5" x2="1295.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1292.0" y1="469.5" x2="1295.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1279.6" y1="456.0" x2="1295.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1304.4" y1="456.0" x2="1295.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<polygon points="1364.0,442.5 1376.4,456.0 1364.0,469.5 1351.6,456.0" fill="#B28CE8" fill-opacity="0.48" stroke="#6B3FA0" stroke-width="1.3" stroke-linejoin="round"/>
+<line x1="1364.0" y1="442.5" x2="1367.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1364.0" y1="469.5" x2="1367.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1351.6" y1="456.0" x2="1367.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<line x1="1376.4" y1="456.0" x2="1367.0" y2="459.4" stroke="#6B3FA0" stroke-width="0.9"/>
+<circle cx="1210.0" cy="170.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
+<line x1="1210.0" y1="176.0" x2="1210.0" y2="180.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
+<circle cx="1210.0" cy="188.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<line x1="1220.0" y1="188.0" x2="1238.0" y2="188.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
+<line x1="1238.0" y1="183.0" x2="1248.0" y2="193.0" stroke="#DC2626" stroke-width="2.3"/>
+<line x1="1248.0" y1="183.0" x2="1238.0" y2="193.0" stroke="#DC2626" stroke-width="2.3"/>
+<circle cx="1292.0" cy="272.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
+<line x1="1292.0" y1="278.0" x2="1292.0" y2="282.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
+<circle cx="1292.0" cy="290.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<line x1="1302.0" y1="290.0" x2="1320.0" y2="290.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
+<line x1="1320.0" y1="285.0" x2="1330.0" y2="295.0" stroke="#DC2626" stroke-width="2.3"/>
+<line x1="1330.0" y1="285.0" x2="1320.0" y2="295.0" stroke="#DC2626" stroke-width="2.3"/>
+<circle cx="1210.0" cy="374.0" r="6.2" fill="url(#omsSphere)" stroke="#14532D" stroke-width="0.8"/>
+<line x1="1210.0" y1="380.0" x2="1210.0" y2="384.0" stroke="#15803D" stroke-width="1.4" stroke-dasharray="2 2"/>
+<circle cx="1210.0" cy="392.0" r="8.2" fill="url(#anSphere)" stroke="#7F1D1D" stroke-width="0.8"/>
+<line x1="1220.0" y1="392.0" x2="1238.0" y2="392.0" stroke="#DC2626" stroke-width="1.4" stroke-dasharray="3 2"/>
+<line x1="1238.0" y1="387.0" x2="1248.0" y2="397.0" stroke="#DC2626" stroke-width="2.3"/>
+<line x1="1248.0" y1="387.0" x2="1238.0" y2="397.0" stroke="#DC2626" stroke-width="2.3"/>
+<line x1="1386.0" y1="216.0" x2="1094.0" y2="216.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
+<circle cx="1156.0" cy="216.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<circle cx="1328.0" cy="216.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<line x1="1386.0" y1="318.0" x2="1094.0" y2="318.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
+<circle cx="1156.0" cy="318.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<circle cx="1328.0" cy="318.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<line x1="1386.0" y1="420.0" x2="1094.0" y2="420.0" stroke="#2563EB" stroke-width="2.1" stroke-dasharray="6 3" marker-end="url(#b)"/>
+<circle cx="1156.0" cy="420.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<circle cx="1328.0" cy="420.0" r="7.8" fill="url(#liSphere)" stroke="#1E3A8A" stroke-width="0.8"/>
+<text x="1246.0" y="488.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#15803D">OMS anchors TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> · single-ion Li<tspan baseline-shift="super" font-size="72%">+</tspan> (t<tspan baseline-shift="sub" font-size="72%">Li+</tspan> ≈ 0.85)</text>
+<rect x="1032.0" y="524.0" width="400.0" height="120.0" rx="5" fill="#FADCD9" stroke="#F5C0BC" stroke-width="1.2"/>
+<text x="1048.0" y="552.0" font-size="12.5" text-anchor="start" font-weight="bold" fill="#7F1D1D">▪ Straight MOF channels accelerate Li<tspan baseline-shift="super" font-size="72%">+</tspan> hopping</text>
+<text x="1048.0" y="582.0" font-size="12.5" text-anchor="start" fill="#7F1D1D">▪ Lewis-acidic OMS anchors TFSI<tspan baseline-shift="super" font-size="72%">−</tspan> (high t<tspan baseline-shift="sub" font-size="72%">Li+</tspan>)</text>
+<text x="1048.0" y="612.0" font-size="12.5" text-anchor="start" fill="#7F1D1D">▪ Uniform interfacial flux → dendrite-free Li<tspan baseline-shift="super" font-size="72%">0</tspan></text>
 </g>
 <g id="legend">
 <line x1="24.0" y1="666.0" x2="1456.0" y2="666.0" stroke="#CBD5E1" stroke-width="1.2"/>

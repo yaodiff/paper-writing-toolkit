@@ -22,6 +22,15 @@ import sys
 import xml.etree.ElementTree as ET
 
 
+# Emoji characters that silently disappear or turn into missing-glyph boxes in PowerPoint/LibreOffice
+EMOJI_RE = re.compile(
+    "[\U0001F300-\U0001FAFF\U00002600-\U000026FF\U00002700-\U00002704"
+    "\U00002706-\U00002712\U00002714\U00002728\U00002733-\U00002734"
+    "\U00002744\U00002747\U0000274C\U0000274E\U00002753-\U00002755"
+    "\U00002757\U00002764\U00002795-\U00002797\U000027B0\U00002B50\U0000FE0F]"
+)
+
+
 def strip_ns(tag: str) -> str:
     return tag.split("}", 1)[-1] if "}" in tag else tag
 
@@ -374,8 +383,14 @@ def audit_svg(svg_path: str):
     if semantic_groups < 2:
         warnings.append(f"Low semantic grouping ({semantic_groups} named <g id=...> groups); add layer groups for editability.")
 
-    # 1. Canvas boundary check
+    # 1. Canvas boundary & Emoji check
     for t in texts:
+        m_emoji = EMOJI_RE.findall(t["text"])
+        if m_emoji:
+            uniq = "".join(sorted(set(m_emoji)))
+            errors.append(
+                f"Emoji in <text> ('{uniq}' in '{t['text'][:28]}'): draw vector SVG paths instead (emoji drops in PPTX)"
+            )
         if t["x"] < -2 or t["ext_y"] < -2 or t["x"] + t["w"] > vw + 4 or t["ext_y"] + t["ext_h"] > vh + 4:
             errors.append(f"Text outside canvas: '{t['text'][:30]}' bbox=({t['x']:.1f},{t['ext_y']:.1f},{t['w']:.1f},{t['ext_h']:.1f}) canvas=({vw},{vh})")
 
