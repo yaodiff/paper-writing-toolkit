@@ -12,8 +12,8 @@ import re
 
 PRESENTATION_ATTRS = (
     "fill", "fill-opacity", "stroke", "stroke-width", "stroke-opacity", "stroke-dasharray",
-    "opacity", "font-size", "font-weight", "font-style", "text-anchor", "marker-end", "marker-start",
-    "dominant-baseline", "baseline-shift",
+    "opacity", "font-family", "font-size", "font-weight", "font-style", "text-anchor",
+    "marker-end", "marker-start", "dominant-baseline", "baseline-shift",
 )
 NOT_INHERITED = ("opacity", "dominant-baseline", "baseline-shift")
 SIMPLE_SELECTOR = re.compile(r"^(\*|[A-Za-z][\w-]*)?((?:[.#][\w-]+)*)$")

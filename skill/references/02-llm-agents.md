@@ -1,29 +1,28 @@
 # 大模型与智能体（LLM & Agents）顶会画法规范
 
-> 适用场景：智能体多步规划与工具调用回路、长短期记忆与 RAG 知识图谱检索、多智能体协作编排、轨迹评估与反思闭环。
-> 真实论文取样出处：NeurIPS 2024/2025（HippoRAG、A-MEM）、ACL 2025（Evaluation Agent）、ICLR 2026（Relabeling LLM Agent Trajectories、CP-Agent）共 5 篇论文（详见 `PAPERS.md`）。
+> 适用题材：长期/图结构记忆 RAG、多步规划与工具调用 Agent、轨迹反思与自校验（Self-Verification）、离线索引 + 在线推理双阶段框架。
+> 参考论文（详见 `PAPERS.md`）：NeurIPS 2024（HippoRAG）、NeurIPS 2025（A-MEM）、ACL 2025（Evaluation Agent）、ICLR 2026（CP-Agent、Hindsight Relabeling）。
 
-## 1. 核心视觉语法
+## 1. 真实 NeurIPS / ICLR / ACL 视觉语法（勿套 CV 版式）
 
-1. **轻量空气感卡片 + 明确角色色区**：白底画布上用低饱和圆角卡片区分「输入/用户指令」「规划中枢/推理 LLM」「外部工具与检索环境」「记忆与评估反馈」，避免死板密集黑线表格感。
-2. **闭环交互与多步轨迹流**：Agent 架构的核心特征是**双向交互回路**（Think → Act/Tool Call → Observe → Reflect/Memory Update），用清晰的带标签单向/回环箭头标明每轮动作（`Query / Tool Call / Observation / Memory Write`）。
-3. **语义色区分不同 Agent 角色与上下文状态**：如 ICLR 2026 轨迹重标与多模态 Agent 论文实测，常用**柔奶油黄 `#FFFCE2` + 冰蓝 `#D7DFFD` + 薄荷绿 `#E1EFD9` + 浅薰衣草 `#E7DCEF` + 浅杏 `#FAE4D5`** 区分提示/上下文、推理引擎、工具池与记忆库。
-4. **轻量微场景与 Prompt/JSON 胶囊**：在输入/输出/工具节点中嵌入简短结构化胶囊或微对话条（如 `Tool: Search`、`KV Cache Hit`、`Step 1 → Step 2`），让读者一眼看懂智能体运行机制。
+1. **上下双阶段分带（离线构建 vs. 在线推理验证闭环）**：
+   - **上带 `(a) Offline Indexing & Memory Evolution`**：具体文档片段样例（带真实语义短句，而非空标题）→ 步骤圆标 `1` LLM Note & Open-IE 抽取（展示结构化四元组 `Note m_i = (c_i, t_i, K_i, e_i)`、三元组示例与彩色向量条 `e_i ∈ ℝ^d`）→ 步骤 `2` **带权图结构记忆 `G=(V,E)`**（具体节点圆 `m_1..m_6` + 带实数权重如 `0.86 / 0.91` 的边 + 节点语义短标签）→ 步骤 `3` 异步记忆演化（Top-k 邻域更新与剪枝公式 `G^(t+1) ← Evolve(...)`）。
+   - **下带 `(b) Online Retrieval, Agent & Verifier`**：具体用户提问卡片 `q` + 梯形 `Query Encoder + NER` + 向量条 `e_q` → 步骤 `4` 混合图检索（嵌入打分公式 `s(q,m_i) = α·cos + (1-α)·PPR` + **Top-3 实数得分条形排序**如 `0.91 / 0.84 / 0.76`）→ 步骤 `5` **多轮 Agent Trajectory 卡片**（具体 `Thought 1` / `Action` / `Draft Ans` + 工具胶囊 `GraphSearch / LogQuery / CodeCalc` + 策略式 `π_θ`）→ 步骤 `6` **忠实度校验器**（`✓ Pass` 输出带引用答案 `[m1][m2,m5]` 并异步写回上带记忆演化；`× Conflict` 沿底部红色虚线回路触发 `Reflect & Re-query`）。
+2. **跨带数据流清晰分工**：
+   - 上带图记忆 `G` 向下带混合检索的只读路径（实线紫箭 `Read Episodic Graph G`）与右下带结果向上带记忆演化的异步回写路径（虚线紫箭 `Async Episode Write`）分置左右两端，绝不交叉或压过子图标签。
+3. **底部通栏紧凑图例**：色块区分 Context/Query、LLM Planner、Episodic Memory、Verified Output、Verifier，线条区分 Forward flow、Memory update、Re-query。
 
-## 2. 真实论文取样色板
+## 2. 真实论文实测色板
 
-| 语义角色 | 浅底 Fill Hex | 强调 / 描边 Hex | 适用模块 | 取样论文来源 |
-|---|---|---|---|---|
-| 规划中枢 / LLM 推理 | `#D7DFFD` / `#B8DBEC` | `#2196F3` / `#556F9F` | Agent Core、Router、推理规划器 | ICLR 2026 / NeurIPS 2024–2025 |
-| 上下文 / Prompt / 轨迹 | `#FFFCE2` / `#ECE0BD` | `#B7791F` | 用户查询、思维链、上下文窗口 | ICLR 2026 |
-| 工具调用 / 外部执行 | `#E1EFD9` | `#3A7C22` | 检索工具、代码沙箱、重排执行器 | ICLR 2026 / ACL 2025 |
-| 记忆库 / 知识图谱 | `#E7DCEF` / `#D1C4E9` | `#662D91` / `#9F2B92` | 长期记忆、KG 索引、KV 缓存 | NeurIPS 2025 A-MEM / ACL 2025 |
-| 校验 / 评估与纠错 | `#FAE4D5` / `#F8CAAD` | `#8C1515` / `#D96B27` | 反思检验、引用核查、奖励信号 | NeurIPS 2024 HippoRAG / ICLR 2026 |
-| 中性背景与边框 | `#F5F5F5` / `#EDEDEE` | `#1B1C1D` | 分组底板、步骤编号与主箭头 | 全部 5 篇共性 |
+| 语义角色 | 浅底 Fill | 描边 / 强调 | 用途 |
+|---|---|---|---|
+| 上下文 / 文档 / 用户查询 | `#FFFCE2` | `#B5851E` | 输入文档卡片、Query 气泡 |
+| LLM 推理 / 编码 / 轨迹 | `#DAE6FC` / `#F3F7FE` | `#3B62A8` | Open-IE、Query Encoder、Agent Trajectory |
+| 图结构记忆 / 长期缓存 | `#EAE0F4` / `#F5F2FB` | `#6B3FA0` | Episodic Graph、PPR 检索、Memory Evolution |
+| 工具执行 / 校验通过输出 | `#E1F0D9` | `#3A7C22` | Tool 胶囊、Pass 徽章、Grounded Answer |
+| 反思校验 / 冲突重检 | `#FCE5D4` / `#FBE2E2` | `#C25E24` / `#B33030` | Verifier 容器、Conflict 卡片、Re-query 虚线回环 |
 
-## 3. 专属 SVG 原语清单
+## 3. 字体与排版
 
-- **步骤编号圆徽章**：`r="10"` 实色圆 + 白字 `1 / 2 / 3`，紧贴主链卡片左上角，强化多步推理顺序。
-- **工具胶囊条（Tool Pill）**：圆角矩形 `rx="12"`，左端小色点 + 等宽/无衬线工具名（如 `Dense Search`、`Sparse BM25`、`Visual Crop`）。
-- **记忆/缓存圆柱或叠层卡**：双层错位浅薰衣草圆角卡，直观表达多轮演进记忆或前缀缓存复用。
-- **回环虚线箭头**：评估/反思节点指向规划中枢或缓存层的带标虚线弯折路径，绝不穿过任何文字卡片。
+- 衬线字体：`'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif`；
+- 图节点短标签放在无边穿过的方位（上方或外侧）；含下标的公式/文本行下方额外多留 `≥ 5px` 行距。

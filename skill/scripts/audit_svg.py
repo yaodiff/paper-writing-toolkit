@@ -82,14 +82,63 @@ def estimate_text_width(text: str, font_size: float) -> float:
     return w
 
 
-def parse_translate(el):
-    tr = el.attrib.get("transform", "")
-    dx, dy = 0.0, 0.0
-    for m in re.finditer(r"translate\(\s*([-+]?[0-9.]+)(?:[\s,]+([-+]?[0-9.]+))?\s*\)", tr):
-        dx += float(m.group(1))
-        if m.group(2) is not None:
-            dy += float(m.group(2))
-    return dx, dy
+import math
+
+
+def parse_transform(tr: str):
+    """Parse SVG transform into 2D affine matrix (a, b, c, d, e, f)."""
+    m = (1.0, 0.0, 0.0, 1.0, 0.0, 0.0)
+    if not tr:
+        return m
+    for match in re.finditer(r"([a-zA-Z]+)\s*\(([^)]*)\)", tr):
+        fn = match.group(1).lower()
+        nums = [float(x) for x in re.findall(r"[-+]?(?:[0-9]*\.[0-9]+|[0-9]+)(?:[eE][-+]?[0-9]+)?", match.group(2))]
+        if fn == "translate" and nums:
+            tx = nums[0]; ty = nums[1] if len(nums) > 1 else 0.0
+            lm = (1.0, 0.0, 0.0, 1.0, tx, ty)
+        elif fn == "scale" and nums:
+            sx = nums[0]; sy = nums[1] if len(nums) > 1 else sx
+            lm = (sx, 0.0, 0.0, sy, 0.0, 0.0)
+        elif fn == "rotate" and nums:
+            ang = math.radians(nums[0]); ca, sa = math.cos(ang), math.sin(ang)
+            if len(nums) >= 3:
+                cx, cy = nums[1], nums[2]
+                lm = (ca, sa, -sa, ca, cx - ca * cx + sa * cy, cy - sa * cx - ca * cy)
+            else:
+                lm = (ca, sa, -sa, ca, 0.0, 0.0)
+        elif fn == "matrix" and len(nums) >= 6:
+            lm = tuple(nums[:6])
+        else:
+            continue
+        a1, b1, c1, d1, e1, f1 = m
+        a2, b2, c2, d2, e2, f2 = lm
+        m = (
+            a1 * a2 + c1 * b2, b1 * a2 + d1 * b2,
+            a1 * c2 + c1 * d2, b1 * c2 + d1 * d2,
+            a1 * e2 + c1 * f2 + e1, b1 * e2 + d1 * f2 + f1,
+        )
+    return m
+
+
+def mat_mul(m1, m2):
+    a1, b1, c1, d1, e1, f1 = m1
+    a2, b2, c2, d2, e2, f2 = m2
+    return (
+        a1 * a2 + c1 * b2, b1 * a2 + d1 * b2,
+        a1 * c2 + c1 * d2, b1 * c2 + d1 * d2,
+        a1 * e2 + c1 * f2 + e1, b1 * e2 + d1 * f2 + f1,
+    )
+
+
+def mat_apply(m, x, y):
+    a, b, c, d, e, f = m
+    return a * x + c * y + e, b * x + d * y + f
+
+
+def transform_bbox(m, x, y, w, h):
+    pts = [mat_apply(m, px, py) for px, py in ((x, y), (x + w, y), (x + w, y + h), (x, y + h))]
+    xs = [p[0] for p in pts]; ys = [p[1] for p in pts]
+    return min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)
 
 
 def box_overlap(a, b):
@@ -181,47 +230,48 @@ def audit_svg(svg_path: str):
         z_counter += 1
         return z_counter
 
-    def walk(el, ox=0.0, oy=0.0, in_defs=False):
+    def walk(el, parent_m=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0), in_defs=False):
         nonlocal images, semantic_groups, path_counter
         tag = strip_ns(el.tag)
         if tag in ("defs", "marker", "clipPath", "mask", "pattern"):
             in_defs = True
         if in_defs:
             return
-        dx, dy = parse_translate(el)
-        cx, cy = ox + dx, oy + dy
+        m = mat_mul(parent_m, parse_transform(el.attrib.get("transform", "")))
 
         if tag == "g" and el.attrib.get("id"):
             semantic_groups += 1
         elif tag == "image":
             images += 1
         elif tag == "rect":
-            x = cx + fnum(el.attrib.get("x"))
-            y = cy + fnum(el.attrib.get("y"))
+            x = fnum(el.attrib.get("x"))
+            y = fnum(el.attrib.get("y"))
             w = fnum(el.attrib.get("width"))
             h = fnum(el.attrib.get("height"))
             if w > 0 and h > 0:
+                rx, ry, rw, rh = transform_bbox(m, x, y, w, h)
                 rects.append({
-                    "x": x, "y": y, "w": w, "h": h, "z": next_z(),
+                    "x": rx, "y": ry, "w": rw, "h": rh, "z": next_z(),
                     "opaque": is_opaque_fill(el), "id": el.attrib.get("id", ""),
                 })
         elif tag in ("circle", "ellipse"):
-            ex = cx + fnum(el.attrib.get("cx"))
-            ey = cy + fnum(el.attrib.get("cy"))
-            rx = fnum(el.attrib.get("r")) if tag == "circle" else fnum(el.attrib.get("rx"))
-            ry = rx if tag == "circle" else fnum(el.attrib.get("ry"))
-            if rx > 0 and ry > 0:
+            ex0 = fnum(el.attrib.get("cx"))
+            ey0 = fnum(el.attrib.get("cy"))
+            rx0 = fnum(el.attrib.get("r")) if tag == "circle" else fnum(el.attrib.get("rx"))
+            ry0 = rx0 if tag == "circle" else fnum(el.attrib.get("ry"))
+            if rx0 > 0 and ry0 > 0:
+                bx, by, bw, bh = transform_bbox(m, ex0 - rx0, ey0 - ry0, 2 * rx0, 2 * ry0)
+                ex, ey = bx + bw / 2.0, by + bh / 2.0
+                rx, ry = bw / 2.0, bh / 2.0
                 has_stroke = (el.attrib.get("stroke") or "none").strip().lower() not in ("none", "transparent")
                 ellipses.append({
                     "cx": ex, "cy": ey, "rx": rx, "ry": ry,
-                    "x": ex - rx, "y": ey - ry, "w": 2 * rx, "h": 2 * ry,
+                    "x": bx, "y": by, "w": bw, "h": bh,
                     "z": next_z(), "opaque": is_opaque_fill(el), "has_stroke": has_stroke,
                 })
         elif tag == "line":
-            x1 = cx + fnum(el.attrib.get("x1"))
-            y1 = cy + fnum(el.attrib.get("y1"))
-            x2 = cx + fnum(el.attrib.get("x2"))
-            y2 = cy + fnum(el.attrib.get("y2"))
+            x1, y1 = mat_apply(m, fnum(el.attrib.get("x1")), fnum(el.attrib.get("y1")))
+            x2, y2 = mat_apply(m, fnum(el.attrib.get("x2")), fnum(el.attrib.get("y2")))
             if el.attrib.get("marker-end") or el.attrib.get("marker-start") or el.attrib.get("data-connector") == "true":
                 path_counter += 1
                 segments.append((x1, y1, x2, y2, next_z(), path_counter, True))
@@ -242,22 +292,28 @@ def audit_svg(svg_path: str):
                             px, py = float(nums[i]), float(nums[i+1]); i += 2; cmd = "L"
                         elif cmd == "L":
                             nx, ny = float(nums[i]), float(nums[i+1]); i += 2
-                            segments.append((cx+px, cy+py, cx+nx, cy+ny, z, pid, True)); px, py = nx, ny
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
+                            segments.append((ax, ay, bx, by, z, pid, True)); px, py = nx, ny
                         elif cmd == "H":
                             nx = float(nums[i]); i += 1
-                            segments.append((cx+px, cy+py, cx+nx, cy+py, z, pid, True)); px = nx
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, py)
+                            segments.append((ax, ay, bx, by, z, pid, True)); px = nx
                         elif cmd == "V":
                             ny = float(nums[i]); i += 1
-                            segments.append((cx+px, cy+py, cx+px, cy+ny, z, pid, True)); py = ny
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, px, ny)
+                            segments.append((ax, ay, bx, by, z, pid, True)); py = ny
                         elif cmd == "A":
                             nx, ny = float(nums[i+5]), float(nums[i+6]); i += 7
-                            segments.append((cx+px, cy+py, cx+nx, cy+ny, z, pid, False)); px, py = nx, ny
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
+                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
                         elif cmd == "Q":
                             nx, ny = float(nums[i+2]), float(nums[i+3]); i += 4
-                            segments.append((cx+px, cy+py, cx+nx, cy+ny, z, pid, False)); px, py = nx, ny
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
+                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
                         elif cmd == "C":
                             nx, ny = float(nums[i+4]), float(nums[i+5]); i += 6
-                            segments.append((cx+px, cy+py, cx+nx, cy+ny, z, pid, False)); px, py = nx, ny
+                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
+                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
                         else:
                             i += 1
                     except (IndexError, ValueError):
@@ -265,8 +321,8 @@ def audit_svg(svg_path: str):
         elif tag == "text":
             fs = resolve_font_size(el, class_fs, 12.0)
             anchor = el.attrib.get("text-anchor", "start")
-            tx = cx + fnum(el.attrib.get("x"))
-            ty = cy + fnum(el.attrib.get("y"))
+            tx = fnum(el.attrib.get("x"))
+            ty = fnum(el.attrib.get("y"))
             tspans = [c for c in el if strip_ns(c.tag) == "tspan"]
             has_multiline_tspan = any(("y" in ts.attrib or ("dy" in ts.attrib and "x" in ts.attrib)) for ts in tspans)
             lines = []
@@ -276,9 +332,9 @@ def audit_svg(svg_path: str):
                     tstr = "".join(ts.itertext()).strip()
                     if not tstr:
                         continue
-                    lx = cx + fnum(ts.attrib.get("x"), tx - cx)
+                    lx = fnum(ts.attrib.get("x"), tx)
                     if "y" in ts.attrib:
-                        cur_y = cy + fnum(ts.attrib.get("y"))
+                        cur_y = fnum(ts.attrib.get("y"))
                     elif "dy" in ts.attrib:
                         cur_y += fnum(ts.attrib.get("dy"))
                     raw_fs = ts.attrib.get("font-size")
@@ -292,21 +348,22 @@ def audit_svg(svg_path: str):
                     lines.append((tstr, tx, ty, fs, h_sub, h_sup))
             z = next_z()
             for tstr, lx, ly, lfs, h_sub, h_sup in lines:
-                tw = estimate_text_width(tstr, lfs)
-                th = lfs * 1.15
-                bx = lx - tw / 2.0 if anchor == "middle" else (lx - tw if anchor == "end" else lx)
-                by = ly - lfs * 0.88
-                # Actual vertical extent accounting for subscript descent / superscript ascent
-                ext_top = by - (0.28 * lfs if h_sup else 0.0)
-                ext_bot = (by + th) + (0.42 * lfs if h_sub else 0.0)
+                tw_l = estimate_text_width(tstr, lfs)
+                th_l = lfs * 1.15
+                bx_l = lx - tw_l / 2.0 if anchor == "middle" else (lx - tw_l if anchor == "end" else lx)
+                by_l = ly - lfs * 0.88
+                ext_top_l = by_l - (0.28 * lfs if h_sup else 0.0)
+                ext_bot_l = (by_l + th_l) + (0.42 * lfs if h_sub else 0.0)
+                bx, by, tw, th = transform_bbox(m, bx_l, by_l, tw_l, th_l)
+                _, ext_top, _, ext_h = transform_bbox(m, bx_l, ext_top_l, tw_l, ext_bot_l - ext_top_l)
                 texts.append({
                     "text": tstr, "x": bx, "y": by, "w": tw, "h": th, "fs": lfs, "z": z,
                     "has_sub": h_sub, "has_sup": h_sup,
-                    "ext_y": ext_top, "ext_h": ext_bot - ext_top,
+                    "ext_y": ext_top, "ext_h": ext_h,
                 })
 
         for child in el:
-            walk(child, cx, cy, in_defs)
+            walk(child, m, in_defs)
 
     walk(root)
 
