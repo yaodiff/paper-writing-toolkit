@@ -1,0 +1,64 @@
+\documentclass[10pt]{article}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+
+\title{A Demonstration Paper for the Submission Checklist}
+\author{Example Author}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This is a self-contained example used to demonstrate the submission checker.
+All numbers here are fictional placeholders for the example.
+\end{abstract}
+
+\section{Introduction}
+This example shows a clean manuscript. We compare a proposed method against
+two baselines \cite{example2024}; the best result is shown in bold and the
+second best is underlined, as explained in the caption of
+Figure~\ref{fig:main}.
+
+\section{Results}
+Figure~\ref{fig:main} shows that the proposed method reduces the error on the
+example dataset. Table~\ref{tab:summary} reports the aggregate numbers.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/result.png}
+  \caption{The proposed method achieves the lowest error across all three
+  example splits. Bars show mean over five independent runs; error bars are
+  standard deviation ($n=5$). The best value is in bold and the second best is
+  underlined.}
+  \label{fig:main}
+\end{figure}
+
+\begin{table}[t]
+  \centering
+  \caption{Summary of error rates on the example dataset (mean $\pm$ SD,
+  $n=5$ independent runs). Best values are bold and second-best values are
+  underlined.}
+  \label{tab:summary}
+  \begin{tabular}{lcc}
+    \toprule
+    Method & Error (\%) & Relative reduction \\
+    \midrule
+    Baseline A & $12.4 \pm 0.6$ & -- \\
+    Baseline B & $10.1 \pm 0.5$ & $18.5\%$ \\
+    Proposed & $\mathbf{8.2 \pm 0.4}$ & $\underline{33.9\%}$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+The relative reduction is computed as
+$(\text{baseline} - \text{ours}) / \text{baseline}$ against Baseline A.
+
+\section{Conclusion}
+The example manuscript is intentionally complete and free of placeholders.
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

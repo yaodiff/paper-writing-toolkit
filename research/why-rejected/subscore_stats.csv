@@ -1,0 +1,8 @@
+unit,field,n,mean,pearson_with_acceptance,auc_for_acceptance,accepted_mean,rejected_mean,pearson_with_total_rating
+paper,rating,8727,5.502686,0.70488,0.944224,6.456913,4.797711,
+paper,soundness,8727,2.670092,0.50084,0.797893,2.906138,2.495703,
+paper,presentation,8727,2.691846,0.394548,0.729005,2.896227,2.540851,
+paper,contribution,8727,2.453495,0.536751,0.818303,2.715318,2.260062,
+review,soundness,46748,,,,,,0.60683
+review,presentation,46748,,,,,,0.490619
+review,contribution,46748,,,,,,0.663442

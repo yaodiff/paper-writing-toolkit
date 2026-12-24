@@ -1,0 +1,100 @@
+% =====================================================================
+% ablation.tex — 消融表（可直接编译的完整示例）
+%
+% 设计约定（详见 ../SKILL.md 第 4 节）：
+%   1. 行 = 同一完整方法的变体，每次只改变一个因素；完整模型放最后一行。
+%   2. 列 = 关键指标 + 相对完整模型的变化（绝对差，必要时附相对%）。
+%   3. mean ± std、n、重复单元、检验方法与主表一致或在表注说明差异。
+%   4. 加粗/下划线仍按“列内最优/次优”，不要因为是完整模型就无条件加粗；
+%      若完整模型在某列并非最优，如实标注。
+%   5. [填：...] / \FILL{...} 为作者待填空位，定稿前替换为真实数字或删除该主张。
+%
+% 依赖：booktabs, multirow, makecell。编译：pdflatex ablation.tex
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{array}
+\usepackage{graphicx}
+
+\newcommand{\FILL}[1]{\texttt{[FILL: #1]}}
+
+% 单元格：mean ± std；第二行是相对完整模型的绝对变化
+\newcommand{\abl}[2]{%
+  \shortstack[c]{#1\\[-1pt]\footnotesize #2}}
+
+\begin{document}
+
+\begin{table}[!ht]
+\centering
+\caption{%
+  Ablation of the proposed components on Dataset A. Each variant changes one
+  component at a time while keeping the training budget, hyperparameters and
+  random seeds fixed. Values are mean $\pm$ standard deviation over
+  \FILL{n=\_\_ independent runs; state the repeat unit}. The second line of each
+  cell is the absolute change relative to the full model (last row); for
+  higher-is-better metrics a negative value means degradation, for
+  lower-is-better metrics the sign is interpreted accordingly.
+  \FILL{replace with the actual test and correction if significance is shown}.
+}
+\label{tab:ablation}
+\small
+\setlength{\tabcolsep}{6pt}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l c c c c}
+\toprule
+Variant
+  & \makecell{mAP (\%)\\$\uparrow$}
+  & \makecell{Acc. (\%)\\$\uparrow$}
+  & \makecell{Params\\(M)}
+  & \makecell{Latency\\(ms/img) $\downarrow$} \\
+\midrule
+% 变体命名自解释；避免 A1/A2 黑箱编号。若必须编号，表注给出完整定义。
+w/o component X
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \FILL{\_\_} & \FILL{\_\_} \\
+replace X with mean pooling
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \FILL{\_\_} & \FILL{\_\_} \\
+w/o component Y
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \FILL{\_\_} & \FILL{\_\_} \\
+w/o component Z
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \abl{\FILL{mean$\pm$std}}{\FILL{$-$\_\_ pp}}
+  & \FILL{\_\_} & \FILL{\_\_} \\
+\midrule
+% 完整模型：仅在真实最优单元格加粗；变化列对完整模型为 0
+\textbf{Full model}
+  & \abl{\textbf{\FILL{best mean$\pm$std}}}{0.0}
+  & \abl{\textbf{\FILL{best mean$\pm$std}}}{0.0}
+  & \FILL{\_\_} & \FILL{\_\_} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{4pt}
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Notes.}
+(1) All variants share the same data split, training schedule, hyperparameters
+and seed set; only the named component changes.
+(2) \textbf{Bold} = best and \underline{underlined} = second best within each
+metric column; ties are both bold.
+(3) \FILL{Significance: test, n, correction, symbol definitions; e.g. paired
+t-test against the full model, Holm correction, * p<0.05}. If no test was run,
+delete significance marks and state that differences are descriptive.
+(4) Params and latency are measured with the same hardware, batch size and
+numeric precision; latency protocol: \FILL{hardware, batch size, warm-up,
+number of timed iterations}.
+(5) Single-component ablations do not rule out interactions; if components may
+interact, add a combined variant or discuss the interaction in the text.
+\end{minipage}
+
+\end{table}
+
+\end{document}

@@ -1,0 +1,58 @@
+<!doctype html><html lang='zh'><head><meta charset='utf-8'>
+<title>Main results preview (fictional)</title>
+<style>
+body{font-family:'Times New Roman',Georgia,serif;margin:24px;color:#111}
+.banner{background:#fff4e5;border:1px solid #e0a458;padding:8px 12px;
+font-family:Arial,sans-serif;font-size:13px;margin-bottom:16px}
+table{border-collapse:collapse;margin:0 auto;font-size:14px}
+th,td{border-bottom:1px solid #999;padding:6px 10px;text-align:center}
+thead th{border-top:2px solid #111;border-bottom:1px solid #111}
+tbody tr:last-child td{border-bottom:2px solid #111}
+.grp{text-align:left;font-style:italic;color:#444;border-bottom:none}
+.best{font-weight:bold}.second{text-decoration:underline}
+.gain{font-size:12px;color:#333}
+.note{font-size:12px;max-width:900px;margin:10px auto;line-height:1.5}
+</style></head><body>
+<div class='banner'>FICTIONAL DEMO DATA — 全部数值为自造，仅用于演示排版，不代表任何真实方法或实验。</div>
+<h3 style='text-align:center'>Table 1. Main results (fictional demo)</h3>
+<table><thead><tr><th rowspan='2'>Method</th>
+<th colspan='2'>DemoSet-1</th>
+<th colspan='2'>DemoSet-2</th>
+<th colspan='2'>DemoSet-3</th>
+</tr><tr>
+<th>mAP (%) ↑</th>
+<th>Accuracy (%) ↑</th>
+<th>mAP (%) ↑</th>
+<th>Accuracy (%) ↑</th>
+<th>RMSE (unit) ↓</th>
+<th>MAE (unit) ↓</th>
+</tr></thead><tbody>
+<tr><td class='grp' colspan='7'>baseline</td></tr>
+<tr><td>Baseline-A</td>
+<td class=''>41.20 ± 0.80</td>
+<td class=''>78.40 ± 0.70</td>
+<td class=''>35.00 ± 1.10</td>
+<td class=''>71.20 ± 1.00</td>
+<td class=''>2.84 ± 0.12</td>
+<td class=''>1.97 ± 0.08</td>
+</tr>
+<tr><td>Baseline-B</td>
+<td class='second'>43.70 ± 0.60</td>
+<td class='second'>80.10 ± 0.50</td>
+<td class='second'>37.40 ± 0.90</td>
+<td class='second'>73.50 ± 0.80</td>
+<td class='second'>2.61 ± 0.10</td>
+<td class='second'>1.80 ± 0.07</td>
+</tr>
+<tr><td class='grp' colspan='7'>proposed</td></tr>
+<tr><td>Ours</td>
+<td class='best'>46.90 ± 0.50<div class='gain'>+3.20 pp / +7.3%</div></td>
+<td class='best'>82.60 ± 0.40<div class='gain'>+2.50 pp / +3.1%</div></td>
+<td class='best'>39.80 ± 0.70<div class='gain'>+2.40 pp / +6.4%</div></td>
+<td class='best'>75.90 ± 0.60<div class='gain'>+2.40 pp / +3.3%</div></td>
+<td class='best'>2.33 ± 0.09<div class='gain'>-0.28 unit / -10.7%</div></td>
+<td class='best'>1.62 ± 0.06<div class='gain'>-0.18 unit / -10.0%</div></td>
+</tr>
+</tbody></table>
+<p class='note'><b>Notes.</b> Bold = best, underline = second best within each dataset–metric column; ties are both bold. Values are mean ± SD over n=3 independent runs (fictional). Gain is against the strongest baseline in that column; pp = percentage points. No significance test was performed on this demo data. 真实使用时请替换为实测 n、误差类型、检验与 p 值。</p>
+</body></html>

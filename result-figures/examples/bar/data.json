@@ -1,0 +1,16 @@
+{
+  "_comment": "虚构示例数据（FICTIONAL EXAMPLE DATA）：仅用于演示绘图规范，不代表任何真实实验结果。",
+  "chart": "bar",
+  "categories": ["Dataset A", "Dataset B", "Dataset C"],
+  "x_label": "",
+  "y_label": "Score (a.u.)",
+  "y_min": 0,
+  "annotate_values": true,
+  "series": [
+    {"name": "Baseline", "values": [62.4, 58.1, 55.6], "errors": [1.8, 2.1, 1.6]},
+    {"name": "Method A", "values": [66.0, 61.3, 58.9], "errors": [1.5, 1.9, 1.7]},
+    {"name": "Method B", "values": [68.7, 64.2, 61.0], "errors": [1.4, 1.6, 1.5]},
+    {"name": "Method C", "values": [70.5, 66.8, 63.4], "errors": [1.2, 1.5, 1.3]},
+    {"name": "Ours", "values": [76.2, 72.4, 69.1], "errors": [1.1, 1.3, 1.2], "highlight": true}
+  ]
+}

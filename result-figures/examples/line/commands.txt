@@ -1,0 +1,6 @@
+# 折线图前后对照生成命令（在 result-figures/ 目录下执行）
+# 输入：data.csv（虚构示例数据；# highlight: Ours 指定主角）
+python scripts/redraw.py --data examples/line/data.csv --chart line \
+    --both --name line --formats png,pdf --gray-check
+
+# 产物：line_before.png/.pdf/.gray.png 与 line_after.png/.pdf/.gray.png

@@ -1,0 +1,4849 @@
+{
+  "metadata": {
+    "source": "latkes/ai-research-index-iclr-openreview",
+    "source_file": "latkes_iclr2025_reviews.jsonl",
+    "input_sha256": "85fa02293cfb718b492120deb9554b5507caec09e6524867245716b6749120c7",
+    "random_seed": 20251225,
+    "decision_scope": "仅使用 JSONL kind=decision 的 Accept/Reject，其他决策单列为 no_decision",
+    "paper_unit": "每篇论文把所有 kind=review 的评分和三个分项分取平均，再与 kind=decision 连接",
+    "model_note": "岭逻辑回归只描述关联。特征为论文平均总分、soundness、presentation、contribution，全部标准化后拟合",
+    "contrast_definitions": {
+      "low_presentation_high_soundness_and_contribution": "论文平均 presentation <= 2.5 且 soundness >= 3.0 且 contribution >= 3.0",
+      "high_presentation_low_contribution": "论文平均 presentation >= 3.0 且 contribution <= 2.5"
+    }
+  },
+  "counts": {
+    "papers_in_jsonl": 11672,
+    "reviews_in_jsonl": 46748,
+    "meta_reviews_in_jsonl": 8727,
+    "papers_by_status": {
+      "no_decision": 2945,
+      "accepted": 3708,
+      "rejected": 5019
+    },
+    "reviews_by_status": {
+      "no_decision": 11397,
+      "accepted": 14955,
+      "rejected": 20396
+    },
+    "meta_reviews_by_paper_status": {
+      "accepted": 3707,
+      "rejected": 5019,
+      "no_decision": 1
+    },
+    "papers_with_no_meta_review": 2945
+  },
+  "no_decision_administrative_records": {
+    "withdrawal_confirmation": 2871,
+    "desk_reject_comments": 70,
+    "revert_withdrawal_confirmation+withdrawal_confirmation": 4
+  },
+  "subscore_relationships": {
+    "paper_n_complete": 8727,
+    "by_status": {
+      "accepted": {
+        "papers": 3708,
+        "mean_rating": 6.456913,
+        "mean_soundness": 2.906138,
+        "mean_presentation": 2.896227,
+        "mean_contribution": 2.715318
+      },
+      "rejected": {
+        "papers": 5019,
+        "mean_rating": 4.797711,
+        "mean_soundness": 2.495703,
+        "mean_presentation": 2.540851,
+        "mean_contribution": 2.260062
+      }
+    },
+    "features": {
+      "rating": {
+        "n": 8727,
+        "mean": 5.502686,
+        "pearson_with_acceptance": 0.70488,
+        "auc_for_acceptance": 0.944224,
+        "accepted_mean": 6.456913,
+        "rejected_mean": 4.797711
+      },
+      "soundness": {
+        "n": 8727,
+        "mean": 2.670092,
+        "pearson_with_acceptance": 0.50084,
+        "auc_for_acceptance": 0.797893,
+        "accepted_mean": 2.906138,
+        "rejected_mean": 2.495703
+      },
+      "presentation": {
+        "n": 8727,
+        "mean": 2.691846,
+        "pearson_with_acceptance": 0.394548,
+        "auc_for_acceptance": 0.729005,
+        "accepted_mean": 2.896227,
+        "rejected_mean": 2.540851
+      },
+      "contribution": {
+        "n": 8727,
+        "mean": 2.453495,
+        "pearson_with_acceptance": 0.536751,
+        "auc_for_acceptance": 0.818303,
+        "accepted_mean": 2.715318,
+        "rejected_mean": 2.260062
+      }
+    },
+    "review_n_complete": 46748,
+    "review_correlations_with_rating": {
+      "soundness": 0.60683,
+      "presentation": 0.490619,
+      "contribution": 0.663442
+    },
+    "paper_correlations_with_rating": {
+      "soundness": 0.714305,
+      "presentation": 0.577853,
+      "contribution": 0.751343
+    },
+    "model": {
+      "n": 8727,
+      "features": [
+        "total_rating",
+        "soundness",
+        "presentation",
+        "contribution"
+      ],
+      "standardization": "每个论文平均分减去样本均值，再除以样本标准差",
+      "ridge_lambda": 1.0,
+      "intercept": -1.073615,
+      "standardized_coefficients": {
+        "total_rating": 3.840786,
+        "soundness": 0.055202,
+        "presentation": 0.041045,
+        "contribution": 0.126467
+      },
+      "odds_ratio_per_one_sd": {
+        "total_rating": 46.562046,
+        "soundness": 1.056754,
+        "presentation": 1.041899,
+        "contribution": 1.134812
+      },
+      "strongest_by_absolute_coefficient": [
+        "total_rating",
+        "contribution",
+        "soundness",
+        "presentation"
+      ],
+      "training_auc": 0.944852
+    },
+    "subscores_only_model": {
+      "n": 8727,
+      "features": [
+        "soundness",
+        "presentation",
+        "contribution"
+      ],
+      "standardization": "每个论文平均分减去样本均值，再除以样本标准差",
+      "ridge_lambda": 1.0,
+      "intercept": -0.540976,
+      "standardized_coefficients": {
+        "soundness": 0.786167,
+        "presentation": 0.397018,
+        "contribution": 1.111686
+      },
+      "odds_ratio_per_one_sd": {
+        "soundness": 2.194967,
+        "presentation": 1.487382,
+        "contribution": 3.03948
+      },
+      "strongest_by_absolute_coefficient": [
+        "contribution",
+        "soundness",
+        "presentation"
+      ],
+      "training_auc": 0.853959
+    },
+    "contrast_classes": {
+      "low_presentation_high_soundness_and_contribution": {
+        "definition_unit": "paper mean subscore",
+        "n": 98,
+        "accepted": 77,
+        "rejected": 21,
+        "acceptance_rate": 78.5714
+      },
+      "high_presentation_low_contribution": {
+        "definition_unit": "paper mean subscore",
+        "n": 1342,
+        "accepted": 533,
+        "rejected": 809,
+        "acceptance_rate": 39.7168
+      }
+    },
+    "near_line": {
+      "range": {
+        "n": 3535,
+        "accepted": 2135,
+        "rejected": 1400,
+        "acceptance_rate": 60.396
+      },
+      "at_exact_total": {
+        "5.5": {
+          "n": 541,
+          "accepted": 88,
+          "rejected": 453,
+          "acceptance_rate": 16.2662
+        },
+        "6.0": {
+          "n": 859,
+          "accepted": 624,
+          "rejected": 235,
+          "acceptance_rate": 72.6426
+        },
+        "6.5": {
+          "n": 475,
+          "accepted": 451,
+          "rejected": 24,
+          "acceptance_rate": 94.9474
+        }
+      }
+    },
+    "disagreement_in_near_line": {
+      "high": {
+        "n": 226,
+        "accepted": 127,
+        "rejected": 99,
+        "acceptance_rate": 56.1947
+      },
+      "other": {
+        "n": 3309,
+        "accepted": 2008,
+        "rejected": 1301,
+        "acceptance_rate": 60.683
+      }
+    },
+    "presentation_same_score": {
+      "quarter_point_cells": {
+        "groups_order": [
+          "[2.50,2.75)",
+          "[2.75,3.00)"
+        ],
+        "eligible_groups": [
+          {
+            "n": 703,
+            "accepted": 380,
+            "rejected": 323,
+            "acceptance_rate": 54.0541
+          },
+          {
+            "n": 884,
+            "accepted": 534,
+            "rejected": 350,
+            "acceptance_rate": 60.4072
+          }
+        ],
+        "cells": 85,
+        "groups_on_overlap": [
+          {
+            "n": 670,
+            "accepted": 364,
+            "rejected": 306,
+            "acceptance_rate": 54.3284
+          },
+          {
+            "n": 845,
+            "accepted": 509,
+            "rejected": 336,
+            "acceptance_rate": 60.2367
+          }
+        ],
+        "weight_each_arm": 571,
+        "weighted_acceptance_rates": [
+          55.986,
+          55.6489
+        ],
+        "weighted_difference_percentage_points": -0.3371,
+        "bootstrap_95_interval_percentage_points": [
+          -4.1884,
+          3.7718
+        ],
+        "by_cell": [
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 5,
+                "accepted": 0,
+                "rejected": 5,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 14,
+                "accepted": 5,
+                "rejected": 9,
+                "acceptance_rate": 35.7143
+              },
+              {
+                "n": 7,
+                "accepted": 0,
+                "rejected": 7,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 12,
+                "accepted": 6,
+                "rejected": 6,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 1,
+                "rejected": 10,
+                "acceptance_rate": 9.0909
+              },
+              {
+                "n": 12,
+                "accepted": 2,
+                "rejected": 10,
+                "acceptance_rate": 16.6667
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 22,
+                "accepted": 4,
+                "rejected": 18,
+                "acceptance_rate": 18.1818
+              },
+              {
+                "n": 17,
+                "accepted": 4,
+                "rejected": 13,
+                "acceptance_rate": 23.5294
+              }
+            ],
+            "weight": 17
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 33,
+                "accepted": 3,
+                "rejected": 30,
+                "acceptance_rate": 9.0909
+              },
+              {
+                "n": 29,
+                "accepted": 4,
+                "rejected": 25,
+                "acceptance_rate": 13.7931
+              }
+            ],
+            "weight": 29
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 8,
+                "accepted": 1,
+                "rejected": 7,
+                "acceptance_rate": 12.5
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 1,
+                "rejected": 5,
+                "acceptance_rate": 16.6667
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 1,
+                "rejected": 10,
+                "acceptance_rate": 9.0909
+              },
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 15,
+                "accepted": 3,
+                "rejected": 12,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 21,
+                "accepted": 6,
+                "rejected": 15,
+                "acceptance_rate": 28.5714
+              }
+            ],
+            "weight": 15
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 2,
+                "rejected": 9,
+                "acceptance_rate": 18.1818
+              },
+              {
+                "n": 18,
+                "accepted": 4,
+                "rejected": 14,
+                "acceptance_rate": 22.2222
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 14,
+                "accepted": 2,
+                "rejected": 12,
+                "acceptance_rate": 14.2857
+              },
+              {
+                "n": 16,
+                "accepted": 3,
+                "rejected": 13,
+                "acceptance_rate": 18.75
+              }
+            ],
+            "weight": 14
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 2,
+                "rejected": 5,
+                "acceptance_rate": 28.5714
+              },
+              {
+                "n": 5,
+                "accepted": 2,
+                "rejected": 3,
+                "acceptance_rate": 40.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 0,
+                "rejected": 6,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 8,
+                "accepted": 3,
+                "rejected": 5,
+                "acceptance_rate": 37.5
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 20,
+                "accepted": 4,
+                "rejected": 16,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 8,
+                "accepted": 3,
+                "rejected": 5,
+                "acceptance_rate": 37.5
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 0,
+                "rejected": 4,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 1,
+                "rejected": 5,
+                "acceptance_rate": 16.6667
+              },
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 3,
+                "rejected": 2,
+                "acceptance_rate": 60.0
+              },
+              {
+                "n": 11,
+                "accepted": 7,
+                "rejected": 4,
+                "acceptance_rate": 63.6364
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 13,
+                "accepted": 8,
+                "rejected": 5,
+                "acceptance_rate": 61.5385
+              },
+              {
+                "n": 8,
+                "accepted": 3,
+                "rejected": 5,
+                "acceptance_rate": 37.5
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 10,
+                "accepted": 7,
+                "rejected": 3,
+                "acceptance_rate": 70.0
+              },
+              {
+                "n": 21,
+                "accepted": 10,
+                "rejected": 11,
+                "acceptance_rate": 47.619
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 2,
+                "rejected": 7,
+                "acceptance_rate": 22.2222
+              },
+              {
+                "n": 7,
+                "accepted": 1,
+                "rejected": 6,
+                "acceptance_rate": 14.2857
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 4,
+                "accepted": 0,
+                "rejected": 4,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 10,
+                "accepted": 5,
+                "rejected": 5,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 16,
+                "accepted": 7,
+                "rejected": 9,
+                "acceptance_rate": 43.75
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 18,
+                "accepted": 6,
+                "rejected": 12,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 24,
+                "accepted": 11,
+                "rejected": 13,
+                "acceptance_rate": 45.8333
+              }
+            ],
+            "weight": 18
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 18,
+                "accepted": 4,
+                "rejected": 14,
+                "acceptance_rate": 22.2222
+              },
+              {
+                "n": 11,
+                "accepted": 5,
+                "rejected": 6,
+                "acceptance_rate": 45.4545
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 1,
+                "rejected": 4,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 11,
+                "accepted": 3,
+                "rejected": 8,
+                "acceptance_rate": 27.2727
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 3,
+                "rejected": 3,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 15,
+                "accepted": 9,
+                "rejected": 6,
+                "acceptance_rate": 60.0
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 4,
+                "rejected": 5,
+                "acceptance_rate": 44.4444
+              },
+              {
+                "n": 15,
+                "accepted": 10,
+                "rejected": 5,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 9
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              3.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.25,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 6,
+                "accepted": 6,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              },
+              {
+                "n": 4,
+                "accepted": 4,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 22,
+                "accepted": 18,
+                "rejected": 4,
+                "acceptance_rate": 81.8182
+              },
+              {
+                "n": 10,
+                "accepted": 5,
+                "rejected": 5,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 17,
+                "accepted": 14,
+                "rejected": 3,
+                "acceptance_rate": 82.3529
+              },
+              {
+                "n": 15,
+                "accepted": 10,
+                "rejected": 5,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 15
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 5,
+                "rejected": 3,
+                "acceptance_rate": 62.5
+              },
+              {
+                "n": 9,
+                "accepted": 5,
+                "rejected": 4,
+                "acceptance_rate": 55.5556
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 5,
+                "rejected": 1,
+                "acceptance_rate": 83.3333
+              },
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 10,
+                "accepted": 9,
+                "rejected": 1,
+                "acceptance_rate": 90.0
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 16,
+                "accepted": 11,
+                "rejected": 5,
+                "acceptance_rate": 68.75
+              },
+              {
+                "n": 33,
+                "accepted": 19,
+                "rejected": 14,
+                "acceptance_rate": 57.5758
+              }
+            ],
+            "weight": 16
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 6,
+                "rejected": 5,
+                "acceptance_rate": 54.5455
+              },
+              {
+                "n": 23,
+                "accepted": 16,
+                "rejected": 7,
+                "acceptance_rate": 69.5652
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 5,
+                "rejected": 2,
+                "acceptance_rate": 71.4286
+              },
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 14,
+                "accepted": 11,
+                "rejected": 3,
+                "acceptance_rate": 78.5714
+              },
+              {
+                "n": 14,
+                "accepted": 10,
+                "rejected": 4,
+                "acceptance_rate": 71.4286
+              }
+            ],
+            "weight": 14
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 21,
+                "accepted": 19,
+                "rejected": 2,
+                "acceptance_rate": 90.4762
+              },
+              {
+                "n": 26,
+                "accepted": 21,
+                "rejected": 5,
+                "acceptance_rate": 80.7692
+              }
+            ],
+            "weight": 21
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 14,
+                "accepted": 12,
+                "rejected": 2,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 24,
+                "accepted": 17,
+                "rejected": 7,
+                "acceptance_rate": 70.8333
+              }
+            ],
+            "weight": 14
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 10,
+                "accepted": 8,
+                "rejected": 2,
+                "acceptance_rate": 80.0
+              },
+              {
+                "n": 10,
+                "accepted": 6,
+                "rejected": 4,
+                "acceptance_rate": 60.0
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 7,
+                "accepted": 4,
+                "rejected": 3,
+                "acceptance_rate": 57.1429
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 3,
+                "rejected": 1,
+                "acceptance_rate": 75.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 13,
+                "accepted": 11,
+                "rejected": 2,
+                "acceptance_rate": 84.6154
+              },
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 14,
+                "accepted": 12,
+                "rejected": 2,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 4,
+                "rejected": 2,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 7,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 11,
+                "accepted": 10,
+                "rejected": 1,
+                "acceptance_rate": 90.9091
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 18,
+                "accepted": 16,
+                "rejected": 2,
+                "acceptance_rate": 88.8889
+              },
+              {
+                "n": 39,
+                "accepted": 35,
+                "rejected": 4,
+                "acceptance_rate": 89.7436
+              }
+            ],
+            "weight": 18
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 17,
+                "accepted": 16,
+                "rejected": 1,
+                "acceptance_rate": 94.1176
+              },
+              {
+                "n": 34,
+                "accepted": 31,
+                "rejected": 3,
+                "acceptance_rate": 91.1765
+              }
+            ],
+            "weight": 17
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 5,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 12,
+                "accepted": 12,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              3.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 9,
+                "accepted": 6,
+                "rejected": 3,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 18,
+                "accepted": 13,
+                "rejected": 5,
+                "acceptance_rate": 72.2222
+              },
+              {
+                "n": 26,
+                "accepted": 26,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 18
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 16,
+                "accepted": 16,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 39,
+                "accepted": 35,
+                "rejected": 4,
+                "acceptance_rate": 89.7436
+              }
+            ],
+            "weight": 16
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 9,
+                "rejected": 2,
+                "acceptance_rate": 81.8182
+              },
+              {
+                "n": 33,
+                "accepted": 29,
+                "rejected": 4,
+                "acceptance_rate": 87.8788
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 7,
+                "accepted": 7,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 11,
+                "accepted": 7,
+                "rejected": 4,
+                "acceptance_rate": 63.6364
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.25,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 3
+          }
+        ]
+      },
+      "exact_total_sensitivity": {
+        "groups_order": [
+          "[2.50,2.75)",
+          "[2.75,3.00)"
+        ],
+        "eligible_groups": [
+          {
+            "n": 703,
+            "accepted": 380,
+            "rejected": 323,
+            "acceptance_rate": 54.0541
+          },
+          {
+            "n": 884,
+            "accepted": 534,
+            "rejected": 350,
+            "acceptance_rate": 60.4072
+          }
+        ],
+        "cells": 121,
+        "groups_on_overlap": [
+          {
+            "n": 574,
+            "accepted": 315,
+            "rejected": 259,
+            "acceptance_rate": 54.878
+          },
+          {
+            "n": 778,
+            "accepted": 459,
+            "rejected": 319,
+            "acceptance_rate": 58.9974
+          }
+        ],
+        "weight_each_arm": 504,
+        "weighted_acceptance_rates": [
+          55.5589,
+          55.6459
+        ],
+        "weighted_difference_percentage_points": 0.0871,
+        "bootstrap_95_interval_percentage_points": [
+          -4.0955,
+          4.4021
+        ],
+        "by_cell": [
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 4,
+                "accepted": 0,
+                "rejected": 4,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 1,
+                "rejected": 5,
+                "acceptance_rate": 16.6667
+              },
+              {
+                "n": 6,
+                "accepted": 0,
+                "rejected": 6,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 3,
+                "rejected": 4,
+                "acceptance_rate": 42.8571
+              },
+              {
+                "n": 5,
+                "accepted": 1,
+                "rejected": 4,
+                "acceptance_rate": 20.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 1,
+                "rejected": 5,
+                "acceptance_rate": 16.6667
+              },
+              {
+                "n": 9,
+                "accepted": 1,
+                "rejected": 8,
+                "acceptance_rate": 11.1111
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 16,
+                "accepted": 1,
+                "rejected": 15,
+                "acceptance_rate": 6.25
+              },
+              {
+                "n": 14,
+                "accepted": 3,
+                "rejected": 11,
+                "acceptance_rate": 21.4286
+              }
+            ],
+            "weight": 14
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 16,
+                "accepted": 1,
+                "rejected": 15,
+                "acceptance_rate": 6.25
+              },
+              {
+                "n": 27,
+                "accepted": 4,
+                "rejected": 23,
+                "acceptance_rate": 14.8148
+              }
+            ],
+            "weight": 16
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 1,
+                "rejected": 4,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 8,
+                "accepted": 1,
+                "rejected": 7,
+                "acceptance_rate": 12.5
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 1,
+                "rejected": 8,
+                "acceptance_rate": 11.1111
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 12,
+                "accepted": 2,
+                "rejected": 10,
+                "acceptance_rate": 16.6667
+              },
+              {
+                "n": 17,
+                "accepted": 3,
+                "rejected": 14,
+                "acceptance_rate": 17.6471
+              }
+            ],
+            "weight": 12
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 1,
+                "rejected": 7,
+                "acceptance_rate": 12.5
+              },
+              {
+                "n": 14,
+                "accepted": 3,
+                "rejected": 11,
+                "acceptance_rate": 21.4286
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 12,
+                "accepted": 1,
+                "rejected": 11,
+                "acceptance_rate": 8.3333
+              },
+              {
+                "n": 14,
+                "accepted": 2,
+                "rejected": 12,
+                "acceptance_rate": 14.2857
+              }
+            ],
+            "weight": 12
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 7,
+                "accepted": 3,
+                "rejected": 4,
+                "acceptance_rate": 42.8571
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 15,
+                "accepted": 3,
+                "rejected": 12,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 8,
+                "accepted": 3,
+                "rejected": 5,
+                "acceptance_rate": 37.5
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 0,
+                "rejected": 4,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.5,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.25,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 4,
+                "accepted": 3,
+                "rejected": 1,
+                "acceptance_rate": 75.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.6,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.666667,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 0,
+                "rejected": 3,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 3,
+                "rejected": 2,
+                "acceptance_rate": 60.0
+              },
+              {
+                "n": 8,
+                "accepted": 6,
+                "rejected": 2,
+                "acceptance_rate": 75.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              },
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 10,
+                "accepted": 5,
+                "rejected": 5,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 7,
+                "accepted": 3,
+                "rejected": 4,
+                "acceptance_rate": 42.8571
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 3,
+                "rejected": 2,
+                "acceptance_rate": 60.0
+              },
+              {
+                "n": 19,
+                "accepted": 9,
+                "rejected": 10,
+                "acceptance_rate": 47.3684
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 2,
+                "rejected": 7,
+                "acceptance_rate": 22.2222
+              },
+              {
+                "n": 6,
+                "accepted": 1,
+                "rejected": 5,
+                "acceptance_rate": 16.6667
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 4,
+                "accepted": 0,
+                "rejected": 4,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 4,
+                "rejected": 5,
+                "acceptance_rate": 44.4444
+              },
+              {
+                "n": 15,
+                "accepted": 7,
+                "rejected": 8,
+                "acceptance_rate": 46.6667
+              }
+            ],
+            "weight": 9
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 13,
+                "accepted": 4,
+                "rejected": 9,
+                "acceptance_rate": 30.7692
+              },
+              {
+                "n": 20,
+                "accepted": 10,
+                "rejected": 10,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 13
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 16,
+                "accepted": 3,
+                "rejected": 13,
+                "acceptance_rate": 18.75
+              },
+              {
+                "n": 10,
+                "accepted": 4,
+                "rejected": 6,
+                "acceptance_rate": 40.0
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 1,
+                "rejected": 2,
+                "acceptance_rate": 33.3333
+              },
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 1,
+                "rejected": 4,
+                "acceptance_rate": 20.0
+              },
+              {
+                "n": 11,
+                "accepted": 3,
+                "rejected": 8,
+                "acceptance_rate": 27.2727
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 2,
+                "rejected": 3,
+                "acceptance_rate": 40.0
+              },
+              {
+                "n": 11,
+                "accepted": 7,
+                "rejected": 4,
+                "acceptance_rate": 63.6364
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 4,
+                "rejected": 4,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 13,
+                "accepted": 8,
+                "rejected": 5,
+                "acceptance_rate": 61.5385
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.0,
+              3.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.75,
+              3.25,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 2,
+                "accepted": 0,
+                "rejected": 2,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              },
+              {
+                "n": 4,
+                "accepted": 1,
+                "rejected": 3,
+                "acceptance_rate": 25.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.8,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              5.833333,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              },
+              {
+                "n": 6,
+                "accepted": 6,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              },
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 22,
+                "accepted": 18,
+                "rejected": 4,
+                "acceptance_rate": 81.8182
+              },
+              {
+                "n": 10,
+                "accepted": 5,
+                "rejected": 5,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 15,
+                "accepted": 12,
+                "rejected": 3,
+                "acceptance_rate": 80.0
+              },
+              {
+                "n": 14,
+                "accepted": 9,
+                "rejected": 5,
+                "acceptance_rate": 64.2857
+              }
+            ],
+            "weight": 14
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 4,
+                "rejected": 3,
+                "acceptance_rate": 57.1429
+              },
+              {
+                "n": 8,
+                "accepted": 4,
+                "rejected": 4,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.5,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 5,
+                "rejected": 1,
+                "acceptance_rate": 83.3333
+              },
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 5,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 8,
+                "accepted": 7,
+                "rejected": 1,
+                "acceptance_rate": 87.5
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 15,
+                "accepted": 10,
+                "rejected": 5,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 28,
+                "accepted": 15,
+                "rejected": 13,
+                "acceptance_rate": 53.5714
+              }
+            ],
+            "weight": 15
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 11,
+                "accepted": 6,
+                "rejected": 5,
+                "acceptance_rate": 54.5455
+              },
+              {
+                "n": 22,
+                "accepted": 16,
+                "rejected": 6,
+                "acceptance_rate": 72.7273
+              }
+            ],
+            "weight": 11
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 5,
+                "rejected": 2,
+                "acceptance_rate": 71.4286
+              },
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 13,
+                "accepted": 10,
+                "rejected": 3,
+                "acceptance_rate": 76.9231
+              },
+              {
+                "n": 13,
+                "accepted": 9,
+                "rejected": 4,
+                "acceptance_rate": 69.2308
+              }
+            ],
+            "weight": 13
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 18,
+                "accepted": 16,
+                "rejected": 2,
+                "acceptance_rate": 88.8889
+              },
+              {
+                "n": 22,
+                "accepted": 18,
+                "rejected": 4,
+                "acceptance_rate": 81.8182
+              }
+            ],
+            "weight": 18
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 12,
+                "accepted": 10,
+                "rejected": 2,
+                "acceptance_rate": 83.3333
+              },
+              {
+                "n": 22,
+                "accepted": 15,
+                "rejected": 7,
+                "acceptance_rate": 68.1818
+              }
+            ],
+            "weight": 12
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 9,
+                "accepted": 7,
+                "rejected": 2,
+                "acceptance_rate": 77.7778
+              },
+              {
+                "n": 9,
+                "accepted": 6,
+                "rejected": 3,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 9
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 7,
+                "accepted": 4,
+                "rejected": 3,
+                "acceptance_rate": 57.1429
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.0,
+              3.25,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.166667,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.2,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.25,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.25,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 4,
+                "accepted": 4,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 7,
+                "rejected": 1,
+                "acceptance_rate": 87.5
+              },
+              {
+                "n": 6,
+                "accepted": 5,
+                "rejected": 1,
+                "acceptance_rate": 83.3333
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 10,
+                "accepted": 8,
+                "rejected": 2,
+                "acceptance_rate": 80.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 6,
+                "rejected": 2,
+                "acceptance_rate": 75.0
+              },
+              {
+                "n": 18,
+                "accepted": 15,
+                "rejected": 3,
+                "acceptance_rate": 83.3333
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 4,
+                "rejected": 1,
+                "acceptance_rate": 80.0
+              },
+              {
+                "n": 16,
+                "accepted": 14,
+                "rejected": 2,
+                "acceptance_rate": 87.5
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              2.75,
+              3.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 4,
+                "accepted": 2,
+                "rejected": 2,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 5,
+                "rejected": 3,
+                "acceptance_rate": 62.5
+              },
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 7,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 13,
+                "accepted": 10,
+                "rejected": 3,
+                "acceptance_rate": 76.9231
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 10,
+                "accepted": 7,
+                "rejected": 3,
+                "acceptance_rate": 70.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.25,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 6,
+                "accepted": 2,
+                "rejected": 4,
+                "acceptance_rate": 33.3333
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.333333,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              2.5,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 0,
+                "rejected": 1,
+                "acceptance_rate": 0.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 3,
+                "accepted": 2,
+                "rejected": 1,
+                "acceptance_rate": 66.6667
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 1,
+                "accepted": 1,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 1
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.4,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 7,
+                "accepted": 6,
+                "rejected": 1,
+                "acceptance_rate": 85.7143
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              2.5,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 2,
+                "accepted": 2,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              2.75,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 4,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 6,
+                "accepted": 6,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              2.75,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 19,
+                "accepted": 19,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 8
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              2.75,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 10,
+                "accepted": 10,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 15,
+                "accepted": 15,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 10
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              2.75,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 4,
+                "accepted": 4,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 8,
+                "accepted": 8,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 4
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              3.0,
+              2.25
+            ],
+            "groups": [
+              {
+                "n": 3,
+                "accepted": 3,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 4,
+                "accepted": 3,
+                "rejected": 1,
+                "acceptance_rate": 75.0
+              }
+            ],
+            "weight": 3
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              3.0,
+              2.5
+            ],
+            "groups": [
+              {
+                "n": 6,
+                "accepted": 5,
+                "rejected": 1,
+                "acceptance_rate": 83.3333
+              },
+              {
+                "n": 15,
+                "accepted": 15,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 6
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              3.0,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 7,
+                "accepted": 7,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 19,
+                "accepted": 19,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 7
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              3.0,
+              3.0
+            ],
+            "groups": [
+              {
+                "n": 5,
+                "accepted": 5,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              },
+              {
+                "n": 16,
+                "accepted": 16,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 5
+          },
+          {
+            "score_cell_lower_bounds": [
+              6.5,
+              3.25,
+              2.75
+            ],
+            "groups": [
+              {
+                "n": 2,
+                "accepted": 1,
+                "rejected": 1,
+                "acceptance_rate": 50.0
+              },
+              {
+                "n": 5,
+                "accepted": 5,
+                "rejected": 0,
+                "acceptance_rate": 100.0
+              }
+            ],
+            "weight": 2
+          }
+        ]
+      }
+    }
+  }
+}

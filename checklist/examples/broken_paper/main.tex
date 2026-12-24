@@ -1,0 +1,48 @@
+\documentclass[10pt]{article}
+\usepackage{graphicx}
+
+\title{A Deliberately Broken Example}
+\author{Example Author}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+TODO: rewrite the introduction before submission.
+We compare our method with baselines \cite{missing2025}.
+The proposed method is best on all datasets; see Figure~\ref{fig:bad}.
+
+\section{Results}
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/small.png}
+  \caption{Results of the proposed method.}
+  \label{fig:bad}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/does_not_exist.png}
+  \label{fig:missing-caption}
+\end{figure}
+
+\begin{table}[t]
+  \caption{Numbers from the experiment. {{STAT:mean_improvement}} [填：p value]%
+  FIXME: verify the denominator of the relative gain.}
+  \label{tab:dup}
+  \begin{tabular}{lcc}
+    Method & Score & Gain \\
+    Baseline & 70 & -- \\
+    Ours & 88 & 25.7\% \\
+  \end{tabular}
+\end{table}
+
+\begin{table}[t]
+  \caption{Another table with a duplicated label.}
+  \label{tab:dup}
+\end{table}
+
+As shown in Table~\ref{tab:ghost}, the numbers need checking.
+
+\end{document}

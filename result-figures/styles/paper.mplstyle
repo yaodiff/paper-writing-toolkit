@@ -1,0 +1,62 @@
+# 论文结果图推荐样式（after）
+# 由 scripts/redraw.py 在 --style after（默认）时加载。
+# 目标：色觉友好、主角突出、矢量字体可编辑、黑白打印仍可辨。
+# 颜色为 Okabe-Ito 色板的主色 + 灰阶，跨方向（CS / 生物 / 材料）通用。
+
+# ---- 字体：无衬线优先；按目标期刊可在 SKILL.md 指引下改为衬线 ----
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, Liberation Sans, "DejaVu Sans", "Noto Sans CJK SC"
+font.size: 10.5
+axes.titlesize: 11
+axes.labelsize: 10.5
+xtick.labelsize: 9.5
+ytick.labelsize: 9.5
+legend.fontsize: 9.5
+figure.titlesize: 11
+
+# ---- 坐标轴：去掉上、右边框，细线 ----
+axes.spines.top: False
+axes.spines.right: False
+axes.linewidth: 0.8
+axes.edgecolor: "#33383D"
+axes.labelcolor: "#1F2328"
+text.color: "#1F2328"
+xtick.color: "#33383D"
+ytick.color: "#33383D"
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 3.0
+ytick.major.size: 3.0
+xtick.major.width: 0.8
+ytick.major.width: 0.8
+
+# ---- 线条与图例 ----
+lines.linewidth: 2.0
+lines.markersize: 5
+legend.frameon: False
+legend.handlelength: 1.4
+legend.columnspacing: 1.2
+legend.borderaxespad: 0.4
+
+# ---- 颜色循环（多组并列时使用；单主角场景由脚本显式指定灰阶） ----
+# 注意：mplstyle 解析器会把行内 # 当注释，无法在此直接写 hex 色板；
+# 色板由 scripts/redraw.py 的 OKABE_ITO 常量通过 rcParams 设置。
+
+# ---- 网格：仅横向浅灰，置于数据下层 ----
+axes.grid: False
+grid.color: "#E5E8EC"
+grid.linewidth: 0.8
+axes.axisbelow: True
+
+# ---- 热力图：viridis 色觉友好且灰度单调（禁用 jet / rainbow） ----
+image.cmap: viridis
+image.aspect: auto
+
+# ---- 导出：300 dpi 位图 + 矢量 PDF/SVG，文字转 TrueType/不转曲 ----
+figure.dpi: 150
+savefig.dpi: 300
+savefig.bbox: tight
+savefig.pad_inches: 0.05
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none

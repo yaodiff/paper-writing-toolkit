@@ -1,0 +1,3362 @@
+{
+  "chair": {
+    "groups": {
+      "accepted": {
+        "n": 80,
+        "mean_rating": 5.2058,
+        "reasons": {
+          "novelty_or_contribution": {
+            "n": 68,
+            "den": 80,
+            "pct": 85.0
+          },
+          "evidence_or_experiment": {
+            "n": 46,
+            "den": 80,
+            "pct": 57.5
+          },
+          "soundness_or_correctness": {
+            "n": 17,
+            "den": 80,
+            "pct": 21.25
+          },
+          "review_consensus_or_score": {
+            "n": 7,
+            "den": 80,
+            "pct": 8.75
+          },
+          "scope_or_fit": {
+            "n": 5,
+            "den": 80,
+            "pct": 6.25
+          },
+          "baseline": {
+            "n": 3,
+            "den": 80,
+            "pct": 3.75
+          }
+        },
+        "any_outcome_supporting_reason": {
+          "n": 78,
+          "den": 80,
+          "pct": 97.5
+        },
+        "minor": {
+          "n": 42,
+          "den": 80,
+          "pct": 52.5
+        },
+        "unresolved": {
+          "n": 24,
+          "den": 80,
+          "pct": 30.0
+        },
+        "contribution_and_evidence": {
+          "n": 40,
+          "den": 80,
+          "pct": 50.0
+        },
+        "high_disagreement": {
+          "n": 10,
+          "reasons": {
+            "soundness_or_correctness": 2,
+            "novelty_or_contribution": 10,
+            "scope_or_fit": 3,
+            "evidence_or_experiment": 2,
+            "review_consensus_or_score": 1
+          }
+        },
+        "novelty_details": {}
+      },
+      "rejected": {
+        "n": 140,
+        "mean_rating": 5.7594,
+        "reasons": {
+          "evidence_or_experiment": {
+            "n": 67,
+            "den": 140,
+            "pct": 47.8571
+          },
+          "novelty_or_contribution": {
+            "n": 61,
+            "den": 140,
+            "pct": 43.5714
+          },
+          "scope_or_fit": {
+            "n": 31,
+            "den": 140,
+            "pct": 22.1429
+          },
+          "baseline": {
+            "n": 29,
+            "den": 140,
+            "pct": 20.7143
+          },
+          "soundness_or_correctness": {
+            "n": 28,
+            "den": 140,
+            "pct": 20.0
+          },
+          "presentation_or_clarity": {
+            "n": 15,
+            "den": 140,
+            "pct": 10.7143
+          },
+          "other": {
+            "n": 3,
+            "den": 140,
+            "pct": 2.1429
+          },
+          "review_consensus_or_score": {
+            "n": 3,
+            "den": 140,
+            "pct": 2.1429
+          }
+        },
+        "any_outcome_supporting_reason": {
+          "n": 140,
+          "den": 140,
+          "pct": 100.0
+        },
+        "minor": {
+          "n": 14,
+          "den": 140,
+          "pct": 10.0
+        },
+        "unresolved": {
+          "n": 103,
+          "den": 140,
+          "pct": 73.5714
+        },
+        "contribution_and_evidence": {
+          "n": 24,
+          "den": 140,
+          "pct": 17.1429
+        },
+        "high_disagreement": {
+          "n": 11,
+          "reasons": {
+            "evidence_or_experiment": 5,
+            "novelty_or_contribution": 7,
+            "scope_or_fit": 4,
+            "baseline": 1,
+            "presentation_or_clarity": 1,
+            "soundness_or_correctness": 1
+          }
+        },
+        "novelty_details": {
+          "limited_significance": {
+            "n": 40,
+            "den": 61,
+            "pct": 65.5738
+          },
+          "component_reuse": {
+            "n": 25,
+            "den": 61,
+            "pct": 40.9836
+          },
+          "prior_work": {
+            "n": 15,
+            "den": 61,
+            "pct": 24.5902
+          },
+          "contribution_unclear": {
+            "n": 10,
+            "den": 61,
+            "pct": 16.3934
+          },
+          "other_or_unspecified": {
+            "n": 6,
+            "den": 61,
+            "pct": 9.8361
+          },
+          "prior_work_omitted": {
+            "n": 1,
+            "den": 61,
+            "pct": 1.6393
+          },
+          "prior_work_underdiscussed": {
+            "n": 1,
+            "den": 61,
+            "pct": 1.6393
+          }
+        }
+      }
+    },
+    "keyword_audit": {
+      "accepted": {
+        "contribution_or_novelty": {
+          "tp": 44,
+          "fp": 3,
+          "fn": 24,
+          "tn": 9,
+          "precision": {
+            "n": 44,
+            "den": 47,
+            "pct": 93.617
+          },
+          "miss_rate": {
+            "n": 24,
+            "den": 68,
+            "pct": 35.2941
+          },
+          "accuracy": {
+            "n": 53,
+            "den": 80,
+            "pct": 66.25
+          },
+          "precision_at_least_80_pct": true
+        },
+        "soundness_or_correctness": {
+          "tp": 9,
+          "fp": 21,
+          "fn": 8,
+          "tn": 42,
+          "precision": {
+            "n": 9,
+            "den": 30,
+            "pct": 30.0
+          },
+          "miss_rate": {
+            "n": 8,
+            "den": 17,
+            "pct": 47.0588
+          },
+          "accuracy": {
+            "n": 51,
+            "den": 80,
+            "pct": 63.75
+          },
+          "precision_at_least_80_pct": false
+        },
+        "evidence_or_experiments": {
+          "tp": 39,
+          "fp": 21,
+          "fn": 8,
+          "tn": 12,
+          "precision": {
+            "n": 39,
+            "den": 60,
+            "pct": 65.0
+          },
+          "miss_rate": {
+            "n": 8,
+            "den": 47,
+            "pct": 17.0213
+          },
+          "accuracy": {
+            "n": 51,
+            "den": 80,
+            "pct": 63.75
+          },
+          "precision_at_least_80_pct": false
+        },
+        "presentation_or_clarity": {
+          "tp": 0,
+          "fp": 22,
+          "fn": 0,
+          "tn": 58,
+          "precision": {
+            "n": 0,
+            "den": 22,
+            "pct": 0.0
+          },
+          "miss_rate": {
+            "n": 0,
+            "den": 0,
+            "pct": null
+          },
+          "accuracy": {
+            "n": 58,
+            "den": 80,
+            "pct": 72.5
+          },
+          "precision_at_least_80_pct": false
+        },
+        "scope_or_fit": {
+          "tp": 3,
+          "fp": 19,
+          "fn": 2,
+          "tn": 56,
+          "precision": {
+            "n": 3,
+            "den": 22,
+            "pct": 13.6364
+          },
+          "miss_rate": {
+            "n": 2,
+            "den": 5,
+            "pct": 40.0
+          },
+          "accuracy": {
+            "n": 59,
+            "den": 80,
+            "pct": 73.75
+          },
+          "precision_at_least_80_pct": false
+        },
+        "review_consensus_or_score": {
+          "tp": 7,
+          "fp": 69,
+          "fn": 0,
+          "tn": 4,
+          "precision": {
+            "n": 7,
+            "den": 76,
+            "pct": 9.2105
+          },
+          "miss_rate": {
+            "n": 0,
+            "den": 7,
+            "pct": 0.0
+          },
+          "accuracy": {
+            "n": 11,
+            "den": 80,
+            "pct": 13.75
+          },
+          "precision_at_least_80_pct": false
+        },
+        "criticism_marked_minor": {
+          "tp": 8,
+          "fp": 2,
+          "fn": 34,
+          "tn": 36,
+          "precision": {
+            "n": 8,
+            "den": 10,
+            "pct": 80.0
+          },
+          "miss_rate": {
+            "n": 34,
+            "den": 42,
+            "pct": 80.9524
+          },
+          "accuracy": {
+            "n": 44,
+            "den": 80,
+            "pct": 55.0
+          },
+          "precision_at_least_80_pct": true
+        },
+        "concern_unresolved_after_response": {
+          "tp": 19,
+          "fp": 19,
+          "fn": 5,
+          "tn": 37,
+          "precision": {
+            "n": 19,
+            "den": 38,
+            "pct": 50.0
+          },
+          "miss_rate": {
+            "n": 5,
+            "den": 24,
+            "pct": 20.8333
+          },
+          "accuracy": {
+            "n": 56,
+            "den": 80,
+            "pct": 70.0
+          },
+          "precision_at_least_80_pct": false
+        }
+      },
+      "rejected": {
+        "contribution_or_novelty": {
+          "tp": 42,
+          "fp": 24,
+          "fn": 19,
+          "tn": 55,
+          "precision": {
+            "n": 42,
+            "den": 66,
+            "pct": 63.6364
+          },
+          "miss_rate": {
+            "n": 19,
+            "den": 61,
+            "pct": 31.1475
+          },
+          "accuracy": {
+            "n": 97,
+            "den": 140,
+            "pct": 69.2857
+          },
+          "precision_at_least_80_pct": false
+        },
+        "soundness_or_correctness": {
+          "tp": 12,
+          "fp": 28,
+          "fn": 16,
+          "tn": 84,
+          "precision": {
+            "n": 12,
+            "den": 40,
+            "pct": 30.0
+          },
+          "miss_rate": {
+            "n": 16,
+            "den": 28,
+            "pct": 57.1429
+          },
+          "accuracy": {
+            "n": 96,
+            "den": 140,
+            "pct": 68.5714
+          },
+          "precision_at_least_80_pct": false
+        },
+        "evidence_or_experiments": {
+          "tp": 76,
+          "fp": 33,
+          "fn": 10,
+          "tn": 21,
+          "precision": {
+            "n": 76,
+            "den": 109,
+            "pct": 69.7248
+          },
+          "miss_rate": {
+            "n": 10,
+            "den": 86,
+            "pct": 11.6279
+          },
+          "accuracy": {
+            "n": 97,
+            "den": 140,
+            "pct": 69.2857
+          },
+          "precision_at_least_80_pct": false
+        },
+        "presentation_or_clarity": {
+          "tp": 10,
+          "fp": 30,
+          "fn": 5,
+          "tn": 95,
+          "precision": {
+            "n": 10,
+            "den": 40,
+            "pct": 25.0
+          },
+          "miss_rate": {
+            "n": 5,
+            "den": 15,
+            "pct": 33.3333
+          },
+          "accuracy": {
+            "n": 105,
+            "den": 140,
+            "pct": 75.0
+          },
+          "precision_at_least_80_pct": false
+        },
+        "scope_or_fit": {
+          "tp": 16,
+          "fp": 45,
+          "fn": 15,
+          "tn": 64,
+          "precision": {
+            "n": 16,
+            "den": 61,
+            "pct": 26.2295
+          },
+          "miss_rate": {
+            "n": 15,
+            "den": 31,
+            "pct": 48.3871
+          },
+          "accuracy": {
+            "n": 80,
+            "den": 140,
+            "pct": 57.1429
+          },
+          "precision_at_least_80_pct": false
+        },
+        "review_consensus_or_score": {
+          "tp": 3,
+          "fp": 126,
+          "fn": 0,
+          "tn": 11,
+          "precision": {
+            "n": 3,
+            "den": 129,
+            "pct": 2.3256
+          },
+          "miss_rate": {
+            "n": 0,
+            "den": 3,
+            "pct": 0.0
+          },
+          "accuracy": {
+            "n": 14,
+            "den": 140,
+            "pct": 10.0
+          },
+          "precision_at_least_80_pct": false
+        },
+        "criticism_marked_minor": {
+          "tp": 7,
+          "fp": 12,
+          "fn": 7,
+          "tn": 114,
+          "precision": {
+            "n": 7,
+            "den": 19,
+            "pct": 36.8421
+          },
+          "miss_rate": {
+            "n": 7,
+            "den": 14,
+            "pct": 50.0
+          },
+          "accuracy": {
+            "n": 121,
+            "den": 140,
+            "pct": 86.4286
+          },
+          "precision_at_least_80_pct": false
+        },
+        "concern_unresolved_after_response": {
+          "tp": 70,
+          "fp": 12,
+          "fn": 33,
+          "tn": 25,
+          "precision": {
+            "n": 70,
+            "den": 82,
+            "pct": 85.3659
+          },
+          "miss_rate": {
+            "n": 33,
+            "den": 103,
+            "pct": 32.0388
+          },
+          "accuracy": {
+            "n": 95,
+            "den": 140,
+            "pct": 67.8571
+          },
+          "precision_at_least_80_pct": true
+        }
+      }
+    },
+    "recode": {
+      "n": 40,
+      "by_status": {
+        "rejected": 25,
+        "accepted": 15
+      },
+      "first_reason_and_direction": {
+        "n": 28,
+        "den": 40,
+        "pct": 70.0,
+        "cohen_kappa": 0.6615
+      },
+      "unordered_reasons_and_directions": {
+        "n": 26,
+        "den": 40,
+        "pct": 65.0,
+        "cohen_kappa": 0.6318
+      },
+      "any_reason_and_direction_overlap": {
+        "n": 36,
+        "den": 40,
+        "pct": 90.0
+      },
+      "reason_fields": {
+        "novelty_or_contribution": {
+          "n": 33,
+          "den": 40,
+          "pct": 82.5,
+          "cohen_kappa": 0.65,
+          "first_positive": 20,
+          "second_positive": 15,
+          "both_positive": 14
+        },
+        "evidence_or_experiment": {
+          "n": 34,
+          "den": 40,
+          "pct": 85.0,
+          "cohen_kappa": 0.6931,
+          "first_positive": 23,
+          "second_positive": 23,
+          "both_positive": 20
+        },
+        "baseline": {
+          "n": 38,
+          "den": 40,
+          "pct": 95.0,
+          "cohen_kappa": 0.8039,
+          "first_positive": 6,
+          "second_positive": 6,
+          "both_positive": 5
+        },
+        "scope_or_fit": {
+          "n": 35,
+          "den": 40,
+          "pct": 87.5,
+          "cohen_kappa": 0.5413,
+          "first_positive": 7,
+          "second_positive": 6,
+          "both_positive": 4
+        },
+        "soundness_or_correctness": {
+          "n": 36,
+          "den": 40,
+          "pct": 90.0,
+          "cohen_kappa": 0.7173,
+          "first_positive": 7,
+          "second_positive": 11,
+          "both_positive": 7
+        },
+        "presentation_or_clarity": {
+          "n": 39,
+          "den": 40,
+          "pct": 97.5,
+          "cohen_kappa": 0.875,
+          "first_positive": 4,
+          "second_positive": 5,
+          "both_positive": 4
+        },
+        "review_consensus_or_score": {
+          "n": 37,
+          "den": 40,
+          "pct": 92.5,
+          "cohen_kappa": 0.375,
+          "first_positive": 1,
+          "second_positive": 4,
+          "both_positive": 1
+        },
+        "other": {
+          "n": 40,
+          "den": 40,
+          "pct": 100.0,
+          "cohen_kappa": 1.0,
+          "first_positive": 1,
+          "second_positive": 1,
+          "both_positive": 1
+        }
+      },
+      "minor_criticism": {
+        "n": 36,
+        "den": 40,
+        "pct": 90.0,
+        "cohen_kappa": 0.6875,
+        "first_positive": 8,
+        "second_positive": 8,
+        "both_positive": 6
+      },
+      "unresolved_after_response": {
+        "n": 32,
+        "den": 40,
+        "pct": 80.0,
+        "cohen_kappa": 0.5918,
+        "first_positive": 18,
+        "second_positive": 16,
+        "both_positive": 13
+      }
+    }
+  },
+  "opinions": {
+    "n": 312,
+    "cohorts": {
+      "entire_sample": {
+        "n": 312,
+        "reading_rates": {
+          "baseline": {
+            "n": 116,
+            "den": 312,
+            "pct": 37.1795
+          },
+          "baseline_missing_or_weak": {
+            "n": 116,
+            "den": 312,
+            "pct": 37.1795
+          },
+          "clarity": {
+            "n": 212,
+            "den": 312,
+            "pct": 67.9487
+          },
+          "clarity_definition_or_notation": {
+            "n": 146,
+            "den": 312,
+            "pct": 46.7949
+          },
+          "clarity_writing": {
+            "n": 101,
+            "den": 312,
+            "pct": 32.3718
+          },
+          "experiment": {
+            "n": 258,
+            "den": 312,
+            "pct": 82.6923
+          },
+          "experiment_ablation": {
+            "n": 48,
+            "den": 312,
+            "pct": 15.3846
+          },
+          "experiment_data_validity": {
+            "n": 8,
+            "den": 312,
+            "pct": 2.5641
+          },
+          "experiment_error_analysis": {
+            "n": 33,
+            "den": 312,
+            "pct": 10.5769
+          },
+          "experiment_generalization": {
+            "n": 114,
+            "den": 312,
+            "pct": 36.5385
+          },
+          "experiment_sensitivity_or_tuning": {
+            "n": 55,
+            "den": 312,
+            "pct": 17.6282
+          },
+          "experiment_uncertainty": {
+            "n": 23,
+            "den": 312,
+            "pct": 7.3718
+          },
+          "novelty": {
+            "n": 109,
+            "den": 312,
+            "pct": 34.9359
+          },
+          "novelty_contribution_unclear": {
+            "n": 33,
+            "den": 312,
+            "pct": 10.5769
+          },
+          "novelty_prior_or_incremental": {
+            "n": 79,
+            "den": 312,
+            "pct": 25.3205
+          },
+          "repro_detail_or_code": {
+            "n": 110,
+            "den": 312,
+            "pct": 35.2564
+          },
+          "reproducibility": {
+            "n": 111,
+            "den": 312,
+            "pct": 35.5769
+          },
+          "scope": {
+            "n": 179,
+            "den": 312,
+            "pct": 57.3718
+          },
+          "validity": {
+            "n": 193,
+            "den": 312,
+            "pct": 61.859
+          }
+        },
+        "keyword_audit": {
+          "baseline": {
+            "tp": 67,
+            "fp": 41,
+            "fn": 49,
+            "tn": 155,
+            "precision": {
+              "n": 67,
+              "den": 108,
+              "pct": 62.037
+            },
+            "miss_rate": {
+              "n": 49,
+              "den": 116,
+              "pct": 42.2414
+            },
+            "accuracy": {
+              "n": 222,
+              "den": 312,
+              "pct": 71.1538
+            },
+            "precision_at_least_80_pct": false
+          },
+          "baseline_missing_or_weak": {
+            "tp": 21,
+            "fp": 5,
+            "fn": 95,
+            "tn": 191,
+            "precision": {
+              "n": 21,
+              "den": 26,
+              "pct": 80.7692
+            },
+            "miss_rate": {
+              "n": 95,
+              "den": 116,
+              "pct": 81.8966
+            },
+            "accuracy": {
+              "n": 212,
+              "den": 312,
+              "pct": 67.9487
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity": {
+            "tp": 114,
+            "fp": 24,
+            "fn": 98,
+            "tn": 76,
+            "precision": {
+              "n": 114,
+              "den": 138,
+              "pct": 82.6087
+            },
+            "miss_rate": {
+              "n": 98,
+              "den": 212,
+              "pct": 46.2264
+            },
+            "accuracy": {
+              "n": 190,
+              "den": 312,
+              "pct": 60.8974
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity_definition_or_notation": {
+            "tp": 75,
+            "fp": 42,
+            "fn": 71,
+            "tn": 124,
+            "precision": {
+              "n": 75,
+              "den": 117,
+              "pct": 64.1026
+            },
+            "miss_rate": {
+              "n": 71,
+              "den": 146,
+              "pct": 48.6301
+            },
+            "accuracy": {
+              "n": 199,
+              "den": 312,
+              "pct": 63.7821
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_writing": {
+            "tp": 28,
+            "fp": 7,
+            "fn": 73,
+            "tn": 204,
+            "precision": {
+              "n": 28,
+              "den": 35,
+              "pct": 80.0
+            },
+            "miss_rate": {
+              "n": 73,
+              "den": 101,
+              "pct": 72.2772
+            },
+            "accuracy": {
+              "n": 232,
+              "den": 312,
+              "pct": 74.359
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment": {
+            "tp": 141,
+            "fp": 17,
+            "fn": 117,
+            "tn": 37,
+            "precision": {
+              "n": 141,
+              "den": 158,
+              "pct": 89.2405
+            },
+            "miss_rate": {
+              "n": 117,
+              "den": 258,
+              "pct": 45.3488
+            },
+            "accuracy": {
+              "n": 178,
+              "den": 312,
+              "pct": 57.0513
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_ablation": {
+            "tp": 21,
+            "fp": 5,
+            "fn": 27,
+            "tn": 259,
+            "precision": {
+              "n": 21,
+              "den": 26,
+              "pct": 80.7692
+            },
+            "miss_rate": {
+              "n": 27,
+              "den": 48,
+              "pct": 56.25
+            },
+            "accuracy": {
+              "n": 280,
+              "den": 312,
+              "pct": 89.7436
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_data_validity": {
+            "tp": 2,
+            "fp": 5,
+            "fn": 6,
+            "tn": 299,
+            "precision": {
+              "n": 2,
+              "den": 7,
+              "pct": 28.5714
+            },
+            "miss_rate": {
+              "n": 6,
+              "den": 8,
+              "pct": 75.0
+            },
+            "accuracy": {
+              "n": 301,
+              "den": 312,
+              "pct": 96.4744
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_error_analysis": {
+            "tp": 3,
+            "fp": 0,
+            "fn": 30,
+            "tn": 279,
+            "precision": {
+              "n": 3,
+              "den": 3,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 30,
+              "den": 33,
+              "pct": 90.9091
+            },
+            "accuracy": {
+              "n": 282,
+              "den": 312,
+              "pct": 90.3846
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_generalization": {
+            "tp": 14,
+            "fp": 5,
+            "fn": 100,
+            "tn": 193,
+            "precision": {
+              "n": 14,
+              "den": 19,
+              "pct": 73.6842
+            },
+            "miss_rate": {
+              "n": 100,
+              "den": 114,
+              "pct": 87.7193
+            },
+            "accuracy": {
+              "n": 207,
+              "den": 312,
+              "pct": 66.3462
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_sensitivity_or_tuning": {
+            "tp": 12,
+            "fp": 15,
+            "fn": 43,
+            "tn": 242,
+            "precision": {
+              "n": 12,
+              "den": 27,
+              "pct": 44.4444
+            },
+            "miss_rate": {
+              "n": 43,
+              "den": 55,
+              "pct": 78.1818
+            },
+            "accuracy": {
+              "n": 254,
+              "den": 312,
+              "pct": 81.4103
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_uncertainty": {
+            "tp": 7,
+            "fp": 8,
+            "fn": 16,
+            "tn": 281,
+            "precision": {
+              "n": 7,
+              "den": 15,
+              "pct": 46.6667
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 23,
+              "pct": 69.5652
+            },
+            "accuracy": {
+              "n": 288,
+              "den": 312,
+              "pct": 92.3077
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty": {
+            "tp": 54,
+            "fp": 31,
+            "fn": 55,
+            "tn": 172,
+            "precision": {
+              "n": 54,
+              "den": 85,
+              "pct": 63.5294
+            },
+            "miss_rate": {
+              "n": 55,
+              "den": 109,
+              "pct": 50.4587
+            },
+            "accuracy": {
+              "n": 226,
+              "den": 312,
+              "pct": 72.4359
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_contribution_unclear": {
+            "tp": 11,
+            "fp": 30,
+            "fn": 22,
+            "tn": 249,
+            "precision": {
+              "n": 11,
+              "den": 41,
+              "pct": 26.8293
+            },
+            "miss_rate": {
+              "n": 22,
+              "den": 33,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 260,
+              "den": 312,
+              "pct": 83.3333
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_prior_or_incremental": {
+            "tp": 21,
+            "fp": 25,
+            "fn": 58,
+            "tn": 208,
+            "precision": {
+              "n": 21,
+              "den": 46,
+              "pct": 45.6522
+            },
+            "miss_rate": {
+              "n": 58,
+              "den": 79,
+              "pct": 73.4177
+            },
+            "accuracy": {
+              "n": 229,
+              "den": 312,
+              "pct": 73.3974
+            },
+            "precision_at_least_80_pct": false
+          },
+          "repro_detail_or_code": {
+            "tp": 45,
+            "fp": 26,
+            "fn": 65,
+            "tn": 176,
+            "precision": {
+              "n": 45,
+              "den": 71,
+              "pct": 63.3803
+            },
+            "miss_rate": {
+              "n": 65,
+              "den": 110,
+              "pct": 59.0909
+            },
+            "accuracy": {
+              "n": 221,
+              "den": 312,
+              "pct": 70.8333
+            },
+            "precision_at_least_80_pct": false
+          },
+          "reproducibility": {
+            "tp": 49,
+            "fp": 33,
+            "fn": 62,
+            "tn": 168,
+            "precision": {
+              "n": 49,
+              "den": 82,
+              "pct": 59.7561
+            },
+            "miss_rate": {
+              "n": 62,
+              "den": 111,
+              "pct": 55.8559
+            },
+            "accuracy": {
+              "n": 217,
+              "den": 312,
+              "pct": 69.5513
+            },
+            "precision_at_least_80_pct": false
+          },
+          "scope": {
+            "tp": 29,
+            "fp": 6,
+            "fn": 150,
+            "tn": 127,
+            "precision": {
+              "n": 29,
+              "den": 35,
+              "pct": 82.8571
+            },
+            "miss_rate": {
+              "n": 150,
+              "den": 179,
+              "pct": 83.7989
+            },
+            "accuracy": {
+              "n": 156,
+              "den": 312,
+              "pct": 50.0
+            },
+            "precision_at_least_80_pct": true
+          },
+          "validity": {
+            "tp": 64,
+            "fp": 14,
+            "fn": 129,
+            "tn": 105,
+            "precision": {
+              "n": 64,
+              "den": 78,
+              "pct": 82.0513
+            },
+            "miss_rate": {
+              "n": 129,
+              "den": 193,
+              "pct": 66.8394
+            },
+            "accuracy": {
+              "n": 169,
+              "den": 312,
+              "pct": 54.1667
+            },
+            "precision_at_least_80_pct": true
+          }
+        }
+      },
+      "accepted_near": {
+        "n": 78,
+        "reading_rates": {
+          "baseline": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "baseline_missing_or_weak": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "clarity": {
+            "n": 56,
+            "den": 78,
+            "pct": 71.7949
+          },
+          "clarity_definition_or_notation": {
+            "n": 37,
+            "den": 78,
+            "pct": 47.4359
+          },
+          "clarity_writing": {
+            "n": 21,
+            "den": 78,
+            "pct": 26.9231
+          },
+          "experiment": {
+            "n": 63,
+            "den": 78,
+            "pct": 80.7692
+          },
+          "experiment_ablation": {
+            "n": 13,
+            "den": 78,
+            "pct": 16.6667
+          },
+          "experiment_data_validity": {
+            "n": 1,
+            "den": 78,
+            "pct": 1.2821
+          },
+          "experiment_error_analysis": {
+            "n": 9,
+            "den": 78,
+            "pct": 11.5385
+          },
+          "experiment_generalization": {
+            "n": 26,
+            "den": 78,
+            "pct": 33.3333
+          },
+          "experiment_sensitivity_or_tuning": {
+            "n": 12,
+            "den": 78,
+            "pct": 15.3846
+          },
+          "experiment_uncertainty": {
+            "n": 3,
+            "den": 78,
+            "pct": 3.8462
+          },
+          "novelty": {
+            "n": 28,
+            "den": 78,
+            "pct": 35.8974
+          },
+          "novelty_contribution_unclear": {
+            "n": 9,
+            "den": 78,
+            "pct": 11.5385
+          },
+          "novelty_prior_or_incremental": {
+            "n": 21,
+            "den": 78,
+            "pct": 26.9231
+          },
+          "repro_detail_or_code": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "reproducibility": {
+            "n": 30,
+            "den": 78,
+            "pct": 38.4615
+          },
+          "scope": {
+            "n": 37,
+            "den": 78,
+            "pct": 47.4359
+          },
+          "validity": {
+            "n": 48,
+            "den": 78,
+            "pct": 61.5385
+          }
+        },
+        "keyword_audit": {
+          "baseline": {
+            "tp": 20,
+            "fp": 10,
+            "fn": 9,
+            "tn": 39,
+            "precision": {
+              "n": 20,
+              "den": 30,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 9,
+              "den": 29,
+              "pct": 31.0345
+            },
+            "accuracy": {
+              "n": 59,
+              "den": 78,
+              "pct": 75.641
+            },
+            "precision_at_least_80_pct": false
+          },
+          "baseline_missing_or_weak": {
+            "tp": 6,
+            "fp": 0,
+            "fn": 23,
+            "tn": 49,
+            "precision": {
+              "n": 6,
+              "den": 6,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 23,
+              "den": 29,
+              "pct": 79.3103
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity": {
+            "tp": 28,
+            "fp": 4,
+            "fn": 28,
+            "tn": 18,
+            "precision": {
+              "n": 28,
+              "den": 32,
+              "pct": 87.5
+            },
+            "miss_rate": {
+              "n": 28,
+              "den": 56,
+              "pct": 50.0
+            },
+            "accuracy": {
+              "n": 46,
+              "den": 78,
+              "pct": 58.9744
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity_definition_or_notation": {
+            "tp": 17,
+            "fp": 10,
+            "fn": 20,
+            "tn": 31,
+            "precision": {
+              "n": 17,
+              "den": 27,
+              "pct": 62.963
+            },
+            "miss_rate": {
+              "n": 20,
+              "den": 37,
+              "pct": 54.0541
+            },
+            "accuracy": {
+              "n": 48,
+              "den": 78,
+              "pct": 61.5385
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_writing": {
+            "tp": 7,
+            "fp": 1,
+            "fn": 14,
+            "tn": 56,
+            "precision": {
+              "n": 7,
+              "den": 8,
+              "pct": 87.5
+            },
+            "miss_rate": {
+              "n": 14,
+              "den": 21,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 63,
+              "den": 78,
+              "pct": 80.7692
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment": {
+            "tp": 33,
+            "fp": 7,
+            "fn": 30,
+            "tn": 8,
+            "precision": {
+              "n": 33,
+              "den": 40,
+              "pct": 82.5
+            },
+            "miss_rate": {
+              "n": 30,
+              "den": 63,
+              "pct": 47.619
+            },
+            "accuracy": {
+              "n": 41,
+              "den": 78,
+              "pct": 52.5641
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_ablation": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 7,
+            "tn": 63,
+            "precision": {
+              "n": 6,
+              "den": 8,
+              "pct": 75.0
+            },
+            "miss_rate": {
+              "n": 7,
+              "den": 13,
+              "pct": 53.8462
+            },
+            "accuracy": {
+              "n": 69,
+              "den": 78,
+              "pct": 88.4615
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_data_validity": {
+            "tp": 1,
+            "fp": 3,
+            "fn": 0,
+            "tn": 74,
+            "precision": {
+              "n": 1,
+              "den": 4,
+              "pct": 25.0
+            },
+            "miss_rate": {
+              "n": 0,
+              "den": 1,
+              "pct": 0.0
+            },
+            "accuracy": {
+              "n": 75,
+              "den": 78,
+              "pct": 96.1538
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_error_analysis": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 9,
+            "tn": 69,
+            "precision": {
+              "n": 0,
+              "den": 0,
+              "pct": null
+            },
+            "miss_rate": {
+              "n": 9,
+              "den": 9,
+              "pct": 100.0
+            },
+            "accuracy": {
+              "n": 69,
+              "den": 78,
+              "pct": 88.4615
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_generalization": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 22,
+            "tn": 52,
+            "precision": {
+              "n": 4,
+              "den": 4,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 22,
+              "den": 26,
+              "pct": 84.6154
+            },
+            "accuracy": {
+              "n": 56,
+              "den": 78,
+              "pct": 71.7949
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_sensitivity_or_tuning": {
+            "tp": 2,
+            "fp": 4,
+            "fn": 10,
+            "tn": 62,
+            "precision": {
+              "n": 2,
+              "den": 6,
+              "pct": 33.3333
+            },
+            "miss_rate": {
+              "n": 10,
+              "den": 12,
+              "pct": 83.3333
+            },
+            "accuracy": {
+              "n": 64,
+              "den": 78,
+              "pct": 82.0513
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_uncertainty": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 2,
+            "tn": 73,
+            "precision": {
+              "n": 1,
+              "den": 3,
+              "pct": 33.3333
+            },
+            "miss_rate": {
+              "n": 2,
+              "den": 3,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 74,
+              "den": 78,
+              "pct": 94.8718
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty": {
+            "tp": 15,
+            "fp": 8,
+            "fn": 13,
+            "tn": 42,
+            "precision": {
+              "n": 15,
+              "den": 23,
+              "pct": 65.2174
+            },
+            "miss_rate": {
+              "n": 13,
+              "den": 28,
+              "pct": 46.4286
+            },
+            "accuracy": {
+              "n": 57,
+              "den": 78,
+              "pct": 73.0769
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_contribution_unclear": {
+            "tp": 3,
+            "fp": 7,
+            "fn": 6,
+            "tn": 62,
+            "precision": {
+              "n": 3,
+              "den": 10,
+              "pct": 30.0
+            },
+            "miss_rate": {
+              "n": 6,
+              "den": 9,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 65,
+              "den": 78,
+              "pct": 83.3333
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_prior_or_incremental": {
+            "tp": 5,
+            "fp": 9,
+            "fn": 16,
+            "tn": 48,
+            "precision": {
+              "n": 5,
+              "den": 14,
+              "pct": 35.7143
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 21,
+              "pct": 76.1905
+            },
+            "accuracy": {
+              "n": 53,
+              "den": 78,
+              "pct": 67.9487
+            },
+            "precision_at_least_80_pct": false
+          },
+          "repro_detail_or_code": {
+            "tp": 12,
+            "fp": 6,
+            "fn": 17,
+            "tn": 43,
+            "precision": {
+              "n": 12,
+              "den": 18,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 17,
+              "den": 29,
+              "pct": 58.6207
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": false
+          },
+          "reproducibility": {
+            "tp": 13,
+            "fp": 8,
+            "fn": 17,
+            "tn": 40,
+            "precision": {
+              "n": 13,
+              "den": 21,
+              "pct": 61.9048
+            },
+            "miss_rate": {
+              "n": 17,
+              "den": 30,
+              "pct": 56.6667
+            },
+            "accuracy": {
+              "n": 53,
+              "den": 78,
+              "pct": 67.9487
+            },
+            "precision_at_least_80_pct": false
+          },
+          "scope": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 31,
+            "tn": 39,
+            "precision": {
+              "n": 6,
+              "den": 8,
+              "pct": 75.0
+            },
+            "miss_rate": {
+              "n": 31,
+              "den": 37,
+              "pct": 83.7838
+            },
+            "accuracy": {
+              "n": 45,
+              "den": 78,
+              "pct": 57.6923
+            },
+            "precision_at_least_80_pct": false
+          },
+          "validity": {
+            "tp": 13,
+            "fp": 4,
+            "fn": 35,
+            "tn": 26,
+            "precision": {
+              "n": 13,
+              "den": 17,
+              "pct": 76.4706
+            },
+            "miss_rate": {
+              "n": 35,
+              "den": 48,
+              "pct": 72.9167
+            },
+            "accuracy": {
+              "n": 39,
+              "den": 78,
+              "pct": 50.0
+            },
+            "precision_at_least_80_pct": false
+          }
+        }
+      },
+      "rejected_near": {
+        "n": 78,
+        "reading_rates": {
+          "baseline": {
+            "n": 30,
+            "den": 78,
+            "pct": 38.4615
+          },
+          "baseline_missing_or_weak": {
+            "n": 30,
+            "den": 78,
+            "pct": 38.4615
+          },
+          "clarity": {
+            "n": 55,
+            "den": 78,
+            "pct": 70.5128
+          },
+          "clarity_definition_or_notation": {
+            "n": 40,
+            "den": 78,
+            "pct": 51.2821
+          },
+          "clarity_writing": {
+            "n": 31,
+            "den": 78,
+            "pct": 39.7436
+          },
+          "experiment": {
+            "n": 66,
+            "den": 78,
+            "pct": 84.6154
+          },
+          "experiment_ablation": {
+            "n": 14,
+            "den": 78,
+            "pct": 17.9487
+          },
+          "experiment_data_validity": {
+            "n": 3,
+            "den": 78,
+            "pct": 3.8462
+          },
+          "experiment_error_analysis": {
+            "n": 6,
+            "den": 78,
+            "pct": 7.6923
+          },
+          "experiment_generalization": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "experiment_sensitivity_or_tuning": {
+            "n": 17,
+            "den": 78,
+            "pct": 21.7949
+          },
+          "experiment_uncertainty": {
+            "n": 8,
+            "den": 78,
+            "pct": 10.2564
+          },
+          "novelty": {
+            "n": 18,
+            "den": 78,
+            "pct": 23.0769
+          },
+          "novelty_contribution_unclear": {
+            "n": 5,
+            "den": 78,
+            "pct": 6.4103
+          },
+          "novelty_prior_or_incremental": {
+            "n": 14,
+            "den": 78,
+            "pct": 17.9487
+          },
+          "repro_detail_or_code": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "reproducibility": {
+            "n": 29,
+            "den": 78,
+            "pct": 37.1795
+          },
+          "scope": {
+            "n": 50,
+            "den": 78,
+            "pct": 64.1026
+          },
+          "validity": {
+            "n": 54,
+            "den": 78,
+            "pct": 69.2308
+          }
+        },
+        "keyword_audit": {
+          "baseline": {
+            "tp": 16,
+            "fp": 12,
+            "fn": 14,
+            "tn": 36,
+            "precision": {
+              "n": 16,
+              "den": 28,
+              "pct": 57.1429
+            },
+            "miss_rate": {
+              "n": 14,
+              "den": 30,
+              "pct": 46.6667
+            },
+            "accuracy": {
+              "n": 52,
+              "den": 78,
+              "pct": 66.6667
+            },
+            "precision_at_least_80_pct": false
+          },
+          "baseline_missing_or_weak": {
+            "tp": 6,
+            "fp": 4,
+            "fn": 24,
+            "tn": 44,
+            "precision": {
+              "n": 6,
+              "den": 10,
+              "pct": 60.0
+            },
+            "miss_rate": {
+              "n": 24,
+              "den": 30,
+              "pct": 80.0
+            },
+            "accuracy": {
+              "n": 50,
+              "den": 78,
+              "pct": 64.1026
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity": {
+            "tp": 29,
+            "fp": 6,
+            "fn": 26,
+            "tn": 17,
+            "precision": {
+              "n": 29,
+              "den": 35,
+              "pct": 82.8571
+            },
+            "miss_rate": {
+              "n": 26,
+              "den": 55,
+              "pct": 47.2727
+            },
+            "accuracy": {
+              "n": 46,
+              "den": 78,
+              "pct": 58.9744
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity_definition_or_notation": {
+            "tp": 19,
+            "fp": 11,
+            "fn": 21,
+            "tn": 27,
+            "precision": {
+              "n": 19,
+              "den": 30,
+              "pct": 63.3333
+            },
+            "miss_rate": {
+              "n": 21,
+              "den": 40,
+              "pct": 52.5
+            },
+            "accuracy": {
+              "n": 46,
+              "den": 78,
+              "pct": 58.9744
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_writing": {
+            "tp": 11,
+            "fp": 3,
+            "fn": 20,
+            "tn": 44,
+            "precision": {
+              "n": 11,
+              "den": 14,
+              "pct": 78.5714
+            },
+            "miss_rate": {
+              "n": 20,
+              "den": 31,
+              "pct": 64.5161
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment": {
+            "tp": 31,
+            "fp": 3,
+            "fn": 35,
+            "tn": 9,
+            "precision": {
+              "n": 31,
+              "den": 34,
+              "pct": 91.1765
+            },
+            "miss_rate": {
+              "n": 35,
+              "den": 66,
+              "pct": 53.0303
+            },
+            "accuracy": {
+              "n": 40,
+              "den": 78,
+              "pct": 51.2821
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_ablation": {
+            "tp": 5,
+            "fp": 0,
+            "fn": 9,
+            "tn": 64,
+            "precision": {
+              "n": 5,
+              "den": 5,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 9,
+              "den": 14,
+              "pct": 64.2857
+            },
+            "accuracy": {
+              "n": 69,
+              "den": 78,
+              "pct": 88.4615
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_data_validity": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "tn": 74,
+            "precision": {
+              "n": 1,
+              "den": 2,
+              "pct": 50.0
+            },
+            "miss_rate": {
+              "n": 2,
+              "den": 3,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 75,
+              "den": 78,
+              "pct": 96.1538
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_error_analysis": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 5,
+            "tn": 72,
+            "precision": {
+              "n": 1,
+              "den": 1,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 5,
+              "den": 6,
+              "pct": 83.3333
+            },
+            "accuracy": {
+              "n": 73,
+              "den": 78,
+              "pct": 93.5897
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_generalization": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 27,
+            "tn": 49,
+            "precision": {
+              "n": 2,
+              "den": 2,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 27,
+              "den": 29,
+              "pct": 93.1034
+            },
+            "accuracy": {
+              "n": 51,
+              "den": 78,
+              "pct": 65.3846
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_sensitivity_or_tuning": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 13,
+            "tn": 59,
+            "precision": {
+              "n": 4,
+              "den": 6,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 13,
+              "den": 17,
+              "pct": 76.4706
+            },
+            "accuracy": {
+              "n": 63,
+              "den": 78,
+              "pct": 80.7692
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_uncertainty": {
+            "tp": 4,
+            "fp": 2,
+            "fn": 4,
+            "tn": 68,
+            "precision": {
+              "n": 4,
+              "den": 6,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 4,
+              "den": 8,
+              "pct": 50.0
+            },
+            "accuracy": {
+              "n": 72,
+              "den": 78,
+              "pct": 92.3077
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty": {
+            "tp": 7,
+            "fp": 12,
+            "fn": 11,
+            "tn": 48,
+            "precision": {
+              "n": 7,
+              "den": 19,
+              "pct": 36.8421
+            },
+            "miss_rate": {
+              "n": 11,
+              "den": 18,
+              "pct": 61.1111
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_contribution_unclear": {
+            "tp": 1,
+            "fp": 6,
+            "fn": 4,
+            "tn": 67,
+            "precision": {
+              "n": 1,
+              "den": 7,
+              "pct": 14.2857
+            },
+            "miss_rate": {
+              "n": 4,
+              "den": 5,
+              "pct": 80.0
+            },
+            "accuracy": {
+              "n": 68,
+              "den": 78,
+              "pct": 87.1795
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_prior_or_incremental": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 12,
+            "tn": 61,
+            "precision": {
+              "n": 2,
+              "den": 5,
+              "pct": 40.0
+            },
+            "miss_rate": {
+              "n": 12,
+              "den": 14,
+              "pct": 85.7143
+            },
+            "accuracy": {
+              "n": 63,
+              "den": 78,
+              "pct": 80.7692
+            },
+            "precision_at_least_80_pct": false
+          },
+          "repro_detail_or_code": {
+            "tp": 12,
+            "fp": 9,
+            "fn": 17,
+            "tn": 40,
+            "precision": {
+              "n": 12,
+              "den": 21,
+              "pct": 57.1429
+            },
+            "miss_rate": {
+              "n": 17,
+              "den": 29,
+              "pct": 58.6207
+            },
+            "accuracy": {
+              "n": 52,
+              "den": 78,
+              "pct": 66.6667
+            },
+            "precision_at_least_80_pct": false
+          },
+          "reproducibility": {
+            "tp": 13,
+            "fp": 11,
+            "fn": 16,
+            "tn": 38,
+            "precision": {
+              "n": 13,
+              "den": 24,
+              "pct": 54.1667
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 29,
+              "pct": 55.1724
+            },
+            "accuracy": {
+              "n": 51,
+              "den": 78,
+              "pct": 65.3846
+            },
+            "precision_at_least_80_pct": false
+          },
+          "scope": {
+            "tp": 6,
+            "fp": 2,
+            "fn": 44,
+            "tn": 26,
+            "precision": {
+              "n": 6,
+              "den": 8,
+              "pct": 75.0
+            },
+            "miss_rate": {
+              "n": 44,
+              "den": 50,
+              "pct": 88.0
+            },
+            "accuracy": {
+              "n": 32,
+              "den": 78,
+              "pct": 41.0256
+            },
+            "precision_at_least_80_pct": false
+          },
+          "validity": {
+            "tp": 20,
+            "fp": 3,
+            "fn": 34,
+            "tn": 21,
+            "precision": {
+              "n": 20,
+              "den": 23,
+              "pct": 86.9565
+            },
+            "miss_rate": {
+              "n": 34,
+              "den": 54,
+              "pct": 62.963
+            },
+            "accuracy": {
+              "n": 41,
+              "den": 78,
+              "pct": 52.5641
+            },
+            "precision_at_least_80_pct": true
+          }
+        }
+      },
+      "accepted_other": {
+        "n": 78,
+        "reading_rates": {
+          "baseline": {
+            "n": 21,
+            "den": 78,
+            "pct": 26.9231
+          },
+          "baseline_missing_or_weak": {
+            "n": 21,
+            "den": 78,
+            "pct": 26.9231
+          },
+          "clarity": {
+            "n": 52,
+            "den": 78,
+            "pct": 66.6667
+          },
+          "clarity_definition_or_notation": {
+            "n": 33,
+            "den": 78,
+            "pct": 42.3077
+          },
+          "clarity_writing": {
+            "n": 25,
+            "den": 78,
+            "pct": 32.0513
+          },
+          "experiment": {
+            "n": 59,
+            "den": 78,
+            "pct": 75.641
+          },
+          "experiment_ablation": {
+            "n": 8,
+            "den": 78,
+            "pct": 10.2564
+          },
+          "experiment_data_validity": {
+            "n": 1,
+            "den": 78,
+            "pct": 1.2821
+          },
+          "experiment_error_analysis": {
+            "n": 10,
+            "den": 78,
+            "pct": 12.8205
+          },
+          "experiment_generalization": {
+            "n": 28,
+            "den": 78,
+            "pct": 35.8974
+          },
+          "experiment_sensitivity_or_tuning": {
+            "n": 9,
+            "den": 78,
+            "pct": 11.5385
+          },
+          "experiment_uncertainty": {
+            "n": 3,
+            "den": 78,
+            "pct": 3.8462
+          },
+          "novelty": {
+            "n": 25,
+            "den": 78,
+            "pct": 32.0513
+          },
+          "novelty_contribution_unclear": {
+            "n": 10,
+            "den": 78,
+            "pct": 12.8205
+          },
+          "novelty_prior_or_incremental": {
+            "n": 16,
+            "den": 78,
+            "pct": 20.5128
+          },
+          "repro_detail_or_code": {
+            "n": 22,
+            "den": 78,
+            "pct": 28.2051
+          },
+          "reproducibility": {
+            "n": 22,
+            "den": 78,
+            "pct": 28.2051
+          },
+          "scope": {
+            "n": 44,
+            "den": 78,
+            "pct": 56.4103
+          },
+          "validity": {
+            "n": 42,
+            "den": 78,
+            "pct": 53.8462
+          }
+        },
+        "keyword_audit": {
+          "baseline": {
+            "tp": 11,
+            "fp": 12,
+            "fn": 10,
+            "tn": 45,
+            "precision": {
+              "n": 11,
+              "den": 23,
+              "pct": 47.8261
+            },
+            "miss_rate": {
+              "n": 10,
+              "den": 21,
+              "pct": 47.619
+            },
+            "accuracy": {
+              "n": 56,
+              "den": 78,
+              "pct": 71.7949
+            },
+            "precision_at_least_80_pct": false
+          },
+          "baseline_missing_or_weak": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 20,
+            "tn": 57,
+            "precision": {
+              "n": 1,
+              "den": 1,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 20,
+              "den": 21,
+              "pct": 95.2381
+            },
+            "accuracy": {
+              "n": 58,
+              "den": 78,
+              "pct": 74.359
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity": {
+            "tp": 23,
+            "fp": 10,
+            "fn": 29,
+            "tn": 16,
+            "precision": {
+              "n": 23,
+              "den": 33,
+              "pct": 69.697
+            },
+            "miss_rate": {
+              "n": 29,
+              "den": 52,
+              "pct": 55.7692
+            },
+            "accuracy": {
+              "n": 39,
+              "den": 78,
+              "pct": 50.0
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_definition_or_notation": {
+            "tp": 15,
+            "fp": 13,
+            "fn": 18,
+            "tn": 32,
+            "precision": {
+              "n": 15,
+              "den": 28,
+              "pct": 53.5714
+            },
+            "miss_rate": {
+              "n": 18,
+              "den": 33,
+              "pct": 54.5455
+            },
+            "accuracy": {
+              "n": 47,
+              "den": 78,
+              "pct": 60.2564
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_writing": {
+            "tp": 8,
+            "fp": 2,
+            "fn": 17,
+            "tn": 51,
+            "precision": {
+              "n": 8,
+              "den": 10,
+              "pct": 80.0
+            },
+            "miss_rate": {
+              "n": 17,
+              "den": 25,
+              "pct": 68.0
+            },
+            "accuracy": {
+              "n": 59,
+              "den": 78,
+              "pct": 75.641
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment": {
+            "tp": 33,
+            "fp": 5,
+            "fn": 26,
+            "tn": 14,
+            "precision": {
+              "n": 33,
+              "den": 38,
+              "pct": 86.8421
+            },
+            "miss_rate": {
+              "n": 26,
+              "den": 59,
+              "pct": 44.0678
+            },
+            "accuracy": {
+              "n": 47,
+              "den": 78,
+              "pct": 60.2564
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_ablation": {
+            "tp": 4,
+            "fp": 0,
+            "fn": 4,
+            "tn": 70,
+            "precision": {
+              "n": 4,
+              "den": 4,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 4,
+              "den": 8,
+              "pct": 50.0
+            },
+            "accuracy": {
+              "n": 74,
+              "den": 78,
+              "pct": 94.8718
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_data_validity": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "tn": 77,
+            "precision": {
+              "n": 0,
+              "den": 0,
+              "pct": null
+            },
+            "miss_rate": {
+              "n": 1,
+              "den": 1,
+              "pct": 100.0
+            },
+            "accuracy": {
+              "n": 77,
+              "den": 78,
+              "pct": 98.7179
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_error_analysis": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 10,
+            "tn": 68,
+            "precision": {
+              "n": 0,
+              "den": 0,
+              "pct": null
+            },
+            "miss_rate": {
+              "n": 10,
+              "den": 10,
+              "pct": 100.0
+            },
+            "accuracy": {
+              "n": 68,
+              "den": 78,
+              "pct": 87.1795
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_generalization": {
+            "tp": 1,
+            "fp": 2,
+            "fn": 27,
+            "tn": 48,
+            "precision": {
+              "n": 1,
+              "den": 3,
+              "pct": 33.3333
+            },
+            "miss_rate": {
+              "n": 27,
+              "den": 28,
+              "pct": 96.4286
+            },
+            "accuracy": {
+              "n": 49,
+              "den": 78,
+              "pct": 62.8205
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_sensitivity_or_tuning": {
+            "tp": 2,
+            "fp": 3,
+            "fn": 7,
+            "tn": 66,
+            "precision": {
+              "n": 2,
+              "den": 5,
+              "pct": 40.0
+            },
+            "miss_rate": {
+              "n": 7,
+              "den": 9,
+              "pct": 77.7778
+            },
+            "accuracy": {
+              "n": 68,
+              "den": 78,
+              "pct": 87.1795
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_uncertainty": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 2,
+            "tn": 75,
+            "precision": {
+              "n": 1,
+              "den": 1,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 2,
+              "den": 3,
+              "pct": 66.6667
+            },
+            "accuracy": {
+              "n": 76,
+              "den": 78,
+              "pct": 97.4359
+            },
+            "precision_at_least_80_pct": true
+          },
+          "novelty": {
+            "tp": 9,
+            "fp": 8,
+            "fn": 16,
+            "tn": 45,
+            "precision": {
+              "n": 9,
+              "den": 17,
+              "pct": 52.9412
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 25,
+              "pct": 64.0
+            },
+            "accuracy": {
+              "n": 54,
+              "den": 78,
+              "pct": 69.2308
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_contribution_unclear": {
+            "tp": 2,
+            "fp": 4,
+            "fn": 8,
+            "tn": 64,
+            "precision": {
+              "n": 2,
+              "den": 6,
+              "pct": 33.3333
+            },
+            "miss_rate": {
+              "n": 8,
+              "den": 10,
+              "pct": 80.0
+            },
+            "accuracy": {
+              "n": 66,
+              "den": 78,
+              "pct": 84.6154
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_prior_or_incremental": {
+            "tp": 2,
+            "fp": 11,
+            "fn": 14,
+            "tn": 51,
+            "precision": {
+              "n": 2,
+              "den": 13,
+              "pct": 15.3846
+            },
+            "miss_rate": {
+              "n": 14,
+              "den": 16,
+              "pct": 87.5
+            },
+            "accuracy": {
+              "n": 53,
+              "den": 78,
+              "pct": 67.9487
+            },
+            "precision_at_least_80_pct": false
+          },
+          "repro_detail_or_code": {
+            "tp": 8,
+            "fp": 7,
+            "fn": 14,
+            "tn": 49,
+            "precision": {
+              "n": 8,
+              "den": 15,
+              "pct": 53.3333
+            },
+            "miss_rate": {
+              "n": 14,
+              "den": 22,
+              "pct": 63.6364
+            },
+            "accuracy": {
+              "n": 57,
+              "den": 78,
+              "pct": 73.0769
+            },
+            "precision_at_least_80_pct": false
+          },
+          "reproducibility": {
+            "tp": 9,
+            "fp": 8,
+            "fn": 13,
+            "tn": 48,
+            "precision": {
+              "n": 9,
+              "den": 17,
+              "pct": 52.9412
+            },
+            "miss_rate": {
+              "n": 13,
+              "den": 22,
+              "pct": 59.0909
+            },
+            "accuracy": {
+              "n": 57,
+              "den": 78,
+              "pct": 73.0769
+            },
+            "precision_at_least_80_pct": false
+          },
+          "scope": {
+            "tp": 4,
+            "fp": 1,
+            "fn": 40,
+            "tn": 33,
+            "precision": {
+              "n": 4,
+              "den": 5,
+              "pct": 80.0
+            },
+            "miss_rate": {
+              "n": 40,
+              "den": 44,
+              "pct": 90.9091
+            },
+            "accuracy": {
+              "n": 37,
+              "den": 78,
+              "pct": 47.4359
+            },
+            "precision_at_least_80_pct": true
+          },
+          "validity": {
+            "tp": 13,
+            "fp": 3,
+            "fn": 29,
+            "tn": 33,
+            "precision": {
+              "n": 13,
+              "den": 16,
+              "pct": 81.25
+            },
+            "miss_rate": {
+              "n": 29,
+              "den": 42,
+              "pct": 69.0476
+            },
+            "accuracy": {
+              "n": 46,
+              "den": 78,
+              "pct": 58.9744
+            },
+            "precision_at_least_80_pct": true
+          }
+        }
+      },
+      "rejected_other": {
+        "n": 78,
+        "reading_rates": {
+          "baseline": {
+            "n": 36,
+            "den": 78,
+            "pct": 46.1538
+          },
+          "baseline_missing_or_weak": {
+            "n": 36,
+            "den": 78,
+            "pct": 46.1538
+          },
+          "clarity": {
+            "n": 49,
+            "den": 78,
+            "pct": 62.8205
+          },
+          "clarity_definition_or_notation": {
+            "n": 36,
+            "den": 78,
+            "pct": 46.1538
+          },
+          "clarity_writing": {
+            "n": 24,
+            "den": 78,
+            "pct": 30.7692
+          },
+          "experiment": {
+            "n": 70,
+            "den": 78,
+            "pct": 89.7436
+          },
+          "experiment_ablation": {
+            "n": 13,
+            "den": 78,
+            "pct": 16.6667
+          },
+          "experiment_data_validity": {
+            "n": 3,
+            "den": 78,
+            "pct": 3.8462
+          },
+          "experiment_error_analysis": {
+            "n": 8,
+            "den": 78,
+            "pct": 10.2564
+          },
+          "experiment_generalization": {
+            "n": 31,
+            "den": 78,
+            "pct": 39.7436
+          },
+          "experiment_sensitivity_or_tuning": {
+            "n": 17,
+            "den": 78,
+            "pct": 21.7949
+          },
+          "experiment_uncertainty": {
+            "n": 9,
+            "den": 78,
+            "pct": 11.5385
+          },
+          "novelty": {
+            "n": 38,
+            "den": 78,
+            "pct": 48.7179
+          },
+          "novelty_contribution_unclear": {
+            "n": 9,
+            "den": 78,
+            "pct": 11.5385
+          },
+          "novelty_prior_or_incremental": {
+            "n": 28,
+            "den": 78,
+            "pct": 35.8974
+          },
+          "repro_detail_or_code": {
+            "n": 30,
+            "den": 78,
+            "pct": 38.4615
+          },
+          "reproducibility": {
+            "n": 30,
+            "den": 78,
+            "pct": 38.4615
+          },
+          "scope": {
+            "n": 48,
+            "den": 78,
+            "pct": 61.5385
+          },
+          "validity": {
+            "n": 49,
+            "den": 78,
+            "pct": 62.8205
+          }
+        },
+        "keyword_audit": {
+          "baseline": {
+            "tp": 20,
+            "fp": 7,
+            "fn": 16,
+            "tn": 35,
+            "precision": {
+              "n": 20,
+              "den": 27,
+              "pct": 74.0741
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 36,
+              "pct": 44.4444
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": false
+          },
+          "baseline_missing_or_weak": {
+            "tp": 8,
+            "fp": 1,
+            "fn": 28,
+            "tn": 41,
+            "precision": {
+              "n": 8,
+              "den": 9,
+              "pct": 88.8889
+            },
+            "miss_rate": {
+              "n": 28,
+              "den": 36,
+              "pct": 77.7778
+            },
+            "accuracy": {
+              "n": 49,
+              "den": 78,
+              "pct": 62.8205
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity": {
+            "tp": 34,
+            "fp": 4,
+            "fn": 15,
+            "tn": 25,
+            "precision": {
+              "n": 34,
+              "den": 38,
+              "pct": 89.4737
+            },
+            "miss_rate": {
+              "n": 15,
+              "den": 49,
+              "pct": 30.6122
+            },
+            "accuracy": {
+              "n": 59,
+              "den": 78,
+              "pct": 75.641
+            },
+            "precision_at_least_80_pct": true
+          },
+          "clarity_definition_or_notation": {
+            "tp": 24,
+            "fp": 8,
+            "fn": 12,
+            "tn": 34,
+            "precision": {
+              "n": 24,
+              "den": 32,
+              "pct": 75.0
+            },
+            "miss_rate": {
+              "n": 12,
+              "den": 36,
+              "pct": 33.3333
+            },
+            "accuracy": {
+              "n": 58,
+              "den": 78,
+              "pct": 74.359
+            },
+            "precision_at_least_80_pct": false
+          },
+          "clarity_writing": {
+            "tp": 2,
+            "fp": 1,
+            "fn": 22,
+            "tn": 53,
+            "precision": {
+              "n": 2,
+              "den": 3,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 22,
+              "den": 24,
+              "pct": 91.6667
+            },
+            "accuracy": {
+              "n": 55,
+              "den": 78,
+              "pct": 70.5128
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment": {
+            "tp": 44,
+            "fp": 2,
+            "fn": 26,
+            "tn": 6,
+            "precision": {
+              "n": 44,
+              "den": 46,
+              "pct": 95.6522
+            },
+            "miss_rate": {
+              "n": 26,
+              "den": 70,
+              "pct": 37.1429
+            },
+            "accuracy": {
+              "n": 50,
+              "den": 78,
+              "pct": 64.1026
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_ablation": {
+            "tp": 6,
+            "fp": 3,
+            "fn": 7,
+            "tn": 62,
+            "precision": {
+              "n": 6,
+              "den": 9,
+              "pct": 66.6667
+            },
+            "miss_rate": {
+              "n": 7,
+              "den": 13,
+              "pct": 53.8462
+            },
+            "accuracy": {
+              "n": 68,
+              "den": 78,
+              "pct": 87.1795
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_data_validity": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 3,
+            "tn": 74,
+            "precision": {
+              "n": 0,
+              "den": 1,
+              "pct": 0.0
+            },
+            "miss_rate": {
+              "n": 3,
+              "den": 3,
+              "pct": 100.0
+            },
+            "accuracy": {
+              "n": 74,
+              "den": 78,
+              "pct": 94.8718
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_error_analysis": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 6,
+            "tn": 70,
+            "precision": {
+              "n": 2,
+              "den": 2,
+              "pct": 100.0
+            },
+            "miss_rate": {
+              "n": 6,
+              "den": 8,
+              "pct": 75.0
+            },
+            "accuracy": {
+              "n": 72,
+              "den": 78,
+              "pct": 92.3077
+            },
+            "precision_at_least_80_pct": true
+          },
+          "experiment_generalization": {
+            "tp": 7,
+            "fp": 3,
+            "fn": 24,
+            "tn": 44,
+            "precision": {
+              "n": 7,
+              "den": 10,
+              "pct": 70.0
+            },
+            "miss_rate": {
+              "n": 24,
+              "den": 31,
+              "pct": 77.4194
+            },
+            "accuracy": {
+              "n": 51,
+              "den": 78,
+              "pct": 65.3846
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_sensitivity_or_tuning": {
+            "tp": 4,
+            "fp": 6,
+            "fn": 13,
+            "tn": 55,
+            "precision": {
+              "n": 4,
+              "den": 10,
+              "pct": 40.0
+            },
+            "miss_rate": {
+              "n": 13,
+              "den": 17,
+              "pct": 76.4706
+            },
+            "accuracy": {
+              "n": 59,
+              "den": 78,
+              "pct": 75.641
+            },
+            "precision_at_least_80_pct": false
+          },
+          "experiment_uncertainty": {
+            "tp": 1,
+            "fp": 4,
+            "fn": 8,
+            "tn": 65,
+            "precision": {
+              "n": 1,
+              "den": 5,
+              "pct": 20.0
+            },
+            "miss_rate": {
+              "n": 8,
+              "den": 9,
+              "pct": 88.8889
+            },
+            "accuracy": {
+              "n": 66,
+              "den": 78,
+              "pct": 84.6154
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty": {
+            "tp": 23,
+            "fp": 3,
+            "fn": 15,
+            "tn": 37,
+            "precision": {
+              "n": 23,
+              "den": 26,
+              "pct": 88.4615
+            },
+            "miss_rate": {
+              "n": 15,
+              "den": 38,
+              "pct": 39.4737
+            },
+            "accuracy": {
+              "n": 60,
+              "den": 78,
+              "pct": 76.9231
+            },
+            "precision_at_least_80_pct": true
+          },
+          "novelty_contribution_unclear": {
+            "tp": 5,
+            "fp": 13,
+            "fn": 4,
+            "tn": 56,
+            "precision": {
+              "n": 5,
+              "den": 18,
+              "pct": 27.7778
+            },
+            "miss_rate": {
+              "n": 4,
+              "den": 9,
+              "pct": 44.4444
+            },
+            "accuracy": {
+              "n": 61,
+              "den": 78,
+              "pct": 78.2051
+            },
+            "precision_at_least_80_pct": false
+          },
+          "novelty_prior_or_incremental": {
+            "tp": 12,
+            "fp": 2,
+            "fn": 16,
+            "tn": 48,
+            "precision": {
+              "n": 12,
+              "den": 14,
+              "pct": 85.7143
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 28,
+              "pct": 57.1429
+            },
+            "accuracy": {
+              "n": 60,
+              "den": 78,
+              "pct": 76.9231
+            },
+            "precision_at_least_80_pct": true
+          },
+          "repro_detail_or_code": {
+            "tp": 13,
+            "fp": 4,
+            "fn": 17,
+            "tn": 44,
+            "precision": {
+              "n": 13,
+              "den": 17,
+              "pct": 76.4706
+            },
+            "miss_rate": {
+              "n": 17,
+              "den": 30,
+              "pct": 56.6667
+            },
+            "accuracy": {
+              "n": 57,
+              "den": 78,
+              "pct": 73.0769
+            },
+            "precision_at_least_80_pct": false
+          },
+          "reproducibility": {
+            "tp": 14,
+            "fp": 6,
+            "fn": 16,
+            "tn": 42,
+            "precision": {
+              "n": 14,
+              "den": 20,
+              "pct": 70.0
+            },
+            "miss_rate": {
+              "n": 16,
+              "den": 30,
+              "pct": 53.3333
+            },
+            "accuracy": {
+              "n": 56,
+              "den": 78,
+              "pct": 71.7949
+            },
+            "precision_at_least_80_pct": false
+          },
+          "scope": {
+            "tp": 13,
+            "fp": 1,
+            "fn": 35,
+            "tn": 29,
+            "precision": {
+              "n": 13,
+              "den": 14,
+              "pct": 92.8571
+            },
+            "miss_rate": {
+              "n": 35,
+              "den": 48,
+              "pct": 72.9167
+            },
+            "accuracy": {
+              "n": 42,
+              "den": 78,
+              "pct": 53.8462
+            },
+            "precision_at_least_80_pct": true
+          },
+          "validity": {
+            "tp": 18,
+            "fp": 4,
+            "fn": 31,
+            "tn": 25,
+            "precision": {
+              "n": 18,
+              "den": 22,
+              "pct": 81.8182
+            },
+            "miss_rate": {
+              "n": 31,
+              "den": 49,
+              "pct": 63.2653
+            },
+            "accuracy": {
+              "n": 43,
+              "den": 78,
+              "pct": 55.1282
+            },
+            "precision_at_least_80_pct": true
+          }
+        }
+      }
+    },
+    "clarity_and_rating_by_outcome": {
+      "accepted": {
+        "clarity": {
+          "n": 108,
+          "mean_rating": 6.2685
+        },
+        "no_clarity": {
+          "n": 48,
+          "mean_rating": 6.6042
+        }
+      },
+      "rejected": {
+        "clarity": {
+          "n": 104,
+          "mean_rating": 5.0673
+        },
+        "no_clarity": {
+          "n": 52,
+          "mean_rating": 5.1923
+        }
+      }
+    },
+    "recode": {
+      "n": 40,
+      "exact_label_set": {
+        "n": 24,
+        "den": 40,
+        "pct": 60.0,
+        "cohen_kappa": 0.5903
+      },
+      "fields": {
+        "novelty": {
+          "n": 39,
+          "den": 40,
+          "pct": 97.5,
+          "cohen_kappa": 0.9459,
+          "first_positive": 15,
+          "second_positive": 14,
+          "both_positive": 14
+        },
+        "baseline": {
+          "n": 35,
+          "den": 40,
+          "pct": 87.5,
+          "cohen_kappa": 0.734,
+          "first_positive": 12,
+          "second_positive": 17,
+          "both_positive": 12
+        },
+        "experiment": {
+          "n": 36,
+          "den": 40,
+          "pct": 90.0,
+          "cohen_kappa": 0.7173,
+          "first_positive": 33,
+          "second_positive": 29,
+          "both_positive": 29
+        },
+        "clarity": {
+          "n": 38,
+          "den": 40,
+          "pct": 95.0,
+          "cohen_kappa": 0.8936,
+          "first_positive": 26,
+          "second_positive": 24,
+          "both_positive": 24
+        },
+        "validity": {
+          "n": 38,
+          "den": 40,
+          "pct": 95.0,
+          "cohen_kappa": 0.8961,
+          "first_positive": 25,
+          "second_positive": 23,
+          "both_positive": 23
+        },
+        "reproducibility": {
+          "n": 36,
+          "den": 40,
+          "pct": 90.0,
+          "cohen_kappa": 0.7985,
+          "first_positive": 19,
+          "second_positive": 17,
+          "both_positive": 16
+        },
+        "scope": {
+          "n": 38,
+          "den": 40,
+          "pct": 95.0,
+          "cohen_kappa": 0.9,
+          "first_positive": 20,
+          "second_positive": 18,
+          "both_positive": 18
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,861 @@
+{
+  "agreement": {
+    "intro_specific_gap": {
+      "denominator": 16,
+      "kappa": 0.7333,
+      "numerator": 14,
+      "percent": 87.5,
+      "usable": true
+    },
+    "method_input_output": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "result_readout": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "review_exact_tags": {
+      "denominator": 32,
+      "kappa": 1.0,
+      "numerator": 32,
+      "percent": 100.0,
+      "usable": true
+    },
+    "review_expressions": {
+      "denominator": 32,
+      "kappa": 1.0,
+      "numerator": 32,
+      "percent": 100.0,
+      "usable": true
+    },
+    "review_n": {
+      "denominator": 32,
+      "kappa": 1.0,
+      "numerator": 32,
+      "percent": 100.0,
+      "usable": true
+    },
+    "review_p": {
+      "denominator": 32,
+      "kappa": 1.0,
+      "numerator": 32,
+      "percent": 100.0,
+      "usable": true
+    }
+  },
+  "comments": {
+    "candidates": 640,
+    "coded_events": 601,
+    "matched_clauses": 502
+  },
+  "groups": {
+    "clearer_score": {
+      "archived_version_cues": {
+        "arxiv_stamp": 20,
+        "proceedings_header": 8,
+        "submission_style_header": 4
+      },
+      "body": {
+        "intro_specific_gap": {
+          "denominator": 32,
+          "numerator": 23,
+          "percent": 71.88,
+          "unreadable": 0
+        },
+        "method_input_output": {
+          "denominator": 32,
+          "numerator": 22,
+          "percent": 68.75,
+          "unreadable": 0
+        },
+        "result_readout": {
+          "denominator": 31,
+          "numerator": 12,
+          "percent": 38.71,
+          "unreadable": 1
+        }
+      },
+      "decision": {
+        "Accept": 19,
+        "Reject": 13
+      },
+      "exact_dates_after_decision": 8,
+      "papers": 32,
+      "review_score_means": {
+        "contribution": 2.44948,
+        "presentation": 3.06615,
+        "soundness": 2.72865
+      },
+      "reviews": 126,
+      "themes": {
+        "critique": {
+          "any": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 28,
+              "percent": 87.5
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 63,
+              "percent": 50.0
+            }
+          },
+          "experiment_readout": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 13,
+              "percent": 40.62
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 18,
+              "percent": 14.29
+            }
+          },
+          "figure_or_table": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 7,
+              "percent": 21.88
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 8,
+              "percent": 6.35
+            }
+          },
+          "general": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 2,
+              "percent": 1.59
+            }
+          },
+          "method_steps": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 18,
+              "percent": 56.25
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 28,
+              "percent": 22.22
+            }
+          },
+          "notation": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 14,
+              "percent": 43.75
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 16,
+              "percent": 12.7
+            }
+          },
+          "organization_and_language": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 9,
+              "percent": 28.12
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 12,
+              "percent": 9.52
+            }
+          },
+          "problem_and_claim": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 10,
+              "percent": 31.25
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 10,
+              "percent": 7.94
+            }
+          },
+          "relation_to_prior_work": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 4,
+              "percent": 12.5
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 5,
+              "percent": 3.97
+            }
+          },
+          "scope": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 5,
+              "percent": 15.62
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 5,
+              "percent": 3.97
+            }
+          }
+        },
+        "praise": {
+          "any": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 28,
+              "percent": 87.5
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 60,
+              "percent": 47.62
+            }
+          },
+          "experiment_readout": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 5,
+              "percent": 15.62
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 5,
+              "percent": 3.97
+            }
+          },
+          "figure_or_table": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 4,
+              "percent": 12.5
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 4,
+              "percent": 3.17
+            }
+          },
+          "general": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 27,
+              "percent": 84.38
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 49,
+              "percent": 38.89
+            }
+          },
+          "method_steps": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 7,
+              "percent": 21.88
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 8,
+              "percent": 6.35
+            }
+          },
+          "notation": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 3,
+              "percent": 2.38
+            }
+          },
+          "organization_and_language": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 12,
+              "percent": 37.5
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 15,
+              "percent": 11.9
+            }
+          },
+          "problem_and_claim": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 8,
+              "percent": 25.0
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 10,
+              "percent": 7.94
+            }
+          },
+          "relation_to_prior_work": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 2,
+              "percent": 1.59
+            }
+          },
+          "scope": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 0,
+              "percent": 0.0
+            },
+            "reviews": {
+              "denominator": 126,
+              "numerator": 0,
+              "percent": 0.0
+            }
+          }
+        }
+      }
+    },
+    "lower_score": {
+      "archived_version_cues": {
+        "arxiv_stamp": 17,
+        "proceedings_header": 5,
+        "submission_style_header": 10
+      },
+      "body": {
+        "intro_specific_gap": {
+          "denominator": 32,
+          "numerator": 22,
+          "percent": 68.75,
+          "unreadable": 0
+        },
+        "method_input_output": {
+          "denominator": 32,
+          "numerator": 17,
+          "percent": 53.12,
+          "unreadable": 0
+        },
+        "result_readout": {
+          "denominator": 32,
+          "numerator": 14,
+          "percent": 43.75,
+          "unreadable": 0
+        }
+      },
+      "decision": {
+        "Accept": 14,
+        "Reject": 18
+      },
+      "exact_dates_after_decision": 6,
+      "papers": 32,
+      "review_score_means": {
+        "contribution": 2.40938,
+        "presentation": 2.1474,
+        "soundness": 2.64688
+      },
+      "reviews": 127,
+      "themes": {
+        "critique": {
+          "any": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 32,
+              "percent": 100.0
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 85,
+              "percent": 66.93
+            }
+          },
+          "experiment_readout": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 13,
+              "percent": 40.62
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 18,
+              "percent": 14.17
+            }
+          },
+          "figure_or_table": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 11,
+              "percent": 34.38
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 15,
+              "percent": 11.81
+            }
+          },
+          "general": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 17,
+              "percent": 53.12
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 22,
+              "percent": 17.32
+            }
+          },
+          "method_steps": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 21,
+              "percent": 65.62
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 38,
+              "percent": 29.92
+            }
+          },
+          "notation": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 18,
+              "percent": 56.25
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 27,
+              "percent": 21.26
+            }
+          },
+          "organization_and_language": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 20,
+              "percent": 62.5
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 26,
+              "percent": 20.47
+            }
+          },
+          "problem_and_claim": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 15,
+              "percent": 46.88
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 19,
+              "percent": 14.96
+            }
+          },
+          "relation_to_prior_work": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 13,
+              "percent": 40.62
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 14,
+              "percent": 11.02
+            }
+          },
+          "scope": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 8,
+              "percent": 25.0
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 11,
+              "percent": 8.66
+            }
+          }
+        },
+        "praise": {
+          "any": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 27,
+              "percent": 84.38
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 41,
+              "percent": 32.28
+            }
+          },
+          "experiment_readout": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 3,
+              "percent": 2.36
+            }
+          },
+          "figure_or_table": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 4,
+              "percent": 12.5
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 4,
+              "percent": 3.15
+            }
+          },
+          "general": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 19,
+              "percent": 59.38
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 23,
+              "percent": 18.11
+            }
+          },
+          "method_steps": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 5,
+              "percent": 15.62
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 7,
+              "percent": 5.51
+            }
+          },
+          "notation": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 2,
+              "percent": 1.57
+            }
+          },
+          "organization_and_language": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 10,
+              "percent": 31.25
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 11,
+              "percent": 8.66
+            }
+          },
+          "problem_and_claim": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 11,
+              "percent": 34.38
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 13,
+              "percent": 10.24
+            }
+          },
+          "relation_to_prior_work": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 2,
+              "percent": 6.25
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 2,
+              "percent": 1.57
+            }
+          },
+          "scope": {
+            "papers": {
+              "denominator": 32,
+              "numerator": 0,
+              "percent": 0.0
+            },
+            "reviews": {
+              "denominator": 127,
+              "numerator": 0,
+              "percent": 0.0
+            }
+          }
+        }
+      }
+    }
+  },
+  "pairwise_body": {
+    "intro_specific_gap": {
+      "both": 16,
+      "higher_only": 7,
+      "lower_only": 6,
+      "neither": 3
+    },
+    "method_input_output": {
+      "both": 12,
+      "higher_only": 10,
+      "lower_only": 5,
+      "neither": 5
+    },
+    "result_readout": {
+      "both": 6,
+      "higher_only": 6,
+      "lower_only": 7,
+      "neither": 12
+    }
+  },
+  "pairwise_reviews": {
+    "critique": {
+      "any": {
+        "both": 28,
+        "lower_only": 4
+      },
+      "experiment_readout": {
+        "both": 5,
+        "higher_only": 8,
+        "lower_only": 8,
+        "neither": 11
+      },
+      "figure_or_table": {
+        "both": 1,
+        "higher_only": 6,
+        "lower_only": 10,
+        "neither": 15
+      },
+      "general": {
+        "both": 1,
+        "higher_only": 1,
+        "lower_only": 16,
+        "neither": 14
+      },
+      "method_steps": {
+        "both": 12,
+        "higher_only": 6,
+        "lower_only": 9,
+        "neither": 5
+      },
+      "notation": {
+        "both": 9,
+        "higher_only": 5,
+        "lower_only": 9,
+        "neither": 9
+      },
+      "organization_and_language": {
+        "both": 6,
+        "higher_only": 3,
+        "lower_only": 14,
+        "neither": 9
+      },
+      "problem_and_claim": {
+        "both": 5,
+        "higher_only": 5,
+        "lower_only": 10,
+        "neither": 12
+      },
+      "relation_to_prior_work": {
+        "both": 3,
+        "higher_only": 1,
+        "lower_only": 10,
+        "neither": 18
+      },
+      "scope": {
+        "both": 1,
+        "higher_only": 4,
+        "lower_only": 7,
+        "neither": 20
+      }
+    },
+    "praise": {
+      "any": {
+        "both": 24,
+        "higher_only": 4,
+        "lower_only": 3,
+        "neither": 1
+      },
+      "experiment_readout": {
+        "both": 1,
+        "higher_only": 4,
+        "lower_only": 1,
+        "neither": 26
+      },
+      "figure_or_table": {
+        "both": 1,
+        "higher_only": 3,
+        "lower_only": 3,
+        "neither": 25
+      },
+      "general": {
+        "both": 15,
+        "higher_only": 12,
+        "lower_only": 4,
+        "neither": 1
+      },
+      "method_steps": {
+        "both": 2,
+        "higher_only": 5,
+        "lower_only": 3,
+        "neither": 22
+      },
+      "notation": {
+        "higher_only": 2,
+        "lower_only": 2,
+        "neither": 28
+      },
+      "organization_and_language": {
+        "both": 3,
+        "higher_only": 9,
+        "lower_only": 7,
+        "neither": 13
+      },
+      "problem_and_claim": {
+        "both": 3,
+        "higher_only": 5,
+        "lower_only": 8,
+        "neither": 16
+      },
+      "relation_to_prior_work": {
+        "higher_only": 2,
+        "lower_only": 2,
+        "neither": 28
+      },
+      "scope": {
+        "neither": 32
+      }
+    }
+  },
+  "scores": {
+    "contribution": {
+      "abs_mean": 0.177604,
+      "abs_median": 0.225,
+      "max_abs": 0.333333,
+      "min_abs": 0.0,
+      "signed_mean": 0.040104
+    },
+    "cosine": {
+      "median": 0.175444,
+      "minimum": 0.101334
+    },
+    "presentation": {
+      "abs_mean": 0.91875,
+      "abs_median": 0.833333,
+      "max_abs": 1.45,
+      "min_abs": 0.75,
+      "signed_mean": 0.91875
+    },
+    "soundness": {
+      "abs_mean": 0.144271,
+      "abs_median": 0.158333,
+      "max_abs": 0.333334,
+      "min_abs": 0.0,
+      "signed_mean": 0.081771
+    }
+  },
+  "selection": {
+    "body_matches_review_block": 750,
+    "candidate_edges": 49,
+    "complete_paper_blocks": 3186,
+    "disjoint_pairs": 35,
+    "eligible_manuscripts": 537,
+    "fulltext_ranges": [
+      0,
+      180355072,
+      362807296,
+      543162368,
+      75497472,
+      264241152
+    ],
+    "max_technical_gap": 0.3333333333333333,
+    "min_cosine": 0.1,
+    "min_presentation_gap": 0.75,
+    "paired": 32,
+    "pairs_by_area": {
+      "alignment, fairness, safety, privacy, and societal considerations": 3,
+      "applications to computer vision, audio, language, and other modalities": 3,
+      "applications to physical sciences (physics, chemistry, biology, etc.)": 1,
+      "applications to robotics, autonomy, planning": 2,
+      "datasets and benchmarks": 3,
+      "foundation or frontier models, including llms": 2,
+      "generative models": 6,
+      "interpretability and explainable ai": 1,
+      "learning on graphs and other geometries & topologies": 3,
+      "learning on time series and dynamical systems": 1,
+      "optimization": 1,
+      "probabilistic methods (bayesian methods, variational inference, sampling, uq, etc.)": 1,
+      "reinforcement learning": 1,
+      "unsupervised, self-supervised, semi-supervised, and supervised representation learning": 4
+    },
+    "papers_url": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/resolve/a0edfce088df956a224135959bddd23100c78157/papers/iclr-2025/papers.jsonl",
+    "papers_with_three_eligible_reviews": 3150,
+    "review_count": 253,
+    "review_ranges": [
+      [
+        0,
+        25165823
+      ],
+      [
+        83886080,
+        109051903
+      ],
+      [
+        167772160,
+        192937983
+      ],
+      [
+        251658240,
+        276824063
+      ],
+      [
+        335544320,
+        360710143
+      ],
+      [
+        461373440,
+        486539263
+      ]
+    ],
+    "review_url": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/resolve/a0edfce088df956a224135959bddd23100c78157/reviews/iclr-2025/reviews.jsonl"
+  }
+}

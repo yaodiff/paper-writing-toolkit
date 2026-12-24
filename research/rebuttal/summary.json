@@ -1,0 +1,3876 @@
+{
+  "revision": "a0edfce088df956a224135959bddd23100c78157",
+  "coverage": {
+    "iclr-2025": {
+      "input_review_bytes": 545225429,
+      "input_review_verified_sha256": "85fa02293cfb718b492120deb9554b5507caec09e6524867245716b6749120c7",
+      "reply_rows": 217166,
+      "forum": 11672,
+      "review": 46748,
+      "duplicate_reply_ids": 0,
+      "review_with_rating_snapshot": 46748,
+      "author_replied": 34170,
+      "explicit_reviewer_follow": 23603,
+      "rule_unknown": 25378,
+      "rule_up": 3304,
+      "rule_numeric_pair": 123,
+      "rule_numeric_snapshot_mismatch": 19,
+      "rule_same": 5242,
+      "no_explicit_reviewer_follow": 10567,
+      "rule_conflict": 153,
+      "rule_down": 93,
+      "rule_score_signal_without_reply": 42,
+      "rule_same_without_reply": 21,
+      "rule_up_without_reply": 19,
+      "rule_down_without_reply": 2,
+      "paper_rows_unique": 11672,
+      "forum_with_paper_metadata": 11672,
+      "no_standalone_reviewer_follow_rate": {
+        "n": 10567,
+        "denom": 34170,
+        "pct": 30.92
+      }
+    },
+    "iclr-2026": {
+      "input_review_bytes": 880866705,
+      "input_review_verified_sha256": "473796b638f475c5b21ad9952596ef807276a9e9a19ff2d0bfd5ab08d82640c9",
+      "reply_rows": 290874,
+      "forum": 19814,
+      "review": 75859,
+      "duplicate_reply_ids": 0,
+      "review_with_rating_snapshot": 75859,
+      "author_replied": 55805,
+      "no_explicit_reviewer_follow": 39738,
+      "rule_unknown": 50733,
+      "explicit_reviewer_follow": 16067,
+      "rule_up": 1632,
+      "rule_numeric_pair": 51,
+      "rule_numeric_snapshot_mismatch": 50,
+      "rule_same": 3370,
+      "rule_conflict": 35,
+      "rule_down": 35,
+      "paper_rows_unique": 19814,
+      "forum_with_paper_metadata": 19814,
+      "no_standalone_reviewer_follow_rate": {
+        "n": 39738,
+        "denom": 55805,
+        "pct": 71.21
+      }
+    },
+    "neurips-2025": {
+      "input_review_bytes": 365915614,
+      "input_review_verified_sha256": "b168e339c7e6ba4529dd543c5e2f64a62526fd11fe1c526017bb90327cfc54a3",
+      "reply_rows": 138966,
+      "forum": 6226,
+      "review": 24983,
+      "duplicate_reply_ids": 0,
+      "review_with_rating_snapshot": 24983,
+      "author_replied": 24658,
+      "explicit_reviewer_follow": 20647,
+      "final_justification": 22550,
+      "rule_up": 3939,
+      "rule_numeric_pair": 149,
+      "rule_numeric_snapshot_mismatch": 19,
+      "rule_unknown": 13854,
+      "rule_same": 6704,
+      "no_explicit_reviewer_follow": 4011,
+      "rule_score_signal_without_reply": 1077,
+      "rule_same_without_reply": 738,
+      "rule_up_without_reply": 335,
+      "rule_down": 32,
+      "rule_conflict": 129,
+      "rule_down_without_reply": 4,
+      "paper_rows_unique": 6226,
+      "forum_with_paper_metadata": 6226,
+      "no_standalone_reviewer_follow_rate": {
+        "n": 4011,
+        "denom": 24658,
+        "pct": 16.27
+      }
+    }
+  },
+  "coded_rows": 287,
+  "deep_threads_reviewed": 169,
+  "deep_threads_with_context_checked": 155,
+  "deep_comparison": {
+    "sample_sizes": {
+      "up": 77,
+      "same": 89
+    },
+    "author_codes": {
+      "new_empirical_result": {
+        "up": {
+          "n": 37,
+          "denom": 77,
+          "pct": 48.05
+        },
+        "same": {
+          "n": 29,
+          "denom": 89,
+          "pct": 32.58
+        }
+      },
+      "specific_clarification": {
+        "up": {
+          "n": 59,
+          "denom": 77,
+          "pct": 76.62
+        },
+        "same": {
+          "n": 72,
+          "denom": 89,
+          "pct": 80.9
+        }
+      },
+      "corrected_factual_premise": {
+        "up": {
+          "n": 12,
+          "denom": 77,
+          "pct": 15.58
+        },
+        "same": {
+          "n": 17,
+          "denom": 89,
+          "pct": 19.1
+        }
+      },
+      "specific_limitation": {
+        "up": {
+          "n": 38,
+          "denom": 77,
+          "pct": 49.35
+        },
+        "same": {
+          "n": 52,
+          "denom": 89,
+          "pct": 58.43
+        }
+      },
+      "specific_main_text_change": {
+        "up": {
+          "n": 41,
+          "denom": 77,
+          "pct": 53.25
+        },
+        "same": {
+          "n": 43,
+          "denom": 89,
+          "pct": 48.31
+        }
+      },
+      "kept_disputed_design_or_scope": {
+        "up": {
+          "n": 13,
+          "denom": 77,
+          "pct": 16.88
+        },
+        "same": {
+          "n": 14,
+          "denom": 89,
+          "pct": 15.73
+        }
+      },
+      "key_evidence_deferred": {
+        "up": {
+          "n": 8,
+          "denom": 77,
+          "pct": 10.39
+        },
+        "same": {
+          "n": 18,
+          "denom": 89,
+          "pct": 20.22
+        }
+      },
+      "direct_answer_at_start": {
+        "up": {
+          "n": 21,
+          "denom": 77,
+          "pct": 27.27
+        },
+        "same": {
+          "n": 45,
+          "denom": 89,
+          "pct": 50.56
+        }
+      },
+      "shared_reply_reference": {
+        "up": {
+          "n": 14,
+          "denom": 77,
+          "pct": 18.18
+        },
+        "same": {
+          "n": 10,
+          "denom": 89,
+          "pct": 11.24
+        }
+      },
+      "same_then_up": {
+        "up": {
+          "n": 2,
+          "denom": 77,
+          "pct": 2.6
+        },
+        "same": {
+          "n": 0,
+          "denom": 89,
+          "pct": 0.0
+        }
+      }
+    },
+    "first_author_words": {
+      "up": {
+        "n": 77,
+        "median": 314,
+        "under_200": {
+          "n": 19,
+          "denom": 77,
+          "pct": 24.68
+        },
+        "200_to_399": {
+          "n": 28,
+          "denom": 77,
+          "pct": 36.36
+        },
+        "400_or_more": {
+          "n": 30,
+          "denom": 77,
+          "pct": 38.96
+        },
+        "direct_by_length": {
+          "under_200": {
+            "n": 4,
+            "denom": 19,
+            "pct": 21.05
+          },
+          "200_to_399": {
+            "n": 5,
+            "denom": 28,
+            "pct": 17.86
+          },
+          "400_or_more": {
+            "n": 12,
+            "denom": 30,
+            "pct": 40.0
+          }
+        }
+      },
+      "same": {
+        "n": 89,
+        "median": 325,
+        "under_200": {
+          "n": 26,
+          "denom": 89,
+          "pct": 29.21
+        },
+        "200_to_399": {
+          "n": 32,
+          "denom": 89,
+          "pct": 35.96
+        },
+        "400_or_more": {
+          "n": 31,
+          "denom": 89,
+          "pct": 34.83
+        },
+        "direct_by_length": {
+          "under_200": {
+            "n": 14,
+            "denom": 26,
+            "pct": 53.85
+          },
+          "200_to_399": {
+            "n": 16,
+            "denom": 32,
+            "pct": 50.0
+          },
+          "400_or_more": {
+            "n": 15,
+            "denom": 31,
+            "pct": 48.39
+          }
+        }
+      }
+    },
+    "reviewer_reasons": {
+      "up": {
+        "GEN": 27,
+        "-": 10,
+        "OTHER": 10,
+        "C": 20,
+        "W": 10,
+        "E": 12
+      },
+      "same": {
+        "C": 19,
+        "E": 6,
+        "-": 39,
+        "OTHER": 7,
+        "GEN": 15,
+        "W": 5
+      }
+    },
+    "no_attributed_reason": {
+      "up": {
+        "n": 37,
+        "denom": 77,
+        "pct": 48.05
+      },
+      "same": {
+        "n": 54,
+        "denom": 89,
+        "pct": 60.67
+      }
+    },
+    "new_result_when_keeping_design": {
+      "up": {
+        "n": 6,
+        "denom": 13,
+        "pct": 46.15
+      },
+      "same": {
+        "n": 4,
+        "denom": 14,
+        "pct": 28.57
+      }
+    },
+    "filtered_comparisons": {
+      "no_shared_reference": {
+        "new_empirical_result": {
+          "up": {
+            "n": 32,
+            "denom": 63,
+            "pct": 50.79
+          },
+          "same": {
+            "n": 25,
+            "denom": 79,
+            "pct": 31.65
+          }
+        },
+        "specific_clarification": {
+          "up": {
+            "n": 51,
+            "denom": 63,
+            "pct": 80.95
+          },
+          "same": {
+            "n": 64,
+            "denom": 79,
+            "pct": 81.01
+          }
+        },
+        "corrected_factual_premise": {
+          "up": {
+            "n": 10,
+            "denom": 63,
+            "pct": 15.87
+          },
+          "same": {
+            "n": 15,
+            "denom": 79,
+            "pct": 18.99
+          }
+        },
+        "specific_limitation": {
+          "up": {
+            "n": 33,
+            "denom": 63,
+            "pct": 52.38
+          },
+          "same": {
+            "n": 45,
+            "denom": 79,
+            "pct": 56.96
+          }
+        },
+        "specific_main_text_change": {
+          "up": {
+            "n": 36,
+            "denom": 63,
+            "pct": 57.14
+          },
+          "same": {
+            "n": 41,
+            "denom": 79,
+            "pct": 51.9
+          }
+        },
+        "kept_disputed_design_or_scope": {
+          "up": {
+            "n": 11,
+            "denom": 63,
+            "pct": 17.46
+          },
+          "same": {
+            "n": 13,
+            "denom": 79,
+            "pct": 16.46
+          }
+        },
+        "key_evidence_deferred": {
+          "up": {
+            "n": 7,
+            "denom": 63,
+            "pct": 11.11
+          },
+          "same": {
+            "n": 15,
+            "denom": 79,
+            "pct": 18.99
+          }
+        },
+        "direct_answer_at_start": {
+          "up": {
+            "n": 19,
+            "denom": 63,
+            "pct": 30.16
+          },
+          "same": {
+            "n": 39,
+            "denom": 79,
+            "pct": 49.37
+          }
+        },
+        "shared_reply_reference": {
+          "up": {
+            "n": 0,
+            "denom": 63,
+            "pct": 0.0
+          },
+          "same": {
+            "n": 0,
+            "denom": 79,
+            "pct": 0.0
+          }
+        },
+        "same_then_up": {
+          "up": {
+            "n": 1,
+            "denom": 63,
+            "pct": 1.59
+          },
+          "same": {
+            "n": 0,
+            "denom": 79,
+            "pct": 0.0
+          }
+        }
+      },
+      "no_high_snapshot": {
+        "new_empirical_result": {
+          "up": {
+            "n": 19,
+            "denom": 46,
+            "pct": 41.3
+          },
+          "same": {
+            "n": 21,
+            "denom": 65,
+            "pct": 32.31
+          }
+        },
+        "specific_clarification": {
+          "up": {
+            "n": 37,
+            "denom": 46,
+            "pct": 80.43
+          },
+          "same": {
+            "n": 52,
+            "denom": 65,
+            "pct": 80.0
+          }
+        },
+        "corrected_factual_premise": {
+          "up": {
+            "n": 7,
+            "denom": 46,
+            "pct": 15.22
+          },
+          "same": {
+            "n": 10,
+            "denom": 65,
+            "pct": 15.38
+          }
+        },
+        "specific_limitation": {
+          "up": {
+            "n": 24,
+            "denom": 46,
+            "pct": 52.17
+          },
+          "same": {
+            "n": 38,
+            "denom": 65,
+            "pct": 58.46
+          }
+        },
+        "specific_main_text_change": {
+          "up": {
+            "n": 24,
+            "denom": 46,
+            "pct": 52.17
+          },
+          "same": {
+            "n": 29,
+            "denom": 65,
+            "pct": 44.62
+          }
+        },
+        "kept_disputed_design_or_scope": {
+          "up": {
+            "n": 8,
+            "denom": 46,
+            "pct": 17.39
+          },
+          "same": {
+            "n": 12,
+            "denom": 65,
+            "pct": 18.46
+          }
+        },
+        "key_evidence_deferred": {
+          "up": {
+            "n": 6,
+            "denom": 46,
+            "pct": 13.04
+          },
+          "same": {
+            "n": 13,
+            "denom": 65,
+            "pct": 20.0
+          }
+        },
+        "direct_answer_at_start": {
+          "up": {
+            "n": 12,
+            "denom": 46,
+            "pct": 26.09
+          },
+          "same": {
+            "n": 32,
+            "denom": 65,
+            "pct": 49.23
+          }
+        },
+        "shared_reply_reference": {
+          "up": {
+            "n": 8,
+            "denom": 46,
+            "pct": 17.39
+          },
+          "same": {
+            "n": 9,
+            "denom": 65,
+            "pct": 13.85
+          }
+        },
+        "same_then_up": {
+          "up": {
+            "n": 1,
+            "denom": 46,
+            "pct": 2.17
+          },
+          "same": {
+            "n": 0,
+            "denom": 65,
+            "pct": 0.0
+          }
+        }
+      }
+    }
+  },
+  "rule_audit": {
+    "deep": {
+      "direction_agreement": {
+        "n": 166,
+        "denom": 169,
+        "pct": 98.22
+      },
+      "reviewed_outcomes": {
+        "up": 77,
+        "unknown": 2,
+        "same": 89,
+        "return": 1
+      },
+      "confusion": {
+        "same": {
+          "same": 89,
+          "unknown": 1
+        },
+        "up": {
+          "up": 77,
+          "unknown": 1,
+          "return": 1
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 3,
+        "denom": 3,
+        "pct": 100.0
+      }
+    },
+    "unknown_mention": {
+      "direction_agreement": {
+        "n": 6,
+        "denom": 12,
+        "pct": 50.0
+      },
+      "reviewed_outcomes": {
+        "up": 2,
+        "unknown": 6,
+        "same": 4
+      },
+      "confusion": {
+        "unknown": {
+          "up": 2,
+          "unknown": 6,
+          "same": 4
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 0,
+        "denom": 0,
+        "pct": null
+      }
+    },
+    "unknown_plain": {
+      "direction_agreement": {
+        "n": 11,
+        "denom": 11,
+        "pct": 100.0
+      },
+      "reviewed_outcomes": {
+        "unknown": 11
+      },
+      "confusion": {
+        "unknown": {
+          "unknown": 11
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 0,
+        "denom": 0,
+        "pct": null
+      }
+    },
+    "population_up": {
+      "direction_agreement": {
+        "n": 24,
+        "denom": 24,
+        "pct": 100.0
+      },
+      "reviewed_outcomes": {
+        "up": 24
+      },
+      "confusion": {
+        "up": {
+          "up": 24
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 0,
+        "denom": 0,
+        "pct": null
+      }
+    },
+    "population_same": {
+      "direction_agreement": {
+        "n": 16,
+        "denom": 16,
+        "pct": 100.0
+      },
+      "reviewed_outcomes": {
+        "same": 16
+      },
+      "confusion": {
+        "same": {
+          "same": 16
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 0,
+        "denom": 0,
+        "pct": null
+      }
+    },
+    "low_pair": {
+      "direction_agreement": {
+        "n": 51,
+        "denom": 55,
+        "pct": 92.73
+      },
+      "reviewed_outcomes": {
+        "up": 51,
+        "same": 1,
+        "unknown": 3
+      },
+      "confusion": {
+        "up": {
+          "up": 51,
+          "same": 1,
+          "unknown": 3
+        }
+      },
+      "numeric_tuple_agreement": {
+        "n": 41,
+        "denom": 55,
+        "pct": 74.55
+      }
+    }
+  },
+  "low_scores": {
+    "up_with_explicit_endpoints": 46,
+    "up_by_pair": {
+      "1>3": 1,
+      "3>5": 36,
+      "3>6": 9
+    },
+    "up_with_snapshot_agreement": {
+      "n": 45,
+      "denom": 46,
+      "pct": 97.83
+    },
+    "up_reported_end_at_least_6": {
+      "n": 9,
+      "denom": 46,
+      "pct": 19.57
+    },
+    "up_reviewer_reasons": {
+      "W": 8,
+      "E": 11,
+      "OTHER": 4,
+      "-": 1,
+      "C": 19,
+      "GEN": 11
+    },
+    "same_with_low_snapshot": 11,
+    "same_low_reviewer_reasons": {
+      "-": 9,
+      "OTHER": 1,
+      "C": 1
+    },
+    "same_low_author_codes": {
+      "new_empirical_result": {
+        "n": 4,
+        "denom": 11,
+        "pct": 36.36
+      },
+      "specific_clarification": {
+        "n": 8,
+        "denom": 11,
+        "pct": 72.73
+      },
+      "corrected_factual_premise": {
+        "n": 0,
+        "denom": 11,
+        "pct": 0.0
+      },
+      "specific_limitation": {
+        "n": 5,
+        "denom": 11,
+        "pct": 45.45
+      },
+      "specific_main_text_change": {
+        "n": 3,
+        "denom": 11,
+        "pct": 27.27
+      },
+      "kept_disputed_design_or_scope": {
+        "n": 2,
+        "denom": 11,
+        "pct": 18.18
+      },
+      "key_evidence_deferred": {
+        "n": 3,
+        "denom": 11,
+        "pct": 27.27
+      },
+      "direct_answer_at_start": {
+        "n": 6,
+        "denom": 11,
+        "pct": 54.55
+      },
+      "shared_reply_reference": {
+        "n": 0,
+        "denom": 11,
+        "pct": 0.0
+      },
+      "same_then_up": {
+        "n": 0,
+        "denom": 11,
+        "pct": 0.0
+      }
+    }
+  },
+  "iclr_2025_population": {
+    "revision": "a0edfce088df956a224135959bddd23100c78157",
+    "venue": "iclr-2025",
+    "input_review_bytes": 545225429,
+    "input_review_verified_sha256": "85fa02293cfb718b492120deb9554b5507caec09e6524867245716b6749120c7",
+    "input_papers": 11672,
+    "all_official_reviews": 46748,
+    "all_reply_records": 217166,
+    "author_replied_threads": 34170,
+    "missing_author_time": 0,
+    "follow_up": {
+      "threads": 34170,
+      "reply": {
+        "n": 23603,
+        "denom": 34170,
+        "pct": 69.08
+      },
+      "no_reply": {
+        "n": 10567,
+        "denom": 34170,
+        "pct": 30.92
+      },
+      "raises_in_comments": {
+        "completed": {
+          "n": 3219,
+          "denom": 34170,
+          "pct": 9.42
+        },
+        "announced_only": {
+          "n": 2595,
+          "denom": 34170,
+          "pct": 7.59
+        },
+        "announced_including_completed": {
+          "n": 2662,
+          "denom": 34170,
+          "pct": 7.79
+        },
+        "both": {
+          "n": 67,
+          "denom": 34170,
+          "pct": 0.2
+        },
+        "any": {
+          "n": 5814,
+          "denom": 34170,
+          "pct": 17.01
+        }
+      },
+      "raises_among_replies": {
+        "completed": {
+          "n": 3219,
+          "denom": 23603,
+          "pct": 13.64
+        },
+        "announced_only": {
+          "n": 2595,
+          "denom": 23603,
+          "pct": 10.99
+        },
+        "announced_including_completed": {
+          "n": 2662,
+          "denom": 23603,
+          "pct": 11.28
+        },
+        "both": {
+          "n": 67,
+          "denom": 23603,
+          "pct": 0.28
+        },
+        "any": {
+          "n": 5814,
+          "denom": 23603,
+          "pct": 24.63
+        }
+      },
+      "raises_in_comments_or_update": {
+        "completed": {
+          "n": 3335,
+          "denom": 34170,
+          "pct": 9.76
+        },
+        "announced_only": {
+          "n": 2592,
+          "denom": 34170,
+          "pct": 7.59
+        },
+        "announced_including_completed": {
+          "n": 2693,
+          "denom": 34170,
+          "pct": 7.88
+        },
+        "both": {
+          "n": 101,
+          "denom": 34170,
+          "pct": 0.3
+        },
+        "any": {
+          "n": 5927,
+          "denom": 34170,
+          "pct": 17.35
+        }
+      },
+      "raises_among_replies_with_updates": {
+        "completed": {
+          "n": 3304,
+          "denom": 23603,
+          "pct": 14.0
+        },
+        "announced_only": {
+          "n": 2584,
+          "denom": 23603,
+          "pct": 10.95
+        },
+        "announced_including_completed": {
+          "n": 2684,
+          "denom": 23603,
+          "pct": 11.37
+        },
+        "both": {
+          "n": 100,
+          "denom": 23603,
+          "pct": 0.42
+        },
+        "any": {
+          "n": 5888,
+          "denom": 23603,
+          "pct": 24.95
+        }
+      },
+      "raises_in_update_without_reply": {
+        "completed": {
+          "n": 31,
+          "denom": 10567,
+          "pct": 0.29
+        },
+        "announced_only": {
+          "n": 8,
+          "denom": 10567,
+          "pct": 0.08
+        },
+        "announced_including_completed": {
+          "n": 9,
+          "denom": 10567,
+          "pct": 0.09
+        },
+        "both": {
+          "n": 1,
+          "denom": 10567,
+          "pct": 0.01
+        },
+        "any": {
+          "n": 39,
+          "denom": 10567,
+          "pct": 0.37
+        }
+      },
+      "explicit_same_without_up_or_down": {
+        "n": 5326,
+        "denom": 34170,
+        "pct": 15.59
+      },
+      "reply_within_48h": {
+        "n": 6388,
+        "denom": 34170,
+        "pct": 18.69
+      },
+      "raises_in_comments_within_48h": {
+        "completed": {
+          "n": 710,
+          "denom": 34170,
+          "pct": 2.08
+        },
+        "announced_only": {
+          "n": 548,
+          "denom": 34170,
+          "pct": 1.6
+        },
+        "announced_including_completed": {
+          "n": 552,
+          "denom": 34170,
+          "pct": 1.62
+        },
+        "both": {
+          "n": 4,
+          "denom": 34170,
+          "pct": 0.01
+        },
+        "any": {
+          "n": 1258,
+          "denom": 34170,
+          "pct": 3.68
+        }
+      }
+    },
+    "by_first_author_post_utc": {
+      "11-12..11-17": {
+        "threads": 3477,
+        "reply": {
+          "n": 2384,
+          "denom": 3477,
+          "pct": 68.56
+        },
+        "no_reply": {
+          "n": 1093,
+          "denom": 3477,
+          "pct": 31.44
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 315,
+            "denom": 3477,
+            "pct": 9.06
+          },
+          "announced_only": {
+            "n": 215,
+            "denom": 3477,
+            "pct": 6.18
+          },
+          "announced_including_completed": {
+            "n": 225,
+            "denom": 3477,
+            "pct": 6.47
+          },
+          "both": {
+            "n": 10,
+            "denom": 3477,
+            "pct": 0.29
+          },
+          "any": {
+            "n": 530,
+            "denom": 3477,
+            "pct": 15.24
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 315,
+            "denom": 2384,
+            "pct": 13.21
+          },
+          "announced_only": {
+            "n": 215,
+            "denom": 2384,
+            "pct": 9.02
+          },
+          "announced_including_completed": {
+            "n": 225,
+            "denom": 2384,
+            "pct": 9.44
+          },
+          "both": {
+            "n": 10,
+            "denom": 2384,
+            "pct": 0.42
+          },
+          "any": {
+            "n": 530,
+            "denom": 2384,
+            "pct": 22.23
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 323,
+            "denom": 3477,
+            "pct": 9.29
+          },
+          "announced_only": {
+            "n": 214,
+            "denom": 3477,
+            "pct": 6.15
+          },
+          "announced_including_completed": {
+            "n": 227,
+            "denom": 3477,
+            "pct": 6.53
+          },
+          "both": {
+            "n": 13,
+            "denom": 3477,
+            "pct": 0.37
+          },
+          "any": {
+            "n": 537,
+            "denom": 3477,
+            "pct": 15.44
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 322,
+            "denom": 2384,
+            "pct": 13.51
+          },
+          "announced_only": {
+            "n": 213,
+            "denom": 2384,
+            "pct": 8.93
+          },
+          "announced_including_completed": {
+            "n": 226,
+            "denom": 2384,
+            "pct": 9.48
+          },
+          "both": {
+            "n": 13,
+            "denom": 2384,
+            "pct": 0.55
+          },
+          "any": {
+            "n": 535,
+            "denom": 2384,
+            "pct": 22.44
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 1,
+            "denom": 1093,
+            "pct": 0.09
+          },
+          "announced_only": {
+            "n": 1,
+            "denom": 1093,
+            "pct": 0.09
+          },
+          "announced_including_completed": {
+            "n": 1,
+            "denom": 1093,
+            "pct": 0.09
+          },
+          "both": {
+            "n": 0,
+            "denom": 1093,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 2,
+            "denom": 1093,
+            "pct": 0.18
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 558,
+          "denom": 3477,
+          "pct": 16.05
+        },
+        "reply_within_48h": {
+          "n": 286,
+          "denom": 3477,
+          "pct": 8.23
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 25,
+            "denom": 3477,
+            "pct": 0.72
+          },
+          "announced_only": {
+            "n": 20,
+            "denom": 3477,
+            "pct": 0.58
+          },
+          "announced_including_completed": {
+            "n": 20,
+            "denom": 3477,
+            "pct": 0.58
+          },
+          "both": {
+            "n": 0,
+            "denom": 3477,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 45,
+            "denom": 3477,
+            "pct": 1.29
+          }
+        }
+      },
+      "11-18..11-20": {
+        "threads": 9021,
+        "reply": {
+          "n": 6691,
+          "denom": 9021,
+          "pct": 74.17
+        },
+        "no_reply": {
+          "n": 2330,
+          "denom": 9021,
+          "pct": 25.83
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 933,
+            "denom": 9021,
+            "pct": 10.34
+          },
+          "announced_only": {
+            "n": 725,
+            "denom": 9021,
+            "pct": 8.04
+          },
+          "announced_including_completed": {
+            "n": 746,
+            "denom": 9021,
+            "pct": 8.27
+          },
+          "both": {
+            "n": 21,
+            "denom": 9021,
+            "pct": 0.23
+          },
+          "any": {
+            "n": 1658,
+            "denom": 9021,
+            "pct": 18.38
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 933,
+            "denom": 6691,
+            "pct": 13.94
+          },
+          "announced_only": {
+            "n": 725,
+            "denom": 6691,
+            "pct": 10.84
+          },
+          "announced_including_completed": {
+            "n": 746,
+            "denom": 6691,
+            "pct": 11.15
+          },
+          "both": {
+            "n": 21,
+            "denom": 6691,
+            "pct": 0.31
+          },
+          "any": {
+            "n": 1658,
+            "denom": 6691,
+            "pct": 24.78
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 969,
+            "denom": 9021,
+            "pct": 10.74
+          },
+          "announced_only": {
+            "n": 726,
+            "denom": 9021,
+            "pct": 8.05
+          },
+          "announced_including_completed": {
+            "n": 755,
+            "denom": 9021,
+            "pct": 8.37
+          },
+          "both": {
+            "n": 29,
+            "denom": 9021,
+            "pct": 0.32
+          },
+          "any": {
+            "n": 1695,
+            "denom": 9021,
+            "pct": 18.79
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 964,
+            "denom": 6691,
+            "pct": 14.41
+          },
+          "announced_only": {
+            "n": 725,
+            "denom": 6691,
+            "pct": 10.84
+          },
+          "announced_including_completed": {
+            "n": 754,
+            "denom": 6691,
+            "pct": 11.27
+          },
+          "both": {
+            "n": 29,
+            "denom": 6691,
+            "pct": 0.43
+          },
+          "any": {
+            "n": 1689,
+            "denom": 6691,
+            "pct": 25.24
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 5,
+            "denom": 2330,
+            "pct": 0.21
+          },
+          "announced_only": {
+            "n": 1,
+            "denom": 2330,
+            "pct": 0.04
+          },
+          "announced_including_completed": {
+            "n": 1,
+            "denom": 2330,
+            "pct": 0.04
+          },
+          "both": {
+            "n": 0,
+            "denom": 2330,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 6,
+            "denom": 2330,
+            "pct": 0.26
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 1523,
+          "denom": 9021,
+          "pct": 16.88
+        },
+        "reply_within_48h": {
+          "n": 1134,
+          "denom": 9021,
+          "pct": 12.57
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 140,
+            "denom": 9021,
+            "pct": 1.55
+          },
+          "announced_only": {
+            "n": 90,
+            "denom": 9021,
+            "pct": 1.0
+          },
+          "announced_including_completed": {
+            "n": 90,
+            "denom": 9021,
+            "pct": 1.0
+          },
+          "both": {
+            "n": 0,
+            "denom": 9021,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 230,
+            "denom": 9021,
+            "pct": 2.55
+          }
+        }
+      },
+      "11-21..11-23": {
+        "threads": 13122,
+        "reply": {
+          "n": 9608,
+          "denom": 13122,
+          "pct": 73.22
+        },
+        "no_reply": {
+          "n": 3514,
+          "denom": 13122,
+          "pct": 26.78
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 1332,
+            "denom": 13122,
+            "pct": 10.15
+          },
+          "announced_only": {
+            "n": 1168,
+            "denom": 13122,
+            "pct": 8.9
+          },
+          "announced_including_completed": {
+            "n": 1199,
+            "denom": 13122,
+            "pct": 9.14
+          },
+          "both": {
+            "n": 31,
+            "denom": 13122,
+            "pct": 0.24
+          },
+          "any": {
+            "n": 2500,
+            "denom": 13122,
+            "pct": 19.05
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 1332,
+            "denom": 9608,
+            "pct": 13.86
+          },
+          "announced_only": {
+            "n": 1168,
+            "denom": 9608,
+            "pct": 12.16
+          },
+          "announced_including_completed": {
+            "n": 1199,
+            "denom": 9608,
+            "pct": 12.48
+          },
+          "both": {
+            "n": 31,
+            "denom": 9608,
+            "pct": 0.32
+          },
+          "any": {
+            "n": 2500,
+            "denom": 9608,
+            "pct": 26.02
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 1386,
+            "denom": 13122,
+            "pct": 10.56
+          },
+          "announced_only": {
+            "n": 1159,
+            "denom": 13122,
+            "pct": 8.83
+          },
+          "announced_including_completed": {
+            "n": 1209,
+            "denom": 13122,
+            "pct": 9.21
+          },
+          "both": {
+            "n": 50,
+            "denom": 13122,
+            "pct": 0.38
+          },
+          "any": {
+            "n": 2545,
+            "denom": 13122,
+            "pct": 19.39
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 1370,
+            "denom": 9608,
+            "pct": 14.26
+          },
+          "announced_only": {
+            "n": 1156,
+            "denom": 9608,
+            "pct": 12.03
+          },
+          "announced_including_completed": {
+            "n": 1206,
+            "denom": 9608,
+            "pct": 12.55
+          },
+          "both": {
+            "n": 50,
+            "denom": 9608,
+            "pct": 0.52
+          },
+          "any": {
+            "n": 2526,
+            "denom": 9608,
+            "pct": 26.29
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 16,
+            "denom": 3514,
+            "pct": 0.46
+          },
+          "announced_only": {
+            "n": 3,
+            "denom": 3514,
+            "pct": 0.09
+          },
+          "announced_including_completed": {
+            "n": 3,
+            "denom": 3514,
+            "pct": 0.09
+          },
+          "both": {
+            "n": 0,
+            "denom": 3514,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 19,
+            "denom": 3514,
+            "pct": 0.54
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 2092,
+          "denom": 13122,
+          "pct": 15.94
+        },
+        "reply_within_48h": {
+          "n": 2318,
+          "denom": 13122,
+          "pct": 17.66
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 269,
+            "denom": 13122,
+            "pct": 2.05
+          },
+          "announced_only": {
+            "n": 227,
+            "denom": 13122,
+            "pct": 1.73
+          },
+          "announced_including_completed": {
+            "n": 230,
+            "denom": 13122,
+            "pct": 1.75
+          },
+          "both": {
+            "n": 3,
+            "denom": 13122,
+            "pct": 0.02
+          },
+          "any": {
+            "n": 496,
+            "denom": 13122,
+            "pct": 3.78
+          }
+        }
+      },
+      "11-24..11-26": {
+        "threads": 5821,
+        "reply": {
+          "n": 3897,
+          "denom": 5821,
+          "pct": 66.95
+        },
+        "no_reply": {
+          "n": 1924,
+          "denom": 5821,
+          "pct": 33.05
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 519,
+            "denom": 5821,
+            "pct": 8.92
+          },
+          "announced_only": {
+            "n": 393,
+            "denom": 5821,
+            "pct": 6.75
+          },
+          "announced_including_completed": {
+            "n": 397,
+            "denom": 5821,
+            "pct": 6.82
+          },
+          "both": {
+            "n": 4,
+            "denom": 5821,
+            "pct": 0.07
+          },
+          "any": {
+            "n": 912,
+            "denom": 5821,
+            "pct": 15.67
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 519,
+            "denom": 3897,
+            "pct": 13.32
+          },
+          "announced_only": {
+            "n": 393,
+            "denom": 3897,
+            "pct": 10.08
+          },
+          "announced_including_completed": {
+            "n": 397,
+            "denom": 3897,
+            "pct": 10.19
+          },
+          "both": {
+            "n": 4,
+            "denom": 3897,
+            "pct": 0.1
+          },
+          "any": {
+            "n": 912,
+            "denom": 3897,
+            "pct": 23.4
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 526,
+            "denom": 5821,
+            "pct": 9.04
+          },
+          "announced_only": {
+            "n": 397,
+            "denom": 5821,
+            "pct": 6.82
+          },
+          "announced_including_completed": {
+            "n": 403,
+            "denom": 5821,
+            "pct": 6.92
+          },
+          "both": {
+            "n": 6,
+            "denom": 5821,
+            "pct": 0.1
+          },
+          "any": {
+            "n": 923,
+            "denom": 5821,
+            "pct": 15.86
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 524,
+            "denom": 3897,
+            "pct": 13.45
+          },
+          "announced_only": {
+            "n": 395,
+            "denom": 3897,
+            "pct": 10.14
+          },
+          "announced_including_completed": {
+            "n": 401,
+            "denom": 3897,
+            "pct": 10.29
+          },
+          "both": {
+            "n": 6,
+            "denom": 3897,
+            "pct": 0.15
+          },
+          "any": {
+            "n": 919,
+            "denom": 3897,
+            "pct": 23.58
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 2,
+            "denom": 1924,
+            "pct": 0.1
+          },
+          "announced_only": {
+            "n": 2,
+            "denom": 1924,
+            "pct": 0.1
+          },
+          "announced_including_completed": {
+            "n": 2,
+            "denom": 1924,
+            "pct": 0.1
+          },
+          "both": {
+            "n": 0,
+            "denom": 1924,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 4,
+            "denom": 1924,
+            "pct": 0.21
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 906,
+          "denom": 5821,
+          "pct": 15.56
+        },
+        "reply_within_48h": {
+          "n": 2181,
+          "denom": 5821,
+          "pct": 37.47
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 223,
+            "denom": 5821,
+            "pct": 3.83
+          },
+          "announced_only": {
+            "n": 174,
+            "denom": 5821,
+            "pct": 2.99
+          },
+          "announced_including_completed": {
+            "n": 175,
+            "denom": 5821,
+            "pct": 3.01
+          },
+          "both": {
+            "n": 1,
+            "denom": 5821,
+            "pct": 0.02
+          },
+          "any": {
+            "n": 397,
+            "denom": 5821,
+            "pct": 6.82
+          }
+        }
+      },
+      "11-27..11-30": {
+        "threads": 2041,
+        "reply": {
+          "n": 906,
+          "denom": 2041,
+          "pct": 44.39
+        },
+        "no_reply": {
+          "n": 1135,
+          "denom": 2041,
+          "pct": 55.61
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 107,
+            "denom": 2041,
+            "pct": 5.24
+          },
+          "announced_only": {
+            "n": 84,
+            "denom": 2041,
+            "pct": 4.12
+          },
+          "announced_including_completed": {
+            "n": 85,
+            "denom": 2041,
+            "pct": 4.16
+          },
+          "both": {
+            "n": 1,
+            "denom": 2041,
+            "pct": 0.05
+          },
+          "any": {
+            "n": 191,
+            "denom": 2041,
+            "pct": 9.36
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 107,
+            "denom": 906,
+            "pct": 11.81
+          },
+          "announced_only": {
+            "n": 84,
+            "denom": 906,
+            "pct": 9.27
+          },
+          "announced_including_completed": {
+            "n": 85,
+            "denom": 906,
+            "pct": 9.38
+          },
+          "both": {
+            "n": 1,
+            "denom": 906,
+            "pct": 0.11
+          },
+          "any": {
+            "n": 191,
+            "denom": 906,
+            "pct": 21.08
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 118,
+            "denom": 2041,
+            "pct": 5.78
+          },
+          "announced_only": {
+            "n": 85,
+            "denom": 2041,
+            "pct": 4.16
+          },
+          "announced_including_completed": {
+            "n": 88,
+            "denom": 2041,
+            "pct": 4.31
+          },
+          "both": {
+            "n": 3,
+            "denom": 2041,
+            "pct": 0.15
+          },
+          "any": {
+            "n": 203,
+            "denom": 2041,
+            "pct": 9.95
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 111,
+            "denom": 906,
+            "pct": 12.25
+          },
+          "announced_only": {
+            "n": 85,
+            "denom": 906,
+            "pct": 9.38
+          },
+          "announced_including_completed": {
+            "n": 87,
+            "denom": 906,
+            "pct": 9.6
+          },
+          "both": {
+            "n": 2,
+            "denom": 906,
+            "pct": 0.22
+          },
+          "any": {
+            "n": 196,
+            "denom": 906,
+            "pct": 21.63
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 7,
+            "denom": 1135,
+            "pct": 0.62
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 1135,
+            "pct": 0.0
+          },
+          "announced_including_completed": {
+            "n": 1,
+            "denom": 1135,
+            "pct": 0.09
+          },
+          "both": {
+            "n": 1,
+            "denom": 1135,
+            "pct": 0.09
+          },
+          "any": {
+            "n": 7,
+            "denom": 1135,
+            "pct": 0.62
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 213,
+          "denom": 2041,
+          "pct": 10.44
+        },
+        "reply_within_48h": {
+          "n": 359,
+          "denom": 2041,
+          "pct": 17.59
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 41,
+            "denom": 2041,
+            "pct": 2.01
+          },
+          "announced_only": {
+            "n": 28,
+            "denom": 2041,
+            "pct": 1.37
+          },
+          "announced_including_completed": {
+            "n": 28,
+            "denom": 2041,
+            "pct": 1.37
+          },
+          "both": {
+            "n": 0,
+            "denom": 2041,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 69,
+            "denom": 2041,
+            "pct": 3.38
+          }
+        }
+      },
+      "12-01..12-04": {
+        "threads": 688,
+        "reply": {
+          "n": 117,
+          "denom": 688,
+          "pct": 17.01
+        },
+        "no_reply": {
+          "n": 571,
+          "denom": 688,
+          "pct": 82.99
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 13,
+            "denom": 688,
+            "pct": 1.89
+          },
+          "announced_only": {
+            "n": 10,
+            "denom": 688,
+            "pct": 1.45
+          },
+          "announced_including_completed": {
+            "n": 10,
+            "denom": 688,
+            "pct": 1.45
+          },
+          "both": {
+            "n": 0,
+            "denom": 688,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 23,
+            "denom": 688,
+            "pct": 3.34
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 13,
+            "denom": 117,
+            "pct": 11.11
+          },
+          "announced_only": {
+            "n": 10,
+            "denom": 117,
+            "pct": 8.55
+          },
+          "announced_including_completed": {
+            "n": 10,
+            "denom": 117,
+            "pct": 8.55
+          },
+          "both": {
+            "n": 0,
+            "denom": 117,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 23,
+            "denom": 117,
+            "pct": 19.66
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 13,
+            "denom": 688,
+            "pct": 1.89
+          },
+          "announced_only": {
+            "n": 11,
+            "denom": 688,
+            "pct": 1.6
+          },
+          "announced_including_completed": {
+            "n": 11,
+            "denom": 688,
+            "pct": 1.6
+          },
+          "both": {
+            "n": 0,
+            "denom": 688,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 24,
+            "denom": 688,
+            "pct": 3.49
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 13,
+            "denom": 117,
+            "pct": 11.11
+          },
+          "announced_only": {
+            "n": 10,
+            "denom": 117,
+            "pct": 8.55
+          },
+          "announced_including_completed": {
+            "n": 10,
+            "denom": 117,
+            "pct": 8.55
+          },
+          "both": {
+            "n": 0,
+            "denom": 117,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 23,
+            "denom": 117,
+            "pct": 19.66
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 0,
+            "denom": 571,
+            "pct": 0.0
+          },
+          "announced_only": {
+            "n": 1,
+            "denom": 571,
+            "pct": 0.18
+          },
+          "announced_including_completed": {
+            "n": 1,
+            "denom": 571,
+            "pct": 0.18
+          },
+          "both": {
+            "n": 0,
+            "denom": 571,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 1,
+            "denom": 571,
+            "pct": 0.18
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 34,
+          "denom": 688,
+          "pct": 4.94
+        },
+        "reply_within_48h": {
+          "n": 110,
+          "denom": 688,
+          "pct": 15.99
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 12,
+            "denom": 688,
+            "pct": 1.74
+          },
+          "announced_only": {
+            "n": 9,
+            "denom": 688,
+            "pct": 1.31
+          },
+          "announced_including_completed": {
+            "n": 9,
+            "denom": 688,
+            "pct": 1.31
+          },
+          "both": {
+            "n": 0,
+            "denom": 688,
+            "pct": 0.0
+          },
+          "any": {
+            "n": 21,
+            "denom": 688,
+            "pct": 3.05
+          }
+        }
+      },
+      "outside": {
+        "threads": 0,
+        "reply": {
+          "n": 0,
+          "denom": 0,
+          "pct": null
+        },
+        "no_reply": {
+          "n": 0,
+          "denom": 0,
+          "pct": null
+        },
+        "raises_in_comments": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        },
+        "raises_among_replies": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        },
+        "raises_in_comments_or_update": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        },
+        "raises_among_replies_with_updates": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        },
+        "raises_in_update_without_reply": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        },
+        "explicit_same_without_up_or_down": {
+          "n": 0,
+          "denom": 0,
+          "pct": null
+        },
+        "reply_within_48h": {
+          "n": 0,
+          "denom": 0,
+          "pct": null
+        },
+        "raises_in_comments_within_48h": {
+          "completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_only": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "announced_including_completed": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "both": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          },
+          "any": {
+            "n": 0,
+            "denom": 0,
+            "pct": null
+          }
+        }
+      }
+    },
+    "first_reminder": {
+      "first_reminder_threads": 3736,
+      "later_reply": {
+        "n": 2104,
+        "denom": 3736,
+        "pct": 56.32
+      },
+      "reply_within_48h": {
+        "n": 1294,
+        "denom": 3736,
+        "pct": 34.64
+      },
+      "reply_before_any_further_author_post": {
+        "n": 1743,
+        "denom": 3736,
+        "pct": 46.65
+      },
+      "reply_within_48h_and_before_further_author_post": {
+        "n": 1249,
+        "denom": 3736,
+        "pct": 33.43
+      },
+      "raises_in_comments_after_reminder": {
+        "completed": {
+          "n": 330,
+          "denom": 3736,
+          "pct": 8.83
+        },
+        "announced_only": {
+          "n": 280,
+          "denom": 3736,
+          "pct": 7.49
+        },
+        "announced_including_completed": {
+          "n": 286,
+          "denom": 3736,
+          "pct": 7.66
+        },
+        "both": {
+          "n": 6,
+          "denom": 3736,
+          "pct": 0.16
+        },
+        "any": {
+          "n": 610,
+          "denom": 3736,
+          "pct": 16.33
+        }
+      }
+    },
+    "initial_score": {
+      "documented_original_score": {
+        "n": 92,
+        "denom": 34170,
+        "pct": 0.27
+      },
+      "original_score_sources": {
+        "explicit_original_in_comment": 80,
+        "initial_review_prose": 10,
+        "explicit_original_in_review": 2
+      },
+      "conflicting_original_scores": 0,
+      "first_visible_numeric_change_has_before_score": 526,
+      "by_original_score": {
+        "1": {
+          "threads": 1,
+          "reply": {
+            "n": 1,
+            "denom": 1,
+            "pct": 100.0
+          },
+          "no_reply": {
+            "n": 0,
+            "denom": 1,
+            "pct": 0.0
+          },
+          "raises_in_comments": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          },
+          "raises_among_replies": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          },
+          "raises_in_comments_or_update": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          },
+          "raises_among_replies_with_updates": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          },
+          "raises_in_update_without_reply": {
+            "completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "both": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "any": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            }
+          },
+          "explicit_same_without_up_or_down": {
+            "n": 0,
+            "denom": 1,
+            "pct": 0.0
+          },
+          "reply_within_48h": {
+            "n": 0,
+            "denom": 1,
+            "pct": 0.0
+          },
+          "raises_in_comments_within_48h": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          }
+        },
+        "3": {
+          "threads": 15,
+          "reply": {
+            "n": 15,
+            "denom": 15,
+            "pct": 100.0
+          },
+          "no_reply": {
+            "n": 0,
+            "denom": 15,
+            "pct": 0.0
+          },
+          "raises_in_comments": {
+            "completed": {
+              "n": 5,
+              "denom": 15,
+              "pct": 33.33
+            },
+            "announced_only": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "announced_including_completed": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 15,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 8,
+              "denom": 15,
+              "pct": 53.33
+            }
+          },
+          "raises_among_replies": {
+            "completed": {
+              "n": 5,
+              "denom": 15,
+              "pct": 33.33
+            },
+            "announced_only": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "announced_including_completed": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 15,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 8,
+              "denom": 15,
+              "pct": 53.33
+            }
+          },
+          "raises_in_comments_or_update": {
+            "completed": {
+              "n": 7,
+              "denom": 15,
+              "pct": 46.67
+            },
+            "announced_only": {
+              "n": 2,
+              "denom": 15,
+              "pct": 13.33
+            },
+            "announced_including_completed": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "both": {
+              "n": 1,
+              "denom": 15,
+              "pct": 6.67
+            },
+            "any": {
+              "n": 9,
+              "denom": 15,
+              "pct": 60.0
+            }
+          },
+          "raises_among_replies_with_updates": {
+            "completed": {
+              "n": 7,
+              "denom": 15,
+              "pct": 46.67
+            },
+            "announced_only": {
+              "n": 2,
+              "denom": 15,
+              "pct": 13.33
+            },
+            "announced_including_completed": {
+              "n": 3,
+              "denom": 15,
+              "pct": 20.0
+            },
+            "both": {
+              "n": 1,
+              "denom": 15,
+              "pct": 6.67
+            },
+            "any": {
+              "n": 9,
+              "denom": 15,
+              "pct": 60.0
+            }
+          },
+          "raises_in_update_without_reply": {
+            "completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "both": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "any": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            }
+          },
+          "explicit_same_without_up_or_down": {
+            "n": 4,
+            "denom": 15,
+            "pct": 26.67
+          },
+          "reply_within_48h": {
+            "n": 7,
+            "denom": 15,
+            "pct": 46.67
+          },
+          "raises_in_comments_within_48h": {
+            "completed": {
+              "n": 0,
+              "denom": 15,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 1,
+              "denom": 15,
+              "pct": 6.67
+            },
+            "announced_including_completed": {
+              "n": 1,
+              "denom": 15,
+              "pct": 6.67
+            },
+            "both": {
+              "n": 0,
+              "denom": 15,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 1,
+              "denom": 15,
+              "pct": 6.67
+            }
+          }
+        },
+        "5": {
+          "threads": 26,
+          "reply": {
+            "n": 24,
+            "denom": 26,
+            "pct": 92.31
+          },
+          "no_reply": {
+            "n": 2,
+            "denom": 26,
+            "pct": 7.69
+          },
+          "raises_in_comments": {
+            "completed": {
+              "n": 4,
+              "denom": 26,
+              "pct": 15.38
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 4,
+              "denom": 26,
+              "pct": 15.38
+            }
+          },
+          "raises_among_replies": {
+            "completed": {
+              "n": 4,
+              "denom": 24,
+              "pct": 16.67
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 4,
+              "denom": 24,
+              "pct": 16.67
+            }
+          },
+          "raises_in_comments_or_update": {
+            "completed": {
+              "n": 4,
+              "denom": 26,
+              "pct": 15.38
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 4,
+              "denom": 26,
+              "pct": 15.38
+            }
+          },
+          "raises_among_replies_with_updates": {
+            "completed": {
+              "n": 4,
+              "denom": 24,
+              "pct": 16.67
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 24,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 4,
+              "denom": 24,
+              "pct": 16.67
+            }
+          },
+          "raises_in_update_without_reply": {
+            "completed": {
+              "n": 0,
+              "denom": 2,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 2,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 2,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 2,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 2,
+              "pct": 0.0
+            }
+          },
+          "explicit_same_without_up_or_down": {
+            "n": 11,
+            "denom": 26,
+            "pct": 42.31
+          },
+          "reply_within_48h": {
+            "n": 5,
+            "denom": 26,
+            "pct": 19.23
+          },
+          "raises_in_comments_within_48h": {
+            "completed": {
+              "n": 1,
+              "denom": 26,
+              "pct": 3.85
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 26,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 1,
+              "denom": 26,
+              "pct": 3.85
+            }
+          }
+        },
+        "6": {
+          "threads": 34,
+          "reply": {
+            "n": 33,
+            "denom": 34,
+            "pct": 97.06
+          },
+          "no_reply": {
+            "n": 1,
+            "denom": 34,
+            "pct": 2.94
+          },
+          "raises_in_comments": {
+            "completed": {
+              "n": 2,
+              "denom": 34,
+              "pct": 5.88
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 2,
+              "denom": 34,
+              "pct": 5.88
+            }
+          },
+          "raises_among_replies": {
+            "completed": {
+              "n": 2,
+              "denom": 33,
+              "pct": 6.06
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 2,
+              "denom": 33,
+              "pct": 6.06
+            }
+          },
+          "raises_in_comments_or_update": {
+            "completed": {
+              "n": 2,
+              "denom": 34,
+              "pct": 5.88
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 2,
+              "denom": 34,
+              "pct": 5.88
+            }
+          },
+          "raises_among_replies_with_updates": {
+            "completed": {
+              "n": 2,
+              "denom": 33,
+              "pct": 6.06
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 33,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 2,
+              "denom": 33,
+              "pct": 6.06
+            }
+          },
+          "raises_in_update_without_reply": {
+            "completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 1,
+              "pct": 0.0
+            }
+          },
+          "explicit_same_without_up_or_down": {
+            "n": 24,
+            "denom": 34,
+            "pct": 70.59
+          },
+          "reply_within_48h": {
+            "n": 9,
+            "denom": 34,
+            "pct": 26.47
+          },
+          "raises_in_comments_within_48h": {
+            "completed": {
+              "n": 1,
+              "denom": 34,
+              "pct": 2.94
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 34,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 1,
+              "denom": 34,
+              "pct": 2.94
+            }
+          }
+        },
+        "8": {
+          "threads": 16,
+          "reply": {
+            "n": 16,
+            "denom": 16,
+            "pct": 100.0
+          },
+          "no_reply": {
+            "n": 0,
+            "denom": 16,
+            "pct": 0.0
+          },
+          "raises_in_comments": {
+            "completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            }
+          },
+          "raises_among_replies": {
+            "completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            }
+          },
+          "raises_in_comments_or_update": {
+            "completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            }
+          },
+          "raises_among_replies_with_updates": {
+            "completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            }
+          },
+          "raises_in_update_without_reply": {
+            "completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "both": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            },
+            "any": {
+              "n": 0,
+              "denom": 0,
+              "pct": null
+            }
+          },
+          "explicit_same_without_up_or_down": {
+            "n": 9,
+            "denom": 16,
+            "pct": 56.25
+          },
+          "reply_within_48h": {
+            "n": 6,
+            "denom": 16,
+            "pct": 37.5
+          },
+          "raises_in_comments_within_48h": {
+            "completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_only": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "announced_including_completed": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "both": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            },
+            "any": {
+              "n": 0,
+              "denom": 16,
+              "pct": 0.0
+            }
+          }
+        }
+      }
+    },
+    "message_audit": {
+      "seeds": {
+        "completed": "iclr25-score-audit-v2",
+        "announced": "iclr25-score-announcements-v2-final",
+        "unmatched": "iclr25-score-audit-v2"
+      },
+      "frame_messages": {
+        "completed": 3276,
+        "announced": 2681,
+        "unmatched": 13621
+      },
+      "sample_checks": {
+        "completed": {
+          "judgments": {
+            "completed": 50
+          },
+          "same_tier_precision": {
+            "n": 50,
+            "denom": 50,
+            "pct": 100.0
+          },
+          "either_tier_precision": {
+            "n": 50,
+            "denom": 50,
+            "pct": 100.0
+          }
+        },
+        "announced": {
+          "judgments": {
+            "announced": 50
+          },
+          "same_tier_precision": {
+            "n": 50,
+            "denom": 50,
+            "pct": 100.0
+          },
+          "either_tier_precision": {
+            "n": 50,
+            "denom": 50,
+            "pct": 100.0
+          }
+        },
+        "unmatched": {
+          "judgments": {
+            "none": 138,
+            "completed": 7,
+            "announced": 5
+          },
+          "missed_among_unmatched_score_or_rating_messages": {
+            "n": 12,
+            "denom": 150,
+            "pct": 8.0
+          },
+          "wilson_95_pct": [
+            4.64,
+            13.46
+          ],
+          "estimated_missed_messages": 1090
+        }
+      }
+    },
+    "acceptance": {
+      "decision_counts_for_papers_with_author_replies": {
+        "spotlight": 370,
+        "oral": 208,
+        "reject": 4155,
+        "poster": 3003,
+        "withdrawn": 801,
+        "desk_reject": 7
+      },
+      "eligible_papers": 7735,
+      "up_vs_explicit_same": {
+        "overall": {
+          "up": {
+            "n": 2377,
+            "denom": 3913,
+            "pct": 60.75
+          },
+          "comparison": {
+            "n": 535,
+            "denom": 1825,
+            "pct": 29.32
+          }
+        },
+        "by_snapshot_mean_band": {
+          "0..<4": {
+            "up": {
+              "n": 1,
+              "denom": 28,
+              "pct": 3.57
+            },
+            "comparison": {
+              "n": 1,
+              "denom": 187,
+              "pct": 0.53
+            }
+          },
+          "4..<5": {
+            "up": {
+              "n": 7,
+              "denom": 297,
+              "pct": 2.36
+            },
+            "comparison": {
+              "n": 5,
+              "denom": 499,
+              "pct": 1.0
+            }
+          },
+          "5..<6": {
+            "up": {
+              "n": 300,
+              "denom": 1267,
+              "pct": 23.68
+            },
+            "comparison": {
+              "n": 136,
+              "denom": 672,
+              "pct": 20.24
+            }
+          },
+          "6..<7": {
+            "up": {
+              "n": 1387,
+              "denom": 1630,
+              "pct": 85.09
+            },
+            "comparison": {
+              "n": 300,
+              "denom": 370,
+              "pct": 81.08
+            }
+          },
+          "7..<8": {
+            "up": {
+              "n": 581,
+              "denom": 590,
+              "pct": 98.47
+            },
+            "comparison": {
+              "n": 84,
+              "denom": 88,
+              "pct": 95.45
+            }
+          },
+          "8..<11": {
+            "up": {
+              "n": 101,
+              "denom": 101,
+              "pct": 100.0
+            },
+            "comparison": {
+              "n": 9,
+              "denom": 9,
+              "pct": 100.0
+            }
+          }
+        },
+        "adjusted_half_point_and_area": {
+          "overlapping_strata": 173,
+          "matched_weight_per_group": 1436,
+          "common_support_observed": {
+            "up": {
+              "n": 2209,
+              "denom": 3742,
+              "pct": 59.03
+            },
+            "comparison": {
+              "n": 530,
+              "denom": 1712,
+              "pct": 30.96
+            }
+          },
+          "standardized_pct": {
+            "up": 37.79,
+            "comparison": 36.77
+          }
+        },
+        "adjusted_exact_mean_and_area": {
+          "overlapping_strata": 408,
+          "matched_weight_per_group": 1291,
+          "common_support_observed": {
+            "up": {
+              "n": 1851,
+              "denom": 3238,
+              "pct": 57.16
+            },
+            "comparison": {
+              "n": 504,
+              "denom": 1507,
+              "pct": 33.44
+            }
+          },
+          "standardized_pct": {
+            "up": 38.96,
+            "comparison": 38.32
+          }
+        }
+      },
+      "up_vs_discussed_without_up": {
+        "overall": {
+          "up": {
+            "n": 2377,
+            "denom": 3913,
+            "pct": 60.75
+          },
+          "comparison": {
+            "n": 1149,
+            "denom": 3496,
+            "pct": 32.87
+          }
+        },
+        "by_snapshot_mean_band": {
+          "0..<4": {
+            "up": {
+              "n": 1,
+              "denom": 28,
+              "pct": 3.57
+            },
+            "comparison": {
+              "n": 1,
+              "denom": 329,
+              "pct": 0.3
+            }
+          },
+          "4..<5": {
+            "up": {
+              "n": 7,
+              "denom": 297,
+              "pct": 2.36
+            },
+            "comparison": {
+              "n": 17,
+              "denom": 883,
+              "pct": 1.93
+            }
+          },
+          "5..<6": {
+            "up": {
+              "n": 300,
+              "denom": 1267,
+              "pct": 23.68
+            },
+            "comparison": {
+              "n": 260,
+              "denom": 1262,
+              "pct": 20.6
+            }
+          },
+          "6..<7": {
+            "up": {
+              "n": 1387,
+              "denom": 1630,
+              "pct": 85.09
+            },
+            "comparison": {
+              "n": 649,
+              "denom": 793,
+              "pct": 81.84
+            }
+          },
+          "7..<8": {
+            "up": {
+              "n": 581,
+              "denom": 590,
+              "pct": 98.47
+            },
+            "comparison": {
+              "n": 188,
+              "denom": 195,
+              "pct": 96.41
+            }
+          },
+          "8..<11": {
+            "up": {
+              "n": 101,
+              "denom": 101,
+              "pct": 100.0
+            },
+            "comparison": {
+              "n": 34,
+              "denom": 34,
+              "pct": 100.0
+            }
+          }
+        },
+        "adjusted_half_point_and_area": {
+          "overlapping_strata": 189,
+          "matched_weight_per_group": 2391,
+          "common_support_observed": {
+            "up": {
+              "n": 2314,
+              "denom": 3850,
+              "pct": 60.1
+            },
+            "comparison": {
+              "n": 1143,
+              "denom": 3301,
+              "pct": 34.63
+            }
+          },
+          "standardized_pct": {
+            "up": 47.11,
+            "comparison": 46.14
+          }
+        },
+        "adjusted_exact_mean_and_area": {
+          "overlapping_strata": 502,
+          "matched_weight_per_group": 2165,
+          "common_support_observed": {
+            "up": {
+              "n": 2130,
+              "denom": 3587,
+              "pct": 59.38
+            },
+            "comparison": {
+              "n": 1102,
+              "denom": 2952,
+              "pct": 37.33
+            }
+          },
+          "standardized_pct": {
+            "up": 47.15,
+            "comparison": 46.43
+          }
+        }
+      },
+      "completed_vs_explicit_same": {
+        "overall": {
+          "up": {
+            "n": 1549,
+            "denom": 2521,
+            "pct": 61.44
+          },
+          "comparison": {
+            "n": 535,
+            "denom": 1825,
+            "pct": 29.32
+          }
+        },
+        "by_snapshot_mean_band": {
+          "0..<4": {
+            "up": {
+              "n": 1,
+              "denom": 19,
+              "pct": 5.26
+            },
+            "comparison": {
+              "n": 1,
+              "denom": 187,
+              "pct": 0.53
+            }
+          },
+          "4..<5": {
+            "up": {
+              "n": 4,
+              "denom": 193,
+              "pct": 2.07
+            },
+            "comparison": {
+              "n": 5,
+              "denom": 499,
+              "pct": 1.0
+            }
+          },
+          "5..<6": {
+            "up": {
+              "n": 188,
+              "denom": 786,
+              "pct": 23.92
+            },
+            "comparison": {
+              "n": 136,
+              "denom": 672,
+              "pct": 20.24
+            }
+          },
+          "6..<7": {
+            "up": {
+              "n": 898,
+              "denom": 1058,
+              "pct": 84.88
+            },
+            "comparison": {
+              "n": 300,
+              "denom": 370,
+              "pct": 81.08
+            }
+          },
+          "7..<8": {
+            "up": {
+              "n": 380,
+              "denom": 387,
+              "pct": 98.19
+            },
+            "comparison": {
+              "n": 84,
+              "denom": 88,
+              "pct": 95.45
+            }
+          },
+          "8..<11": {
+            "up": {
+              "n": 78,
+              "denom": 78,
+              "pct": 100.0
+            },
+            "comparison": {
+              "n": 9,
+              "denom": 9,
+              "pct": 100.0
+            }
+          }
+        },
+        "adjusted_half_point_and_area": {
+          "overlapping_strata": 164,
+          "matched_weight_per_group": 1247,
+          "common_support_observed": {
+            "up": {
+              "n": 1428,
+              "denom": 2399,
+              "pct": 59.52
+            },
+            "comparison": {
+              "n": 529,
+              "denom": 1677,
+              "pct": 31.54
+            }
+          },
+          "standardized_pct": {
+            "up": 42.27,
+            "comparison": 41.26
+          }
+        },
+        "adjusted_exact_mean_and_area": {
+          "overlapping_strata": 368,
+          "matched_weight_per_group": 1083,
+          "common_support_observed": {
+            "up": {
+              "n": 1179,
+              "denom": 2050,
+              "pct": 57.51
+            },
+            "comparison": {
+              "n": 491,
+              "denom": 1430,
+              "pct": 34.34
+            }
+          },
+          "standardized_pct": {
+            "up": 42.97,
+            "comparison": 42.61
+          }
+        }
+      },
+      "announced_only_vs_explicit_same": {
+        "overall": {
+          "up": {
+            "n": 828,
+            "denom": 1392,
+            "pct": 59.48
+          },
+          "comparison": {
+            "n": 535,
+            "denom": 1825,
+            "pct": 29.32
+          }
+        },
+        "by_snapshot_mean_band": {
+          "0..<4": {
+            "up": {
+              "n": 0,
+              "denom": 9,
+              "pct": 0.0
+            },
+            "comparison": {
+              "n": 1,
+              "denom": 187,
+              "pct": 0.53
+            }
+          },
+          "4..<5": {
+            "up": {
+              "n": 3,
+              "denom": 104,
+              "pct": 2.88
+            },
+            "comparison": {
+              "n": 5,
+              "denom": 499,
+              "pct": 1.0
+            }
+          },
+          "5..<6": {
+            "up": {
+              "n": 112,
+              "denom": 481,
+              "pct": 23.28
+            },
+            "comparison": {
+              "n": 136,
+              "denom": 672,
+              "pct": 20.24
+            }
+          },
+          "6..<7": {
+            "up": {
+              "n": 489,
+              "denom": 572,
+              "pct": 85.49
+            },
+            "comparison": {
+              "n": 300,
+              "denom": 370,
+              "pct": 81.08
+            }
+          },
+          "7..<8": {
+            "up": {
+              "n": 201,
+              "denom": 203,
+              "pct": 99.01
+            },
+            "comparison": {
+              "n": 84,
+              "denom": 88,
+              "pct": 95.45
+            }
+          },
+          "8..<11": {
+            "up": {
+              "n": 23,
+              "denom": 23,
+              "pct": 100.0
+            },
+            "comparison": {
+              "n": 9,
+              "denom": 9,
+              "pct": 100.0
+            }
+          }
+        },
+        "adjusted_half_point_and_area": {
+          "overlapping_strata": 151,
+          "matched_weight_per_group": 982,
+          "common_support_observed": {
+            "up": {
+              "n": 781,
+              "denom": 1343,
+              "pct": 58.15
+            },
+            "comparison": {
+              "n": 524,
+              "denom": 1601,
+              "pct": 32.73
+            }
+          },
+          "standardized_pct": {
+            "up": 48.97,
+            "comparison": 47.29
+          }
+        },
+        "adjusted_exact_mean_and_area": {
+          "overlapping_strata": 319,
+          "matched_weight_per_group": 857,
+          "common_support_observed": {
+            "up": {
+              "n": 672,
+              "denom": 1188,
+              "pct": 56.57
+            },
+            "comparison": {
+              "n": 471,
+              "denom": 1300,
+              "pct": 36.23
+            }
+          },
+          "standardized_pct": {
+            "up": 48.35,
+            "comparison": 45.57
+          }
+        }
+      }
+    }
+  }
+}

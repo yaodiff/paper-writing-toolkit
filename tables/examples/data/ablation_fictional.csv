@@ -1,0 +1,8 @@
+# FICTIONAL DEMO DATA — 全部数值为自造，仅用于演示消融表排版。
+# 列：variant, mAP_mean, mAP_std, Acc_mean, Acc_std, params_M, latency_ms, n, note
+variant,mAP_mean,mAP_std,Acc_mean,Acc_std,params_M,latency_ms,n,note
+w/o component X,44.1,0.7,80.2,0.6,18.4,11.2,3,fictional
+replace X with mean pooling,44.8,0.6,80.9,0.5,17.9,10.8,3,fictional
+w/o component Y,45.2,0.6,81.4,0.5,21.0,12.6,3,fictional
+w/o component Z,45.9,0.5,81.9,0.4,20.1,11.9,3,fictional
+Full model,46.9,0.5,82.6,0.4,21.4,12.4,3,fictional

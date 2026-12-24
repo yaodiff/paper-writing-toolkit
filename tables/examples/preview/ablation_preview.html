@@ -1,0 +1,24 @@
+<!doctype html><html lang='zh'><head><meta charset='utf-8'>
+<title>Ablation preview (fictional)</title><style>
+body{font-family:'Times New Roman',Georgia,serif;margin:24px;color:#111}
+.banner{background:#fff4e5;border:1px solid #e0a458;padding:8px 12px;
+font-family:Arial,sans-serif;font-size:13px;margin-bottom:16px}
+table{border-collapse:collapse;margin:0 auto;font-size:14px}
+th,td{border-bottom:1px solid #999;padding:6px 10px;text-align:center}
+thead th{border-top:2px solid #111;border-bottom:1px solid #111}
+tbody tr:last-child td{border-bottom:2px solid #111}
+.best{font-weight:bold}.gain{font-size:12px;color:#333}
+.note{font-size:12px;max-width:820px;margin:10px auto;line-height:1.5}
+</style></head><body>
+<div class='banner'>FICTIONAL DEMO DATA — 全部数值为自造，仅用于演示排版，不代表任何真实方法或实验。</div>
+<h3 style='text-align:center'>Table 2. Component ablation (fictional demo)</h3>
+<table><thead><tr><th>Variant</th><th>mAP (%) ↑</th><th>Accuracy (%) ↑</th>
+<th>Params (M)</th><th>Latency (ms/img) ↓</th></tr></thead><tbody>
+<tr><td>w/o component X</td><td class=''>44.10<div class='gain'>-2.80 pp</div></td><td class=''>80.20<div class='gain'>-2.40 pp</div></td><td>18.4</td><td>11.2</td></tr>
+<tr><td>replace X with mean pooling</td><td class=''>44.80<div class='gain'>-2.10 pp</div></td><td class=''>80.90<div class='gain'>-1.70 pp</div></td><td>17.9</td><td>10.8</td></tr>
+<tr><td>w/o component Y</td><td class=''>45.20<div class='gain'>-1.70 pp</div></td><td class=''>81.40<div class='gain'>-1.20 pp</div></td><td>21.0</td><td>12.6</td></tr>
+<tr><td>w/o component Z</td><td class=''>45.90<div class='gain'>-1.00 pp</div></td><td class=''>81.90<div class='gain'>-0.70 pp</div></td><td>20.1</td><td>11.9</td></tr>
+<tr><td><b>Full model</b></td><td class='best'>46.90<div class='gain'>0.00 pp</div></td><td class='best'>82.60<div class='gain'>0.00 pp</div></td><td>21.4</td><td>12.4</td></tr>
+</tbody></table>
+<p class='note'><b>Notes.</b> Each variant changes one component; all share the same split, schedule and n=3 seeds (fictional). Values are mean (std omitted in this compact preview; see CSV). Change is relative to the full model. No significance test was performed.</p>
+</body></html>

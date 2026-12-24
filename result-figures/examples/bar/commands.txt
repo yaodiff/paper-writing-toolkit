@@ -1,0 +1,6 @@
+# 柱状图前后对照生成命令（在 result-figures/ 目录下执行）
+# 输入：data.json（虚构示例数据）
+python scripts/redraw.py --data examples/bar/data.json --chart bar \
+    --both --name bar --formats png,pdf --gray-check
+
+# 产物：bar_before.png/.pdf/.gray.png 与 bar_after.png/.pdf/.gray.png

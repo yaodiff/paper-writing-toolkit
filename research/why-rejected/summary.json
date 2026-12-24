@@ -1,0 +1,941 @@
+{
+  "metadata": {
+    "source": "smallari/openreview-iclr2025-peer-reviews-RAW",
+    "source_file": "iclr2025.parquet",
+    "input_sha256": "471cef6ce737050cd538b11bd1c0d35b0950e1d0abf950d91c9d1e4294921a0f",
+    "decision_mapping": {
+      "Accept": "accepted",
+      "Reject": "rejected",
+      "None_or_empty": "no_decision",
+      "note": "公开数据集没有给 None 记录的撤稿或拒稿语义。它们只作为无决策记录单列，不进入 Accept/Reject 比较。"
+    },
+    "review_text_scope": "自动候选只扫描 weaknesses 和 questions，准确率见 reading_summary.json。",
+    "near_line_definition": "paper mean rating in [5.5, 6.5], explicit Accept/Reject only",
+    "disagreement_definition": "at least 3 reviews and population SD of rating >= 2.0",
+    "topic_definition": "title+abstract keyword tally, fixed mutually exclusive tie-break; exploratory only"
+  },
+  "counts": {
+    "papers_total": 11672,
+    "reviews_total": 46748,
+    "papers_by_status": {
+      "no_decision": 2945,
+      "rejected": 5019,
+      "accepted": 3708
+    },
+    "reviews_by_status": {
+      "no_decision": 11397,
+      "rejected": 20396,
+      "accepted": 14955
+    },
+    "review_denominators": {
+      "accepted": {
+        "papers": 3708,
+        "reviews": 14955
+      },
+      "rejected": {
+        "papers": 5019,
+        "reviews": 20396
+      },
+      "no_decision": {
+        "papers": 2945,
+        "reviews": 11397
+      }
+    },
+    "papers_with_zero_reviews": 152
+  },
+  "ratings": {
+    "accepted": {
+      "1": 24,
+      "3": 469,
+      "5": 1781,
+      "6": 7795,
+      "8": 4749,
+      "10": 137
+    },
+    "rejected": {
+      "1": 484,
+      "3": 5732,
+      "5": 7351,
+      "6": 5544,
+      "8": 1253,
+      "10": 32
+    },
+    "no_decision": {
+      "1": 521,
+      "3": 5336,
+      "5": 3969,
+      "6": 1356,
+      "8": 212,
+      "10": 3
+    }
+  },
+  "rating_buckets": {
+    "accepted": {
+      "low_1_to_3": {
+        "n": 493,
+        "den": 14955,
+        "pct": 3.3
+      },
+      "middle_5_to_6": {
+        "n": 9576,
+        "den": 14955,
+        "pct": 64.03
+      },
+      "high_8_to_10": {
+        "n": 4886,
+        "den": 14955,
+        "pct": 32.67
+      }
+    },
+    "rejected": {
+      "low_1_to_3": {
+        "n": 6216,
+        "den": 20396,
+        "pct": 30.48
+      },
+      "middle_5_to_6": {
+        "n": 12895,
+        "den": 20396,
+        "pct": 63.22
+      },
+      "high_8_to_10": {
+        "n": 1285,
+        "den": 20396,
+        "pct": 6.3
+      }
+    },
+    "no_decision": {
+      "low_1_to_3": {
+        "n": 5857,
+        "den": 11397,
+        "pct": 51.39
+      },
+      "middle_5_to_6": {
+        "n": 5325,
+        "den": 11397,
+        "pct": 46.72
+      },
+      "high_8_to_10": {
+        "n": 215,
+        "den": 11397,
+        "pct": 1.89
+      }
+    }
+  },
+  "category_bundle_rates": {
+    "accepted": {
+      "reviews": 14955,
+      "mean_categories_per_review": 1.9915,
+      "zero_categories": {
+        "n": 2969,
+        "den": 14955,
+        "pct": 19.85
+      },
+      "four_or_more_categories": {
+        "n": 2527,
+        "den": 14955,
+        "pct": 16.9
+      }
+    },
+    "rejected": {
+      "reviews": 20396,
+      "mean_categories_per_review": 2.4032,
+      "zero_categories": {
+        "n": 2605,
+        "den": 20396,
+        "pct": 12.77
+      },
+      "four_or_more_categories": {
+        "n": 4990,
+        "den": 20396,
+        "pct": 24.47
+      }
+    },
+    "no_decision": {
+      "reviews": 11397,
+      "mean_categories_per_review": 2.5686,
+      "zero_categories": {
+        "n": 1155,
+        "den": 11397,
+        "pct": 10.13
+      },
+      "four_or_more_categories": {
+        "n": 3184,
+        "den": 11397,
+        "pct": 27.94
+      }
+    }
+  },
+  "category_review_rates": {
+    "novelty": {
+      "accepted": {
+        "n": 3461,
+        "den": 14955,
+        "pct": 23.14
+      },
+      "rejected": {
+        "n": 6526,
+        "den": 20396,
+        "pct": 32.0
+      },
+      "no_decision": {
+        "n": 4206,
+        "den": 11397,
+        "pct": 36.9
+      }
+    },
+    "baseline": {
+      "accepted": {
+        "n": 4988,
+        "den": 14955,
+        "pct": 33.35
+      },
+      "rejected": {
+        "n": 8265,
+        "den": 20396,
+        "pct": 40.52
+      },
+      "no_decision": {
+        "n": 5019,
+        "den": 11397,
+        "pct": 44.04
+      }
+    },
+    "experiment": {
+      "accepted": {
+        "n": 6918,
+        "den": 14955,
+        "pct": 46.26
+      },
+      "rejected": {
+        "n": 10942,
+        "den": 20396,
+        "pct": 53.65
+      },
+      "no_decision": {
+        "n": 6561,
+        "den": 11397,
+        "pct": 57.57
+      }
+    },
+    "clarity": {
+      "accepted": {
+        "n": 6003,
+        "den": 14955,
+        "pct": 40.14
+      },
+      "rejected": {
+        "n": 9554,
+        "den": 20396,
+        "pct": 46.84
+      },
+      "no_decision": {
+        "n": 5488,
+        "den": 11397,
+        "pct": 48.15
+      }
+    },
+    "validity": {
+      "accepted": {
+        "n": 3366,
+        "den": 14955,
+        "pct": 22.51
+      },
+      "rejected": {
+        "n": 5835,
+        "den": 20396,
+        "pct": 28.61
+      },
+      "no_decision": {
+        "n": 3292,
+        "den": 11397,
+        "pct": 28.88
+      }
+    },
+    "reproducibility": {
+      "accepted": {
+        "n": 3250,
+        "den": 14955,
+        "pct": 21.73
+      },
+      "rejected": {
+        "n": 5080,
+        "den": 20396,
+        "pct": 24.91
+      },
+      "no_decision": {
+        "n": 3071,
+        "den": 11397,
+        "pct": 26.95
+      }
+    },
+    "scope": {
+      "accepted": {
+        "n": 1797,
+        "den": 14955,
+        "pct": 12.02
+      },
+      "rejected": {
+        "n": 2814,
+        "den": 20396,
+        "pct": 13.8
+      },
+      "no_decision": {
+        "n": 1637,
+        "den": 11397,
+        "pct": 14.36
+      }
+    }
+  },
+  "subtype_review_rates": {
+    "novelty_prior_or_incremental": {
+      "accepted": {
+        "n": 1796,
+        "den": 14955,
+        "pct": 12.01
+      },
+      "rejected": {
+        "n": 3309,
+        "den": 20396,
+        "pct": 16.22
+      },
+      "no_decision": {
+        "n": 2105,
+        "den": 11397,
+        "pct": 18.47
+      }
+    },
+    "novelty_contribution_unclear": {
+      "accepted": {
+        "n": 1660,
+        "den": 14955,
+        "pct": 11.1
+      },
+      "rejected": {
+        "n": 3629,
+        "den": 20396,
+        "pct": 17.79
+      },
+      "no_decision": {
+        "n": 2377,
+        "den": 11397,
+        "pct": 20.86
+      }
+    },
+    "baseline_missing_or_weak": {
+      "accepted": {
+        "n": 1188,
+        "den": 14955,
+        "pct": 7.94
+      },
+      "rejected": {
+        "n": 2222,
+        "den": 20396,
+        "pct": 10.89
+      },
+      "no_decision": {
+        "n": 1449,
+        "den": 11397,
+        "pct": 12.71
+      }
+    },
+    "experiment_ablation": {
+      "accepted": {
+        "n": 1317,
+        "den": 14955,
+        "pct": 8.81
+      },
+      "rejected": {
+        "n": 2105,
+        "den": 20396,
+        "pct": 10.32
+      },
+      "no_decision": {
+        "n": 1388,
+        "den": 11397,
+        "pct": 12.18
+      }
+    },
+    "experiment_generalization": {
+      "accepted": {
+        "n": 1059,
+        "den": 14955,
+        "pct": 7.08
+      },
+      "rejected": {
+        "n": 1582,
+        "den": 20396,
+        "pct": 7.76
+      },
+      "no_decision": {
+        "n": 900,
+        "den": 11397,
+        "pct": 7.9
+      }
+    },
+    "experiment_uncertainty": {
+      "accepted": {
+        "n": 570,
+        "den": 14955,
+        "pct": 3.81
+      },
+      "rejected": {
+        "n": 987,
+        "den": 20396,
+        "pct": 4.84
+      },
+      "no_decision": {
+        "n": 531,
+        "den": 11397,
+        "pct": 4.66
+      }
+    },
+    "experiment_data_validity": {
+      "accepted": {
+        "n": 373,
+        "den": 14955,
+        "pct": 2.49
+      },
+      "rejected": {
+        "n": 652,
+        "den": 20396,
+        "pct": 3.2
+      },
+      "no_decision": {
+        "n": 359,
+        "den": 11397,
+        "pct": 3.15
+      }
+    },
+    "experiment_error_analysis": {
+      "accepted": {
+        "n": 180,
+        "den": 14955,
+        "pct": 1.2
+      },
+      "rejected": {
+        "n": 213,
+        "den": 20396,
+        "pct": 1.04
+      },
+      "no_decision": {
+        "n": 152,
+        "den": 11397,
+        "pct": 1.33
+      }
+    },
+    "experiment_sensitivity_or_tuning": {
+      "accepted": {
+        "n": 1049,
+        "den": 14955,
+        "pct": 7.01
+      },
+      "rejected": {
+        "n": 1678,
+        "den": 20396,
+        "pct": 8.23
+      },
+      "no_decision": {
+        "n": 1022,
+        "den": 11397,
+        "pct": 8.97
+      }
+    },
+    "clarity_writing": {
+      "accepted": {
+        "n": 1204,
+        "den": 14955,
+        "pct": 8.05
+      },
+      "rejected": {
+        "n": 2191,
+        "den": 20396,
+        "pct": 10.74
+      },
+      "no_decision": {
+        "n": 1344,
+        "den": 11397,
+        "pct": 11.79
+      }
+    },
+    "clarity_definition_or_notation": {
+      "accepted": {
+        "n": 5017,
+        "den": 14955,
+        "pct": 33.55
+      },
+      "rejected": {
+        "n": 8083,
+        "den": 20396,
+        "pct": 39.63
+      },
+      "no_decision": {
+        "n": 4581,
+        "den": 11397,
+        "pct": 40.19
+      }
+    },
+    "repro_detail_or_code": {
+      "accepted": {
+        "n": 2793,
+        "den": 14955,
+        "pct": 18.68
+      },
+      "rejected": {
+        "n": 4303,
+        "den": 20396,
+        "pct": 21.1
+      },
+      "no_decision": {
+        "n": 2610,
+        "den": 11397,
+        "pct": 22.9
+      }
+    }
+  },
+  "category_paper_rates": {
+    "papers": 11672,
+    "by_status": {
+      "accepted": {
+        "papers": 3708,
+        "fields": {
+          "novelty": {
+            "n": 2309,
+            "den": 3708,
+            "pct": 62.27
+          },
+          "baseline": {
+            "n": 2881,
+            "den": 3708,
+            "pct": 77.7
+          },
+          "experiment": {
+            "n": 3347,
+            "den": 3708,
+            "pct": 90.26
+          },
+          "clarity": {
+            "n": 3195,
+            "den": 3708,
+            "pct": 86.17
+          },
+          "validity": {
+            "n": 2304,
+            "den": 3708,
+            "pct": 62.14
+          },
+          "reproducibility": {
+            "n": 2258,
+            "den": 3708,
+            "pct": 60.9
+          },
+          "scope": {
+            "n": 1378,
+            "den": 3708,
+            "pct": 37.16
+          }
+        }
+      },
+      "rejected": {
+        "papers": 5019,
+        "fields": {
+          "novelty": {
+            "n": 3823,
+            "den": 5019,
+            "pct": 76.17
+          },
+          "baseline": {
+            "n": 4224,
+            "den": 5019,
+            "pct": 84.16
+          },
+          "experiment": {
+            "n": 4725,
+            "den": 5019,
+            "pct": 94.14
+          },
+          "clarity": {
+            "n": 4552,
+            "den": 5019,
+            "pct": 90.7
+          },
+          "validity": {
+            "n": 3584,
+            "den": 5019,
+            "pct": 71.41
+          },
+          "reproducibility": {
+            "n": 3321,
+            "den": 5019,
+            "pct": 66.17
+          },
+          "scope": {
+            "n": 2118,
+            "den": 5019,
+            "pct": 42.2
+          }
+        }
+      }
+    }
+  },
+  "near_line": {
+    "papers": 3535,
+    "by_status": {
+      "accepted": {
+        "papers": 2135,
+        "fields": {
+          "novelty": {
+            "n": 1343,
+            "den": 2135,
+            "pct": 62.9
+          },
+          "baseline": {
+            "n": 1707,
+            "den": 2135,
+            "pct": 79.95
+          },
+          "experiment": {
+            "n": 1953,
+            "den": 2135,
+            "pct": 91.48
+          },
+          "clarity": {
+            "n": 1843,
+            "den": 2135,
+            "pct": 86.32
+          },
+          "validity": {
+            "n": 1312,
+            "den": 2135,
+            "pct": 61.45
+          },
+          "reproducibility": {
+            "n": 1300,
+            "den": 2135,
+            "pct": 60.89
+          },
+          "scope": {
+            "n": 807,
+            "den": 2135,
+            "pct": 37.8
+          }
+        }
+      },
+      "rejected": {
+        "papers": 1400,
+        "fields": {
+          "novelty": {
+            "n": 1006,
+            "den": 1400,
+            "pct": 71.86
+          },
+          "baseline": {
+            "n": 1140,
+            "den": 1400,
+            "pct": 81.43
+          },
+          "experiment": {
+            "n": 1296,
+            "den": 1400,
+            "pct": 92.57
+          },
+          "clarity": {
+            "n": 1238,
+            "den": 1400,
+            "pct": 88.43
+          },
+          "validity": {
+            "n": 938,
+            "den": 1400,
+            "pct": 67.0
+          },
+          "reproducibility": {
+            "n": 873,
+            "den": 1400,
+            "pct": 62.36
+          },
+          "scope": {
+            "n": 583,
+            "den": 1400,
+            "pct": 41.64
+          }
+        }
+      }
+    },
+    "rating_summary": {
+      "accepted": {
+        "n": 2135,
+        "mean_of_means": 6.1142
+      },
+      "rejected": {
+        "n": 1400,
+        "mean_of_means": 5.7587
+      }
+    }
+  },
+  "high_disagreement": {
+    "papers": 541,
+    "by_status": {
+      "accepted": {
+        "papers": 183,
+        "fields": {
+          "novelty": {
+            "n": 119,
+            "den": 183,
+            "pct": 65.03
+          },
+          "baseline": {
+            "n": 139,
+            "den": 183,
+            "pct": 75.96
+          },
+          "experiment": {
+            "n": 164,
+            "den": 183,
+            "pct": 89.62
+          },
+          "clarity": {
+            "n": 167,
+            "den": 183,
+            "pct": 91.26
+          },
+          "validity": {
+            "n": 116,
+            "den": 183,
+            "pct": 63.39
+          },
+          "reproducibility": {
+            "n": 119,
+            "den": 183,
+            "pct": 65.03
+          },
+          "scope": {
+            "n": 77,
+            "den": 183,
+            "pct": 42.08
+          }
+        }
+      },
+      "rejected": {
+        "papers": 358,
+        "fields": {
+          "novelty": {
+            "n": 267,
+            "den": 358,
+            "pct": 74.58
+          },
+          "baseline": {
+            "n": 298,
+            "den": 358,
+            "pct": 83.24
+          },
+          "experiment": {
+            "n": 328,
+            "den": 358,
+            "pct": 91.62
+          },
+          "clarity": {
+            "n": 319,
+            "den": 358,
+            "pct": 89.11
+          },
+          "validity": {
+            "n": 252,
+            "den": 358,
+            "pct": 70.39
+          },
+          "reproducibility": {
+            "n": 243,
+            "den": 358,
+            "pct": 67.88
+          },
+          "scope": {
+            "n": 153,
+            "den": 358,
+            "pct": 42.74
+          }
+        }
+      }
+    },
+    "rating_summary": {
+      "accepted": {
+        "n": 183,
+        "mean_of_means": 6.0732
+      },
+      "rejected": {
+        "n": 358,
+        "mean_of_means": 5.0271
+      }
+    }
+  },
+  "topic_stats": {
+    "generative_models": {
+      "reviews": 7794,
+      "by_status": {
+        "accepted": {
+          "reviews": 3474,
+          "mean_rating": 6.4727,
+          "novelty_pct": 21.7,
+          "baseline_pct": 33.88,
+          "experiment_pct": 46.14,
+          "clarity_pct": 39.15
+        },
+        "rejected": {
+          "reviews": 4320,
+          "mean_rating": 4.8333,
+          "novelty_pct": 31.81,
+          "baseline_pct": 41.64,
+          "experiment_pct": 55.76,
+          "clarity_pct": 45.72
+        }
+      }
+    },
+    "graphs_and_structured": {
+      "reviews": 1843,
+      "by_status": {
+        "accepted": {
+          "reviews": 676,
+          "mean_rating": 6.4275,
+          "novelty_pct": 25.74,
+          "baseline_pct": 35.5,
+          "experiment_pct": 47.49,
+          "clarity_pct": 42.9
+        },
+        "rejected": {
+          "reviews": 1167,
+          "mean_rating": 4.6984,
+          "novelty_pct": 35.73,
+          "baseline_pct": 44.3,
+          "experiment_pct": 53.73,
+          "clarity_pct": 49.36
+        }
+      }
+    },
+    "language_and_audio": {
+      "reviews": 2503,
+      "by_status": {
+        "accepted": {
+          "reviews": 1032,
+          "mean_rating": 6.5339,
+          "novelty_pct": 21.41,
+          "baseline_pct": 32.95,
+          "experiment_pct": 46.03,
+          "clarity_pct": 38.08
+        },
+        "rejected": {
+          "reviews": 1471,
+          "mean_rating": 4.7328,
+          "novelty_pct": 31.0,
+          "baseline_pct": 41.6,
+          "experiment_pct": 54.32,
+          "clarity_pct": 44.6
+        }
+      }
+    },
+    "other_or_unclear": {
+      "reviews": 3197,
+      "by_status": {
+        "accepted": {
+          "reviews": 1299,
+          "mean_rating": 6.4134,
+          "novelty_pct": 23.71,
+          "baseline_pct": 28.87,
+          "experiment_pct": 47.88,
+          "clarity_pct": 42.03
+        },
+        "rejected": {
+          "reviews": 1898,
+          "mean_rating": 4.7729,
+          "novelty_pct": 31.93,
+          "baseline_pct": 37.25,
+          "experiment_pct": 53.85,
+          "clarity_pct": 48.89
+        }
+      }
+    },
+    "reinforcement_and_agents": {
+      "reviews": 4326,
+      "by_status": {
+        "accepted": {
+          "reviews": 1716,
+          "mean_rating": 6.493,
+          "novelty_pct": 24.01,
+          "baseline_pct": 33.86,
+          "experiment_pct": 47.38,
+          "clarity_pct": 44.0
+        },
+        "rejected": {
+          "reviews": 2610,
+          "mean_rating": 4.8115,
+          "novelty_pct": 31.99,
+          "baseline_pct": 39.58,
+          "experiment_pct": 52.8,
+          "clarity_pct": 50.0
+        }
+      }
+    },
+    "systems_and_efficiency": {
+      "reviews": 4897,
+      "by_status": {
+        "accepted": {
+          "reviews": 2029,
+          "mean_rating": 6.4539,
+          "novelty_pct": 23.46,
+          "baseline_pct": 34.6,
+          "experiment_pct": 44.31,
+          "clarity_pct": 39.77
+        },
+        "rejected": {
+          "reviews": 2868,
+          "mean_rating": 4.7671,
+          "novelty_pct": 31.35,
+          "baseline_pct": 40.59,
+          "experiment_pct": 51.99,
+          "clarity_pct": 45.92
+        }
+      }
+    },
+    "theory_and_optimization": {
+      "reviews": 4722,
+      "by_status": {
+        "accepted": {
+          "reviews": 2028,
+          "mean_rating": 6.4901,
+          "novelty_pct": 21.7,
+          "baseline_pct": 29.29,
+          "experiment_pct": 42.75,
+          "clarity_pct": 40.43
+        },
+        "rejected": {
+          "reviews": 2694,
+          "mean_rating": 4.8107,
+          "novelty_pct": 30.33,
+          "baseline_pct": 34.22,
+          "experiment_pct": 50.15,
+          "clarity_pct": 49.41
+        }
+      }
+    },
+    "vision": {
+      "reviews": 6069,
+      "by_status": {
+        "accepted": {
+          "reviews": 2701,
+          "mean_rating": 6.3547,
+          "novelty_pct": 25.03,
+          "baseline_pct": 36.25,
+          "experiment_pct": 48.8,
+          "clarity_pct": 38.21
+        },
+        "rejected": {
+          "reviews": 3368,
+          "mean_rating": 4.8898,
+          "novelty_pct": 33.31,
+          "baseline_pct": 44.86,
+          "experiment_pct": 55.37,
+          "clarity_pct": 43.53
+        }
+      }
+    }
+  }
+}

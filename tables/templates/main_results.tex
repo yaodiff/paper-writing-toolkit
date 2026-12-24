@@ -1,0 +1,124 @@
+% =====================================================================
+% main_results.tex — 多方法 × 多数据集主结果表（可直接编译的完整示例）
+%
+% 设计约定（必须与表注一致，详见 ../SKILL.md 第 2、3 节）：
+%   1. 每个“数据集 × 指标”列内：\textbf{加粗} = 最好；\underline{下划线} = 次好。
+%      并列最优时同时加粗，并在表注说明。
+%   2. 数值统一为 mean ± std；n、重复单元、误差类型必须在表注写明。
+%   3. 每个单元格第二行给出相对“该列最强可比基线”的提升：
+%      绝对差（pp 或指标单位）与相对提升（%）；分母与基线名称在表注写明。
+%   4. 显著性标记仅在真实检验后使用；未做检验时删除最后一列，不要保留占位。
+%   5. 所有 [填：...] / \FILL{...}（模板宏输出 ASCII `[FILL: ...]` 仅为兼容无中文字体的编译环境；投稿时替换为真实内容） 为作者待填空位，定稿前必须替换为真实数字或删除该主张；本模板不含本次调研统计。
+%      本模板不含任何真实实验数字；examples/ 下的数字均为虚构演示数据。
+%
+% 依赖：booktabs, multirow, makecell（常见 TeX 发行版自带）。
+% 编译：pdflatex main_results.tex
+% 目标会议/期刊模板若禁止 table*、要求特定字号或 caption 位置，以其为准。
+% =====================================================================
+\documentclass[10pt]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{array}
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+% 作者空位：渲染为 [FILL: ...]（对应中文说明中的 [填：...]），提醒作者替换。定稿时整体替换为真实内容。
+\newcommand{\FILL}[1]{\texttt{[FILL: #1]}}
+
+% 单元格：主数值（mean ± std）+ 相对最强基线的提升（绝对差 / 相对%）
+% 用法：\perf{82.3 \pm 0.4}{+2.0 pp / +2.5\%}
+\newcommand{\perf}[2]{%
+  \shortstack[c]{#1\\[-1pt]\footnotesize #2}}
+
+\begin{document}
+
+\begin{table*}[!ht]
+\centering
+\caption{%
+  Main results on three datasets. \textbf{Bold} denotes the best and
+  \underline{underlined} the second best result within each dataset--metric
+  column; ties are both bold. Values are mean $\pm$ standard deviation over
+  \FILL{n=\_\_ independent runs (seeds / batches / biological replicates);
+  state the repeat unit and whether the spread is SD, SEM or 95\% CI}.
+  The second line of each cell gives the absolute difference (in percentage
+  points, pp, or the metric unit) and the relative gain
+  $100\times(\text{ours}-\text{baseline})/\text{baseline}$ against the
+  strongest comparable baseline in that column; for lower-is-better metrics
+  the reduction is shown with a minus sign.
+  \FILL{replace with the actual statistical test, n, p-value threshold and
+  multiple-comparison correction; remove the significance column if no test
+  was performed}.
+}
+\label{tab:main-results}
+\small
+\setlength{\tabcolsep}{6pt}
+
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l cc cc cc c}
+\toprule
+\multirow{2}{*}{Method}
+  & \multicolumn{2}{c}{Dataset A}
+  & \multicolumn{2}{c}{Dataset B}
+  & \multicolumn{2}{c}{Dataset C}
+  & \multirow{2}{*}{\makecell{Sig. vs.\\strongest}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+  & \makecell{mAP (\%)\\$\uparrow$}
+  & \makecell{Acc. (\%)\\$\uparrow$}
+  & \makecell{mAP (\%)\\$\uparrow$}
+  & \makecell{Acc. (\%)\\$\uparrow$}
+  & \makecell{RMSE\\$\downarrow$}
+  & \makecell{MAE\\$\downarrow$}
+  & \\
+\midrule
+% ---- 基线组：按类别分组，组间用 \midrule 分隔 ----
+Baseline-1
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \FILL{ns/*} \\
+Baseline-2
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \perf{\FILL{mean$\pm$std}}{\FILL{abs / rel}}
+  & \FILL{ns/*} \\
+\midrule
+% ---- 本文方法：仅在真实最优单元格加粗；不要整行加粗 ----
+\textbf{Ours}
+  & \perf{\textbf{\FILL{best mean$\pm$std}}}{\FILL{+\_\_ pp / +\_\_\%}}
+  & \perf{\textbf{\FILL{best mean$\pm$std}}}{\FILL{+\_\_ pp / +\_\_\%}}
+  & \perf{\textbf{\FILL{best mean$\pm$std}}}{\FILL{+\_\_ pp / +\_\_\%}}
+  & \perf{\underline{\FILL{second mean$\pm$std}}}{\FILL{+\_\_ pp / +\_\_\%}}
+  & \perf{\textbf{\FILL{best mean$\pm$std}}}{\FILL{$-$\_\_ abs / $-$\_\_\%}}
+  & \perf{\underline{\FILL{second mean$\pm$std}}}{\FILL{$-$\_\_ abs / $-$\_\_\%}}
+  & \FILL{* p$<$0.05} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{4pt}
+\begin{minipage}{\linewidth}\footnotesize
+\textbf{Notes.}
+(1) $\uparrow$ higher is better; $\downarrow$ lower is better.
+(2) \textbf{Bold} = best, \underline{underlined} = second best within each
+dataset--metric column; ties are both bold. Do not compare across metrics or
+datasets with different units.
+(3) Gain is relative to the strongest comparable baseline in that column;
+compute gains from unrounded means and keep the displayed precision consistent.
+(4) Sig. marks: \FILL{test name, n, correction, and symbol definitions; e.g.
+paired t-test, n=3 seeds, Holm correction; * p<0.05, ** p<0.01}.
+(5) ``--'' means not measured or not applicable; state which.
+(6) Replace Dataset A/B/C and Baseline-1/2 with real names. Efficiency
+metrics (latency, memory) additionally require hardware, batch size, numeric
+precision and measurement protocol in the caption.
+\end{minipage}
+
+\end{table*}
+
+\end{document}

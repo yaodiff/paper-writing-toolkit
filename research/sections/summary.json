@@ -1,0 +1,1046 @@
+{
+  "agreement": {
+    "abstract_count_C": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "abstract_count_G": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "abstract_count_M": {
+      "denominator": 16,
+      "kappa": 0.9204,
+      "numerator": 15,
+      "percent": 93.75,
+      "usable": true
+    },
+    "abstract_count_O": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "abstract_count_R": {
+      "denominator": 16,
+      "kappa": 0.9106,
+      "numerator": 15,
+      "percent": 93.75,
+      "usable": true
+    },
+    "abstract_result_number": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "abstract_roles": {
+      "denominator": 16,
+      "kappa": 0.9336,
+      "numerator": 15,
+      "percent": 93.75,
+      "usable": true
+    },
+    "experiment_ablation_heading": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "experiment_question_cue": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "intro_by_second_paragraph": {
+      "denominator": 16,
+      "kappa": 0.0588,
+      "numerator": 6,
+      "percent": 37.5,
+      "usable": false
+    },
+    "intro_contribution_list": {
+      "denominator": 16,
+      "kappa": 0.375,
+      "numerator": 11,
+      "percent": 68.75,
+      "usable": false
+    },
+    "limit_main_named": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "limit_named": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "method_setup_heading": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    },
+    "related_contrast": {
+      "denominator": 12,
+      "kappa": 0.6364,
+      "numerator": 10,
+      "percent": 83.33,
+      "usable": true
+    },
+    "related_named": {
+      "denominator": 16,
+      "kappa": 1.0,
+      "numerator": 16,
+      "percent": 100.0,
+      "usable": true
+    }
+  },
+  "agreement_minimum": 0.8,
+  "alignment": {
+    "groups": {
+      "high_accept": {
+        "both_direct": {
+          "denominator": 8,
+          "numerator": 5,
+          "percent": 62.5
+        },
+        "first_direct": {
+          "denominator": 8,
+          "numerator": 8,
+          "percent": 100.0
+        },
+        "papers": 8,
+        "second_direct": {
+          "denominator": 8,
+          "numerator": 5,
+          "percent": 62.5
+        },
+        "status_counts": {
+          "direct": 13,
+          "not_located": 1,
+          "partial": 2
+        }
+      },
+      "low_reject": {
+        "both_direct": {
+          "denominator": 8,
+          "numerator": 6,
+          "percent": 75.0
+        },
+        "first_direct": {
+          "denominator": 8,
+          "numerator": 8,
+          "percent": 100.0
+        },
+        "papers": 8,
+        "second_direct": {
+          "denominator": 8,
+          "numerator": 6,
+          "percent": 75.0
+        },
+        "status_counts": {
+          "direct": 14,
+          "partial": 2
+        }
+      }
+    },
+    "recode_agreement": {
+      "denominator": 32,
+      "kappa": 0.8904,
+      "numerator": 31,
+      "percent": 96.88,
+      "usable": true
+    },
+    "second_anchor_additions": 1
+  },
+  "corpus": {
+    "decisions_missing": 2945,
+    "groups": {
+      "Accept": {
+        "abstract_numeric_token": {
+          "denominator": 3708,
+          "numerator": 741,
+          "percent": 19.98
+        },
+        "abstract_unit_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 9,
+          "4": 52,
+          "5": 196,
+          "6": 468,
+          "7": 722,
+          "8": 779,
+          "9": 589,
+          "10": 450,
+          "11": 238,
+          "12": 121,
+          "13": 59,
+          "14": 12,
+          "15": 7,
+          "16": 3,
+          "20": 1
+        },
+        "abstract_units_median": 8.0,
+        "abstracts_present": 3708,
+        "n": 3708,
+        "title_types": {
+          "colon": 1874,
+          "plain": 1764,
+          "question": 70
+        },
+        "title_words_median": 9.0,
+        "titles_present": 3708
+      },
+      "Reject": {
+        "abstract_numeric_token": {
+          "denominator": 5019,
+          "numerator": 907,
+          "percent": 18.07
+        },
+        "abstract_unit_histogram": {
+          "2": 4,
+          "3": 16,
+          "4": 90,
+          "5": 371,
+          "6": 702,
+          "7": 967,
+          "8": 1019,
+          "9": 811,
+          "10": 506,
+          "11": 264,
+          "12": 139,
+          "13": 80,
+          "14": 23,
+          "15": 13,
+          "16": 10,
+          "18": 3,
+          "22": 1
+        },
+        "abstract_units_median": 8,
+        "abstracts_present": 5019,
+        "n": 5019,
+        "title_types": {
+          "colon": 2295,
+          "plain": 2637,
+          "question": 87
+        },
+        "title_words_median": 9,
+        "titles_present": 5019
+      },
+      "all": {
+        "abstract_numeric_token": {
+          "denominator": 11672,
+          "numerator": 2225,
+          "percent": 19.06
+        },
+        "abstract_unit_histogram": {
+          "1": 10,
+          "2": 9,
+          "3": 31,
+          "4": 184,
+          "5": 752,
+          "6": 1509,
+          "7": 2282,
+          "8": 2375,
+          "9": 1924,
+          "10": 1256,
+          "11": 683,
+          "12": 377,
+          "13": 184,
+          "14": 49,
+          "15": 24,
+          "16": 15,
+          "17": 1,
+          "18": 3,
+          "19": 1,
+          "20": 1,
+          "22": 2
+        },
+        "abstract_units_median": 8.0,
+        "abstracts_present": 11672,
+        "n": 11672,
+        "title_types": {
+          "colon": 5728,
+          "plain": 5743,
+          "question": 201
+        },
+        "title_words_median": 9.0,
+        "titles_present": 11672
+      },
+      "high_accept": {
+        "abstract_numeric_token": {
+          "denominator": 937,
+          "numerator": 173,
+          "percent": 18.46
+        },
+        "abstract_unit_histogram": {
+          "1": 1,
+          "2": 1,
+          "3": 2,
+          "4": 17,
+          "5": 47,
+          "6": 126,
+          "7": 194,
+          "8": 210,
+          "9": 143,
+          "10": 104,
+          "11": 57,
+          "12": 21,
+          "13": 11,
+          "14": 2,
+          "16": 1
+        },
+        "abstract_units_median": 8,
+        "abstracts_present": 937,
+        "n": 937,
+        "title_types": {
+          "colon": 441,
+          "plain": 482,
+          "question": 14
+        },
+        "title_words_median": 9,
+        "titles_present": 937
+      },
+      "low_reject": {
+        "abstract_numeric_token": {
+          "denominator": 1129,
+          "numerator": 179,
+          "percent": 15.85
+        },
+        "abstract_unit_histogram": {
+          "2": 2,
+          "3": 3,
+          "4": 35,
+          "5": 86,
+          "6": 180,
+          "7": 206,
+          "8": 221,
+          "9": 160,
+          "10": 120,
+          "11": 48,
+          "12": 30,
+          "13": 25,
+          "14": 6,
+          "16": 5,
+          "18": 1,
+          "22": 1
+        },
+        "abstract_units_median": 8,
+        "abstracts_present": 1129,
+        "n": 1129,
+        "title_types": {
+          "colon": 478,
+          "plain": 628,
+          "question": 23
+        },
+        "title_words_median": 9,
+        "titles_present": 1129
+      },
+      "matched_high_accept": {
+        "abstract_numeric_token": {
+          "denominator": 32,
+          "numerator": 5,
+          "percent": 15.62
+        },
+        "abstract_unit_histogram": {
+          "6": 4,
+          "7": 9,
+          "8": 7,
+          "9": 6,
+          "10": 3,
+          "11": 1,
+          "13": 2
+        },
+        "abstract_units_median": 8.0,
+        "abstracts_present": 32,
+        "n": 32,
+        "title_types": {
+          "colon": 13,
+          "plain": 18,
+          "question": 1
+        },
+        "title_words_median": 9.0,
+        "titles_present": 32
+      },
+      "matched_low_reject": {
+        "abstract_numeric_token": {
+          "denominator": 32,
+          "numerator": 5,
+          "percent": 15.62
+        },
+        "abstract_unit_histogram": {
+          "5": 2,
+          "6": 6,
+          "7": 9,
+          "8": 3,
+          "9": 5,
+          "10": 5,
+          "12": 1,
+          "13": 1
+        },
+        "abstract_units_median": 7.0,
+        "abstracts_present": 32,
+        "n": 32,
+        "title_types": {
+          "colon": 19,
+          "plain": 11,
+          "question": 2
+        },
+        "title_words_median": 9.5,
+        "titles_present": 32
+      }
+    },
+    "parquet_sha256": "471cef6ce737050cd538b11bd1c0d35b0950e1d0abf950d91c9d1e4294921a0f",
+    "title_by_decision": {
+      "colon": {
+        "accept": 1874,
+        "mean_rating_median": 5.25,
+        "missing": 1559,
+        "observed_accept_rate": {
+          "denominator": 4169,
+          "numerator": 1874,
+          "percent": 44.95
+        },
+        "rated_n": 5649,
+        "reject": 2295
+      },
+      "plain": {
+        "accept": 1764,
+        "mean_rating_median": 5.25,
+        "missing": 1342,
+        "observed_accept_rate": {
+          "denominator": 4401,
+          "numerator": 1764,
+          "percent": 40.08
+        },
+        "rated_n": 5670,
+        "reject": 2637
+      },
+      "question": {
+        "accept": 70,
+        "mean_rating_median": 5.166667,
+        "missing": 44,
+        "observed_accept_rate": {
+          "denominator": 157,
+          "numerator": 70,
+          "percent": 44.59
+        },
+        "rated_n": 201,
+        "reject": 87
+      }
+    }
+  },
+  "csv_counts": {
+    "alignment_rows": 32,
+    "papers": 64,
+    "recoded_papers": 16,
+    "units": 5320,
+    "units_per_section": {
+      "abstract": 517,
+      "experiment_opening": 225,
+      "experiments": 7,
+      "introduction": 1917,
+      "limit_detail": 103,
+      "limitations": 42,
+      "method": 468,
+      "outline": 941,
+      "related": 1100
+    }
+  },
+  "sample": {
+    "groups": {
+      "high_accept": {
+        "abstract_sentences_median": 8.0,
+        "explicit_late_arxiv": 8,
+        "limit_places": {
+          "appendix_named": 4,
+          "conclusion_inline": 11,
+          "main_named": 9,
+          "no_cue": 8
+        },
+        "n": 32,
+        "role_histograms": {
+          "C": {
+            "0": 6,
+            "1": 13,
+            "2": 11,
+            "3": 2
+          },
+          "G": {
+            "0": 9,
+            "1": 14,
+            "2": 8,
+            "3": 1
+          },
+          "M": {
+            "1": 4,
+            "2": 8,
+            "3": 8,
+            "4": 2,
+            "5": 6,
+            "7": 3,
+            "10": 1
+          },
+          "O": {
+            "0": 15,
+            "1": 14,
+            "2": 1,
+            "3": 2
+          },
+          "R": {
+            "0": 3,
+            "1": 14,
+            "2": 7,
+            "3": 6,
+            "4": 1,
+            "5": 1
+          }
+        },
+        "role_medians": {
+          "C": 1.0,
+          "G": 1.0,
+          "M": 3.0,
+          "O": 1.0,
+          "R": 1.0
+        },
+        "signals": {
+          "abstract_any_result": {
+            "denominator": 32,
+            "numerator": 29,
+            "percent": 90.62
+          },
+          "abstract_closes_with_result": {
+            "denominator": 32,
+            "numerator": 25,
+            "percent": 78.12
+          },
+          "abstract_number": {
+            "denominator": 32,
+            "numerator": 8,
+            "percent": 25.0
+          },
+          "abstract_starts_with_own": {
+            "denominator": 32,
+            "numerator": 5,
+            "percent": 15.62
+          },
+          "abstract_two_or_more_gap": {
+            "denominator": 32,
+            "numerator": 9,
+            "percent": 28.12
+          },
+          "abstract_two_or_more_result": {
+            "denominator": 32,
+            "numerator": 15,
+            "percent": 46.88
+          },
+          "experiment_ablation_heading": {
+            "denominator": 32,
+            "numerator": 4,
+            "percent": 12.5
+          },
+          "experiment_question_cue": {
+            "denominator": 32,
+            "numerator": 5,
+            "percent": 15.62
+          },
+          "limit_appendix_named": {
+            "denominator": 32,
+            "numerator": 4,
+            "percent": 12.5
+          },
+          "limit_main_named": {
+            "denominator": 32,
+            "numerator": 9,
+            "percent": 28.12
+          },
+          "limit_named": {
+            "denominator": 32,
+            "numerator": 13,
+            "percent": 40.62
+          },
+          "method_setup_heading": {
+            "denominator": 32,
+            "numerator": 4,
+            "percent": 12.5
+          },
+          "related_after_experiment": {
+            "denominator": 21,
+            "numerator": 7,
+            "percent": 33.33
+          },
+          "related_contrast": {
+            "denominator": 21,
+            "numerator": 9,
+            "percent": 42.86
+          },
+          "related_named": {
+            "denominator": 32,
+            "numerator": 21,
+            "percent": 65.62
+          }
+        },
+        "version_cues": {
+          "arxiv_stamp": 24,
+          "proceedings_header": 8
+        },
+        "version_sensitivity": {
+          "n": 24,
+          "signals": {
+            "abstract_any_result": {
+              "denominator": 24,
+              "numerator": 22,
+              "percent": 91.67
+            },
+            "abstract_closes_with_result": {
+              "denominator": 24,
+              "numerator": 19,
+              "percent": 79.17
+            },
+            "abstract_number": {
+              "denominator": 24,
+              "numerator": 6,
+              "percent": 25.0
+            },
+            "abstract_starts_with_own": {
+              "denominator": 24,
+              "numerator": 4,
+              "percent": 16.67
+            },
+            "abstract_two_or_more_gap": {
+              "denominator": 24,
+              "numerator": 8,
+              "percent": 33.33
+            },
+            "abstract_two_or_more_result": {
+              "denominator": 24,
+              "numerator": 9,
+              "percent": 37.5
+            },
+            "experiment_ablation_heading": {
+              "denominator": 24,
+              "numerator": 2,
+              "percent": 8.33
+            },
+            "experiment_question_cue": {
+              "denominator": 24,
+              "numerator": 5,
+              "percent": 20.83
+            },
+            "limit_appendix_named": {
+              "denominator": 24,
+              "numerator": 3,
+              "percent": 12.5
+            },
+            "limit_main_named": {
+              "denominator": 24,
+              "numerator": 8,
+              "percent": 33.33
+            },
+            "limit_named": {
+              "denominator": 24,
+              "numerator": 11,
+              "percent": 45.83
+            },
+            "method_setup_heading": {
+              "denominator": 24,
+              "numerator": 3,
+              "percent": 12.5
+            },
+            "related_after_experiment": {
+              "denominator": 15,
+              "numerator": 5,
+              "percent": 33.33
+            },
+            "related_contrast": {
+              "denominator": 15,
+              "numerator": 4,
+              "percent": 26.67
+            },
+            "related_named": {
+              "denominator": 24,
+              "numerator": 15,
+              "percent": 62.5
+            }
+          }
+        }
+      },
+      "low_reject": {
+        "abstract_sentences_median": 7.0,
+        "explicit_late_arxiv": 3,
+        "limit_places": {
+          "appendix_named": 2,
+          "conclusion_inline": 12,
+          "main_named": 4,
+          "no_cue": 14
+        },
+        "n": 32,
+        "role_histograms": {
+          "C": {
+            "0": 6,
+            "1": 17,
+            "2": 6,
+            "3": 3
+          },
+          "G": {
+            "0": 5,
+            "1": 12,
+            "2": 11,
+            "3": 2,
+            "4": 2
+          },
+          "M": {
+            "1": 2,
+            "2": 7,
+            "3": 9,
+            "4": 5,
+            "5": 6,
+            "6": 2,
+            "7": 1
+          },
+          "O": {
+            "0": 25,
+            "1": 6,
+            "2": 1
+          },
+          "R": {
+            "0": 2,
+            "1": 19,
+            "2": 6,
+            "3": 4,
+            "4": 1
+          }
+        },
+        "role_medians": {
+          "C": 1.0,
+          "G": 1.0,
+          "M": 3.0,
+          "O": 0.0,
+          "R": 1.0
+        },
+        "signals": {
+          "abstract_any_result": {
+            "denominator": 32,
+            "numerator": 30,
+            "percent": 93.75
+          },
+          "abstract_closes_with_result": {
+            "denominator": 32,
+            "numerator": 28,
+            "percent": 87.5
+          },
+          "abstract_number": {
+            "denominator": 32,
+            "numerator": 8,
+            "percent": 25.0
+          },
+          "abstract_starts_with_own": {
+            "denominator": 32,
+            "numerator": 3,
+            "percent": 9.38
+          },
+          "abstract_two_or_more_gap": {
+            "denominator": 32,
+            "numerator": 15,
+            "percent": 46.88
+          },
+          "abstract_two_or_more_result": {
+            "denominator": 32,
+            "numerator": 11,
+            "percent": 34.38
+          },
+          "experiment_ablation_heading": {
+            "denominator": 32,
+            "numerator": 17,
+            "percent": 53.12
+          },
+          "experiment_question_cue": {
+            "denominator": 32,
+            "numerator": 2,
+            "percent": 6.25
+          },
+          "limit_appendix_named": {
+            "denominator": 32,
+            "numerator": 2,
+            "percent": 6.25
+          },
+          "limit_main_named": {
+            "denominator": 32,
+            "numerator": 4,
+            "percent": 12.5
+          },
+          "limit_named": {
+            "denominator": 32,
+            "numerator": 6,
+            "percent": 18.75
+          },
+          "method_setup_heading": {
+            "denominator": 32,
+            "numerator": 6,
+            "percent": 18.75
+          },
+          "related_after_experiment": {
+            "denominator": 27,
+            "numerator": 5,
+            "percent": 18.52
+          },
+          "related_contrast": {
+            "denominator": 27,
+            "numerator": 12,
+            "percent": 44.44
+          },
+          "related_named": {
+            "denominator": 32,
+            "numerator": 27,
+            "percent": 84.38
+          }
+        },
+        "version_cues": {
+          "arxiv_stamp": 14,
+          "submission_style_header": 18
+        },
+        "version_sensitivity": {
+          "n": 29,
+          "signals": {
+            "abstract_any_result": {
+              "denominator": 29,
+              "numerator": 27,
+              "percent": 93.1
+            },
+            "abstract_closes_with_result": {
+              "denominator": 29,
+              "numerator": 25,
+              "percent": 86.21
+            },
+            "abstract_number": {
+              "denominator": 29,
+              "numerator": 8,
+              "percent": 27.59
+            },
+            "abstract_starts_with_own": {
+              "denominator": 29,
+              "numerator": 3,
+              "percent": 10.34
+            },
+            "abstract_two_or_more_gap": {
+              "denominator": 29,
+              "numerator": 13,
+              "percent": 44.83
+            },
+            "abstract_two_or_more_result": {
+              "denominator": 29,
+              "numerator": 11,
+              "percent": 37.93
+            },
+            "experiment_ablation_heading": {
+              "denominator": 29,
+              "numerator": 14,
+              "percent": 48.28
+            },
+            "experiment_question_cue": {
+              "denominator": 29,
+              "numerator": 2,
+              "percent": 6.9
+            },
+            "limit_appendix_named": {
+              "denominator": 29,
+              "numerator": 2,
+              "percent": 6.9
+            },
+            "limit_main_named": {
+              "denominator": 29,
+              "numerator": 4,
+              "percent": 13.79
+            },
+            "limit_named": {
+              "denominator": 29,
+              "numerator": 6,
+              "percent": 20.69
+            },
+            "method_setup_heading": {
+              "denominator": 29,
+              "numerator": 6,
+              "percent": 20.69
+            },
+            "related_after_experiment": {
+              "denominator": 24,
+              "numerator": 5,
+              "percent": 20.83
+            },
+            "related_contrast": {
+              "denominator": 24,
+              "numerator": 10,
+              "percent": 41.67
+            },
+            "related_named": {
+              "denominator": 29,
+              "numerator": 24,
+              "percent": 82.76
+            }
+          }
+        }
+      }
+    },
+    "pairwise": {
+      "abstract_any_result": {
+        "both": 27,
+        "high_only": 2,
+        "low_only": 3
+      },
+      "abstract_closes_with_result": {
+        "both": 21,
+        "high_only": 4,
+        "low_only": 7
+      },
+      "abstract_number": {
+        "both": 2,
+        "high_only": 6,
+        "low_only": 6,
+        "neither": 18
+      },
+      "abstract_starts_with_own": {
+        "high_only": 5,
+        "low_only": 3,
+        "neither": 24
+      },
+      "abstract_two_or_more_gap": {
+        "both": 5,
+        "high_only": 4,
+        "low_only": 10,
+        "neither": 13
+      },
+      "abstract_two_or_more_result": {
+        "both": 2,
+        "high_only": 13,
+        "low_only": 9,
+        "neither": 8
+      },
+      "experiment_ablation_heading": {
+        "both": 2,
+        "high_only": 2,
+        "low_only": 15,
+        "neither": 13
+      },
+      "experiment_question_cue": {
+        "high_only": 5,
+        "low_only": 2,
+        "neither": 25
+      },
+      "limit_appendix_named": {
+        "high_only": 4,
+        "low_only": 2,
+        "neither": 26
+      },
+      "limit_main_named": {
+        "both": 1,
+        "high_only": 8,
+        "low_only": 3,
+        "neither": 20
+      },
+      "limit_named": {
+        "both": 2,
+        "high_only": 11,
+        "low_only": 4,
+        "neither": 15
+      },
+      "method_setup_heading": {
+        "both": 1,
+        "high_only": 3,
+        "low_only": 5,
+        "neither": 23
+      },
+      "related_after_experiment": {
+        "both": 1,
+        "high_only": 5,
+        "low_only": 2,
+        "neither": 11
+      },
+      "related_contrast": {
+        "both": 4,
+        "high_only": 5,
+        "low_only": 6,
+        "neither": 4
+      },
+      "related_named": {
+        "both": 19,
+        "high_only": 2,
+        "low_only": 8,
+        "neither": 3
+      }
+    }
+  },
+  "selection": {
+    "pairs": {
+      "diffusion": 5,
+      "efficient_llm": 3,
+      "graphs": 3,
+      "llm_reasoning": 5,
+      "multimodal": 5,
+      "reinforcement": 5,
+      "representation": 4,
+      "time_series": 2
+    },
+    "ranges": [
+      [
+        0,
+        37748735
+      ],
+      [
+        180355072,
+        218103807
+      ],
+      [
+        362807296,
+        400556031
+      ],
+      [
+        543162368,
+        580911103
+      ]
+    ],
+    "selection": {
+      "before_text_high_accept": 181,
+      "before_text_low_reject": 224,
+      "complete_records": 1821,
+      "diffusion_high_accept": 6,
+      "diffusion_low_reject": 12,
+      "efficient_llm_high_accept": 3,
+      "efficient_llm_low_reject": 3,
+      "eligible_high_accept": 90,
+      "eligible_low_reject": 99,
+      "graphs_high_accept": 3,
+      "graphs_low_reject": 10,
+      "id_joined": 1821,
+      "llm_reasoning_high_accept": 45,
+      "llm_reasoning_low_reject": 42,
+      "multimodal_high_accept": 12,
+      "multimodal_low_reject": 8,
+      "reinforcement_high_accept": 14,
+      "reinforcement_low_reject": 14,
+      "representation_high_accept": 4,
+      "representation_low_reject": 8,
+      "time_series_high_accept": 3,
+      "time_series_low_reject": 2
+    },
+    "snapshot": "https://huggingface.co/datasets/latkes/ai-research-index-iclr-openreview/resolve/a0edfce088df956a224135959bddd23100c78157/extracted_text/iclr-2025/iclr-2025.jsonl"
+  }
+}
