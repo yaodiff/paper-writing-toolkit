@@ -1,0 +1,305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 680" width="1240" height="680">
+  <defs>
+    <style>
+      .sans { font-family: 'Noto Sans CJK SC', 'PingFang SC', 'Helvetica Neue', Arial, sans-serif; }
+      .panel-tag { font-size: 18px; font-weight: 700; fill: #111827; }
+      .sec-title { font-size: 14px; font-weight: 700; fill: #1C1C1C; }
+      .lbl { font-size: 11.5px; font-weight: 600; fill: #1F2937; }
+      .sub { font-size: 10.5px; fill: #4B5563; }
+      .mono-sm { font-size: 10px; font-weight: 600; fill: #FFFFFF; }
+      .italic { font-style: italic; }
+    </style>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#1A7AB6"/>
+    </marker>
+    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#374151"/>
+    </marker>
+    <marker id="arr-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#CB297B"/>
+    </marker>
+    <radialGradient id="cellGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#F2FAFD"/>
+      <stop offset="100%" stop-color="#D8EFF5"/>
+    </radialGradient>
+    <radialGradient id="nucGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#CFE7F4"/>
+      <stop offset="100%" stop-color="#99C2DE"/>
+    </radialGradient>
+    <radialGradient id="lnpGrad" cx="38%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#EAF6FC"/>
+      <stop offset="65%" stop-color="#A8CEE3"/>
+      <stop offset="100%" stop-color="#5FA2CC"/>
+    </radialGradient>
+    <radialGradient id="endoGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="100%" stop-color="#FDEFD6"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1240" height="680" fill="#FFFFFF"/>
+
+  <!-- Top Header -->
+  <g id="header">
+    <text x="28" y="34" class="sans" font-size="18" font-weight="700" fill="#111827">靶向脂质纳米颗粒（LNP）递送 mRNA 胞内释放与翻译机制</text>
+    <rect x="1004" y="16" width="208" height="24" rx="12" fill="#F3F4F4" stroke="#D5DCE4" stroke-width="1"/>
+    <text x="1108" y="32" class="sans" font-size="10.5" font-weight="600" fill="#58688C" text-anchor="middle">概念示意图 · 不含实测实验数据</text>
+  </g>
+
+  <!-- PANEL A: Vector & mRNA Design (x: 24..382, y: 54..592) -->
+  <g id="panel-a">
+    <rect x="24" y="54" width="356" height="538" rx="14" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1.3"/>
+    <path d="M 24 68 A 14 14 0 0 1 38 54 L 366 54 A 14 14 0 0 1 380 68 L 380 94 L 24 94 Z" fill="#FCEEF5"/>
+    <line x1="24" y1="94" x2="380" y2="94" stroke="#EBC8DB" stroke-width="1"/>
+    <text x="38" y="80" class="sans panel-tag">a</text>
+    <text x="60" y="79" class="sans sec-title">靶向 LNP 组装与 mRNA 表达盒</text>
+
+    <!-- LNP Cross-section Illustration -->
+    <g id="lnp-assembly" transform="translate(202, 224)">
+      <!-- Outer PEG-lipid halo -->
+      <circle cx="0" cy="0" r="78" fill="none" stroke="#99A9BE" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <!-- Lipid shell -->
+      <circle cx="0" cy="0" r="66" fill="url(#lnpGrad)" stroke="#1A7AB6" stroke-width="2"/>
+      <circle cx="0" cy="0" r="46" fill="#FFFFFF" fill-opacity="0.72" stroke="#5FA2CC" stroke-width="1.2" stroke-dasharray="3,2"/>
+      <!-- Lipid headgroup dots around rim -->
+      <circle cx="0" cy="-66" r="4.5" fill="#1A7AB6"/>
+      <circle cx="46" cy="-46" r="4.5" fill="#1A7AB6"/>
+      <circle cx="66" cy="0" r="4.5" fill="#1A7AB6"/>
+      <circle cx="46" cy="46" r="4.5" fill="#1A7AB6"/>
+      <circle cx="0" cy="66" r="4.5" fill="#1A7AB6"/>
+      <circle cx="-46" cy="46" r="4.5" fill="#1A7AB6"/>
+      <circle cx="-66" cy="0" r="4.5" fill="#1A7AB6"/>
+      <circle cx="-46" cy="-46" r="4.5" fill="#1A7AB6"/>
+      <!-- Coiled mRNA cargo inside (consistent magenta color matching legend) -->
+      <path d="M -28 -10 Q -18 -26, -6 -10 T 16 -10 T 30 -4" fill="none" stroke="#CB297B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M -24 12 Q -10 26, 2 10 T 24 16" fill="none" stroke="#CB297B" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.78"/>
+      <circle cx="-28" cy="-10" r="3.5" fill="#00B050"/>
+      <!-- Surface Y-shaped targeting ligands -->
+      <g stroke="#CB297B" stroke-width="2.4" stroke-linecap="round" fill="none">
+        <path d="M 0 -70 L 0 -86 M 0 -86 L -8 -96 M 0 -86 L 8 -96"/>
+        <path d="M 50 -50 L 62 -62 M 62 -62 L 62 -74 M 62 -62 L 74 -62"/>
+        <path d="M -50 -50 L -62 -62 M -62 -62 L -74 -62 M -62 -62 L -62 -74"/>
+        <path d="M 70 0 L 86 0 M 86 0 L 95 -8 M 86 0 L 95 8"/>
+        <path d="M -70 0 L -86 0 M -86 0 L -95 -8 M -86 0 L -95 8"/>
+      </g>
+    </g>
+
+    <!-- Callout labels for LNP -->
+    <line x1="274" y1="158" x2="300" y2="140" stroke="#64748B" stroke-width="1"/>
+    <text x="304" y="138" class="sans lbl">靶向配体</text>
+    <text x="304" y="152" class="sans sub">抗体/适配体</text>
+
+    <line x1="138" y1="262" x2="96" y2="292" stroke="#64748B" stroke-width="1"/>
+    <text x="40" y="308" class="sans lbl">可电离脂质壳</text>
+    <text x="40" y="322" class="sans sub">pH 响应质子化</text>
+
+    <line x1="230" y1="234" x2="290" y2="294" stroke="#64748B" stroke-width="1"/>
+    <text x="262" y="308" class="sans lbl">包载 mRNA</text>
+    <text x="262" y="322" class="sans sub">修饰核苷酸链</text>
+
+    <!-- Divider -->
+    <line x1="42" y1="356" x2="362" y2="356" stroke="#E5E7EB" stroke-width="1" stroke-dasharray="4,3"/>
+
+    <!-- Mature mRNA Structural Elements (no DNA-only T7 promoter) -->
+    <text x="42" y="384" class="sans lbl">成熟 mRNA 结构元件（5' → 3'）</text>
+    <!-- Backbone line -->
+    <line x1="42" y1="432" x2="362" y2="432" stroke="#1C1C1C" stroke-width="1.6"/>
+    <!-- 5' Cap -->
+    <circle cx="52" cy="432" r="9" fill="#00B050" stroke="#1C1C1C" stroke-width="1.2"/>
+    <text x="52" y="460" class="sans sub" text-anchor="middle">5' Cap</text>
+    <!-- 5' UTR -->
+    <polygon points="68,421 114,421 122,432 114,443 68,443" fill="#8497B0" stroke="#1C1C1C" stroke-width="1"/>
+    <text x="93" y="436" class="sans mono-sm" text-anchor="middle">5' UTR</text>
+    <!-- Coding ORF -->
+    <polygon points="128,419 236,419 248,432 236,445 128,445" fill="#AEBB4D" stroke="#1C1C1C" stroke-width="1"/>
+    <text x="186" y="436" class="sans mono-sm" text-anchor="middle">目的蛋白编码区 (ORF)</text>
+    <!-- 3' UTR -->
+    <polygon points="254,421 298,421 306,432 298,443 254,443" fill="#99CCFF" stroke="#1C1C1C" stroke-width="1"/>
+    <text x="278" y="436" class="sans" font-size="9.5" font-weight="700" fill="#1C1C1C" text-anchor="middle">3' UTR</text>
+    <!-- Poly(A) tail -->
+    <rect x="312" y="424" width="44" height="16" rx="4" fill="#FFE699" stroke="#1C1C1C" stroke-width="1"/>
+    <text x="334" y="436" class="sans" font-size="9.5" font-weight="700" fill="#1C1C1C" text-anchor="middle">Poly(A)</text>
+
+    <!-- Bottom summary box -->
+    <rect x="42" y="494" width="320" height="78" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="56" y="516" class="sans lbl">配方四组分构成（示意）</text>
+    <text x="56" y="536" class="sans sub">• 可电离阳离子脂质：酸性内体中带正电促逃逸</text>
+    <text x="56" y="556" class="sans sub">• 辅助磷脂 + 胆固醇 + PEG 脂质：稳定循环并偶联配体</text>
+  </g>
+
+  <!-- Curved stage arrow a -> b -->
+  <path d="M 384 260 C 402 246, 408 246, 418 260" fill="none" stroke="#1A7AB6" stroke-width="2.4" marker-end="url(#arr-blue)" data-connector="true"/>
+
+  <!-- PANEL B: Endocytosis & Endosomal Escape (x: 424..858, y: 54..592) -->
+  <g id="panel-b">
+    <rect x="424" y="54" width="434" height="538" rx="14" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1.3"/>
+    <path d="M 424 68 A 14 14 0 0 1 438 54 L 844 54 A 14 14 0 0 1 858 68 L 858 94 L 424 94 Z" fill="#EEF3FB"/>
+    <line x1="424" y1="94" x2="858" y2="94" stroke="#CBD9EE" stroke-width="1"/>
+    <text x="438" y="80" class="sans panel-tag">b</text>
+    <text x="460" y="79" class="sans sec-title">受体介导内吞与内体酸化逃逸</text>
+
+    <!-- Intracellular cytoplasm background below membrane -->
+    <path d="M 426 210 Q 641 182, 856 210 L 856 578 A 12 12 0 0 1 844 590 L 438 590 A 12 12 0 0 1 426 578 Z" fill="url(#cellGrad)" fill-opacity="0.45"/>
+
+    <!-- Phospholipid Bilayer Cell Membrane -->
+    <path d="M 432 206 Q 641 178, 850 206" fill="none" stroke="#58688C" stroke-width="6" stroke-dasharray="2,9" stroke-linecap="round"/>
+    <path d="M 432 220 Q 641 192, 850 220" fill="none" stroke="#99A9BE" stroke-width="5" stroke-dasharray="2,9" stroke-linecap="round"/>
+    <path d="M 432 213 Q 641 185, 850 213" fill="none" stroke="#A8CEE3" stroke-width="8" stroke-opacity="0.35"/>
+
+    <text x="436" y="146" class="sans sub">胞外基质</text>
+    <text x="436" y="160" class="sans sub">（pH ~7.4）</text>
+    <text x="698" y="242" class="sans sub">细胞质基质（Cytoplasm）</text>
+
+    <!-- Transmembrane Receptor -->
+    <rect x="526" y="180" width="12" height="38" rx="6" fill="#CB297B"/>
+    <path d="M 532 182 L 520 166 M 532 182 L 544 166" fill="none" stroke="#CB297B" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="562" y="166" class="sans lbl">膜表面受体识别</text>
+
+    <!-- Incoming LNP docking on receptor -->
+    <g transform="translate(532, 138)">
+      <circle cx="0" cy="0" r="22" fill="url(#lnpGrad)" stroke="#1A7AB6" stroke-width="1.6"/>
+      <path d="M -10 -3 Q 0 -11, 10 -2 T -8 8" fill="none" stroke="#CB297B" stroke-width="2"/>
+      <path d="M 0 22 L 0 28" stroke="#CB297B" stroke-width="2"/>
+    </g>
+
+    <!-- Step 1 arrow: Receptor-mediated endocytosis -->
+    <path d="M 532 224 L 532 276" fill="none" stroke="#1A7AB6" stroke-width="2" marker-end="url(#arr-blue)" data-connector="true"/>
+    <text x="546" y="256" class="sans sub">网格蛋白介导内吞</text>
+
+    <!-- Early Endosome (pH ~6.5) -->
+    <g transform="translate(532, 336)">
+      <circle cx="0" cy="0" r="46" fill="url(#endoGrad)" stroke="#E3A020" stroke-width="2"/>
+      <circle cx="0" cy="0" r="20" fill="url(#lnpGrad)" stroke="#1A7AB6" stroke-width="1.5"/>
+      <path d="M -8 -2 Q 0 -9, 8 -1" fill="none" stroke="#CB297B" stroke-width="2"/>
+    </g>
+    <text x="532" y="402" class="sans lbl" text-anchor="middle">早期内体（pH ~6.5）</text>
+    <text x="532" y="418" class="sans sub" text-anchor="middle">V-ATPase 泵入 H⁺</text>
+
+    <!-- Transition arrow: Acidification -->
+    <path d="M 588 336 L 668 336" fill="none" stroke="#374151" stroke-width="2" marker-end="url(#arr-dark)" data-connector="true"/>
+    <text x="628" y="324" class="sans lbl" text-anchor="middle">酸化 pH↓</text>
+    <text x="628" y="354" class="sans sub" text-anchor="middle">脂质质子化</text>
+
+    <!-- Late Endosome & Membrane Disruption / Escape -->
+    <g transform="translate(744, 336)">
+      <!-- Ruptured vesicle arc -->
+      <path d="M 24 -42 A 48 48 0 1 0 42 24" fill="url(#endoGrad)" stroke="#CB297B" stroke-width="2.2" stroke-dasharray="6,3"/>
+      <!-- Positive charges -->
+      <circle cx="-18" cy="-16" r="8" fill="#FCDDCB" stroke="#E3863C" stroke-width="1"/>
+      <text x="-18" y="-12" class="sans" font-size="9" font-weight="700" fill="#9C1C1F" text-anchor="middle">H⁺</text>
+      <circle cx="-22" cy="14" r="8" fill="#FCDDCB" stroke="#E3863C" stroke-width="1"/>
+      <text x="-22" y="18" class="sans" font-size="9" font-weight="700" fill="#9C1C1F" text-anchor="middle">H⁺</text>
+      <!-- Lipid fragments -->
+      <circle cx="8" cy="-6" r="6" fill="#A8CEE3" stroke="#1A7AB6" stroke-width="1"/>
+      <circle cx="4" cy="18" r="6" fill="#A8CEE3" stroke="#1A7AB6" stroke-width="1"/>
+      <!-- Escaping mRNA strand -->
+      <path d="M 10 4 Q 32 -18, 50 -24 T 82 -14" fill="none" stroke="#CB297B" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text x="744" y="402" class="sans lbl" text-anchor="middle">内体膜失稳与逃逸</text>
+    <text x="744" y="418" class="sans sub" text-anchor="middle">完整 mRNA 释放入胞质</text>
+
+    <!-- Cell Nucleus at bottom left of panel b (nucleolus cleanly separated from label text) -->
+    <g transform="translate(534, 514)">
+      <ellipse cx="0" cy="0" rx="86" ry="44" fill="url(#nucGrad)" stroke="#58688C" stroke-width="1.6" stroke-dasharray="5,3"/>
+      <circle cx="-54" cy="-4" r="13" fill="#58688C" fill-opacity="0.35"/>
+      <text x="18" y="-4" class="sans lbl" text-anchor="middle">细胞核</text>
+      <text x="18" y="15" class="sans sub" text-anchor="middle">不整合基因组</text>
+    </g>
+
+    <!-- Note box on right bottom of panel b (generous bottom padding) -->
+    <rect x="646" y="468" width="194" height="98" rx="8" fill="#FFFFFF" stroke="#CBD9EE" stroke-width="1.1"/>
+    <text x="660" y="492" class="sans lbl">关键限速环节</text>
+    <text x="660" y="513" class="sans sub">• 酸性腔内可电离脂质带正电</text>
+    <text x="660" y="533" class="sans sub">• 与阴离子内体膜形成非双层相</text>
+    <text x="660" y="553" class="sans sub">• 仅需胞质释放，无需入核</text>
+  </g>
+
+  <!-- Curved stage arrow b -> c -->
+  <path d="M 862 320 C 878 308, 886 308, 896 320" fill="none" stroke="#CB297B" stroke-width="2.4" marker-end="url(#arr-rose)" data-connector="true"/>
+
+  <!-- PANEL C: Ribosomal Translation & Effect (x: 902..1216, y: 54..592) -->
+  <g id="panel-c">
+    <rect x="902" y="54" width="314" height="538" rx="14" fill="#FFFFFF" stroke="#D5DCE4" stroke-width="1.3"/>
+    <path d="M 902 68 A 14 14 0 0 1 916 54 L 1202 54 A 14 14 0 0 1 1216 68 L 1216 94 L 902 94 Z" fill="#E3F4F9"/>
+    <line x1="902" y1="94" x2="1216" y2="94" stroke="#C0E2EE" stroke-width="1"/>
+    <text x="916" y="80" class="sans panel-tag">c</text>
+    <text x="938" y="79" class="sans sec-title">核糖体翻译与蛋白表达</text>
+
+    <!-- Translation Illustration -->
+    <text x="922" y="124" class="sans lbl">1. 胞质核糖体招募与翻译</text>
+    <g transform="translate(1058, 198)">
+      <!-- mRNA strand -->
+      <path d="M -126 10 Q -84 22, -42 10 T 42 10 T 126 10" fill="none" stroke="#CB297B" stroke-width="3" stroke-linecap="round"/>
+      <text x="-126" y="-2" class="sans sub">5'</text>
+      <text x="116" y="-2" class="sans sub">3'</text>
+      <!-- Large & Small Ribosome Subunits -->
+      <ellipse cx="-14" cy="-10" rx="44" ry="26" fill="#58688C" stroke="#334155" stroke-width="1.4"/>
+      <ellipse cx="-14" cy="24" rx="34" ry="16" fill="#99A9BE" stroke="#58688C" stroke-width="1.3"/>
+      <text x="-14" y="-6" class="sans mono-sm" text-anchor="middle">60S 大亚基</text>
+      <text x="-14" y="28" class="sans" font-size="9.5" font-weight="700" fill="#1C1C1C" text-anchor="middle">40S</text>
+      <!-- Emerging polypeptide chain (beads) -->
+      <circle cx="14" cy="-34" r="6" fill="#00B050" stroke="#1C1C1C" stroke-width="0.9"/>
+      <circle cx="24" cy="-46" r="6" fill="#AEBB4D" stroke="#1C1C1C" stroke-width="0.9"/>
+      <circle cx="38" cy="-50" r="6" fill="#00B050" stroke="#1C1C1C" stroke-width="0.9"/>
+      <circle cx="52" cy="-42" r="6" fill="#99CCFF" stroke="#1C1C1C" stroke-width="0.9"/>
+      <circle cx="64" cy="-52" r="6" fill="#00B050" stroke="#1C1C1C" stroke-width="0.9"/>
+      <text x="64" y="-66" class="sans sub" text-anchor="middle">新生多肽链</text>
+    </g>
+
+    <!-- Down arrow -->
+    <path d="M 1058 250 L 1058 292" fill="none" stroke="#374151" stroke-width="1.8" marker-end="url(#arr-dark)" data-connector="true"/>
+
+    <!-- Folded Functional Protein -->
+    <text x="922" y="314" class="sans lbl">2. 折叠修饰与功能蛋白输出</text>
+    <rect x="924" y="328" width="270" height="114" rx="10" fill="#F2FBF5" stroke="#B7E4C7" stroke-width="1.2"/>
+    <!-- Left folded protein ribbon icon -->
+    <g transform="translate(982, 384)">
+      <path d="M -26 6 C -26 -24, 2 -24, 2 0 C 2 22, 26 22, 26 -6" fill="none" stroke="#00B050" stroke-width="6.5" stroke-linecap="round"/>
+      <circle cx="-26" cy="6" r="5" fill="#F8BD6D" stroke="#1C1C1C" stroke-width="1"/>
+      <circle cx="26" cy="-6" r="5" fill="#1A7AB6" stroke="#1C1C1C" stroke-width="1"/>
+    </g>
+    <text x="1032" y="356" class="sans lbl">目标蛋白折叠成熟</text>
+    <text x="1032" y="378" class="sans sub">• 胞内功能蛋白替代表达</text>
+    <text x="1032" y="398" class="sans sub">• 膜呈递抗原诱导免疫应答</text>
+    <text x="1032" y="418" class="sans sub">• 分泌型蛋白旁分泌调控</text>
+
+    <!-- Down arrow -->
+    <path d="M 1058 446 L 1058 480" fill="none" stroke="#374151" stroke-width="1.8" marker-end="url(#arr-dark)" data-connector="true"/>
+
+    <!-- Downstream Readout Card -->
+    <rect x="924" y="486" width="270" height="86" rx="10" fill="#FEF9EC" stroke="#F8BD6D" stroke-width="1.2"/>
+    <text x="940" y="510" class="sans lbl">3. 常见验证与表征维度（示意）</text>
+    <text x="940" y="532" class="sans sub">• 胞内递送效率：荧光报告基因 / 流式细胞术</text>
+    <text x="940" y="552" class="sans sub">• 器官靶向分布：活体成像与组织切片检测</text>
+  </g>
+
+  <!-- Unified Bottom Legend -->
+  <g id="legend" transform="translate(24, 610)">
+    <rect x="0" y="0" width="1192" height="48" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="18" y="29" class="sans lbl">图例：</text>
+
+    <circle cx="84" cy="24" r="9" fill="url(#lnpGrad)" stroke="#1A7AB6" stroke-width="1.2"/>
+    <text x="102" y="29" class="sans sub">可电离 LNP 载体</text>
+
+    <path d="M 224 24 L 236 24 M 236 24 L 243 18 M 236 24 L 243 30" fill="none" stroke="#CB297B" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="252" y="29" class="sans sub">靶向配体 / 膜受体</text>
+
+    <path d="M 382 24 Q 392 16, 402 24 T 422 24" fill="none" stroke="#CB297B" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="432" y="29" class="sans sub">目的 mRNA 链</text>
+
+    <circle cx="546" cy="24" r="8" fill="#FCDDCB" stroke="#E3863C" stroke-width="1"/>
+    <text x="546" y="27" class="sans" font-size="8.5" font-weight="700" fill="#9C1C1F" text-anchor="middle">H⁺</text>
+    <text x="562" y="29" class="sans sub">内体酸化质子</text>
+
+    <ellipse cx="668" cy="24" rx="14" ry="8" fill="#58688C"/>
+    <text x="690" y="29" class="sans sub">核糖体复合物</text>
+
+    <circle cx="786" cy="24" r="6" fill="#00B050" stroke="#1C1C1C" stroke-width="0.8"/>
+    <circle cx="800" cy="24" r="6" fill="#AEBB4D" stroke="#1C1C1C" stroke-width="0.8"/>
+    <text x="814" y="29" class="sans sub">翻译新生多肽</text>
+
+    <text x="1174" y="29" class="sans sub" text-anchor="end">色板源自 Nature 生物顶刊 (2025–2026) 取样</text>
+  </g>
+</svg>

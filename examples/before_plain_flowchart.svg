@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520">
+  <defs>
+    <style>
+      .f { font-family: 'Noto Sans CJK SC', 'PingFang SC', Arial, sans-serif; font-size: 13px; fill: #000000; }
+    </style>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#333333"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="520" fill="#FFFFFF"/>
+  <text x="460" y="36" class="f" font-size="16" font-weight="700" text-anchor="middle">PrismRAG 系统流程图（改前：普通默认框图）</text>
+
+  <!-- Plain generic boxes -->
+  <rect x="40" y="90" width="150" height="56" fill="#D9E2EC" stroke="#333333" stroke-width="1.5"/>
+  <text x="115" y="123" class="f" text-anchor="middle">多源文档与图表输入</text>
+
+  <rect x="240" y="90" width="150" height="56" fill="#D9E2EC" stroke="#333333" stroke-width="1.5"/>
+  <text x="315" y="123" class="f" text-anchor="middle">双路编码器</text>
+
+  <rect x="440" y="90" width="160" height="56" fill="#D9E2EC" stroke="#333333" stroke-width="1.5"/>
+  <text x="520" y="123" class="f" text-anchor="middle">混合索引(稀疏+向量)</text>
+
+  <rect x="40" y="220" width="150" height="56" fill="#D9E2EC" stroke="#333333" stroke-width="1.5"/>
+  <text x="115" y="253" class="f" text-anchor="middle">用户查询</text>
+
+  <polygon points="315,204 405,248 315,292 225,248" fill="#FEF3C7" stroke="#333333" stroke-width="1.5"/>
+  <text x="315" y="253" class="f" text-anchor="middle">复杂度判断</text>
+
+  <rect x="460" y="190" width="150" height="46" fill="#E5E7EB" stroke="#333333" stroke-width="1.5"/>
+  <text x="535" y="218" class="f" text-anchor="middle">直出分支</text>
+
+  <rect x="460" y="254" width="150" height="46" fill="#E5E7EB" stroke="#333333" stroke-width="1.5"/>
+  <text x="535" y="282" class="f" text-anchor="middle">多跳工具检索</text>
+
+  <rect x="460" y="318" width="150" height="46" fill="#E5E7EB" stroke="#333333" stroke-width="1.5"/>
+  <text x="535" y="346" class="f" text-anchor="middle">局部重排精检</text>
+
+  <rect x="680" y="246" width="180" height="56" fill="#D9E2EC" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="279" class="f" text-anchor="middle">KV 缓存复用与引用校验</text>
+
+  <rect x="680" y="366" width="180" height="56" fill="#DCFCE7" stroke="#333333" stroke-width="1.5"/>
+  <text x="770" y="399" class="f" text-anchor="middle">生成带引用结构化回答</text>
+
+  <!-- Plain arrows -->
+  <line x1="190" y1="118" x2="236" y2="118" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="390" y1="118" x2="436" y2="118" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="520" y1="146" x2="520" y2="186" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="190" y1="248" x2="221" y2="248" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="405" y1="248" x2="456" y2="213" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="405" y1="248" x2="456" y2="277" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="405" y1="248" x2="456" y2="341" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="610" y1="213" x2="676" y2="266" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="610" y1="277" x2="676" y2="274" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="610" y1="341" x2="676" y2="284" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="770" y1="302" x2="770" y2="362" stroke="#333333" stroke-width="1.5" marker-end="url(#a)"/>
+
+  <text x="460" y="486" class="f" font-size="12" fill="#666666" text-anchor="middle">典型问题：缺少视觉分区与层级、颜色生硬无语义映射、斜线交叉、缺少图例与领域视觉原语</text>
+</svg>

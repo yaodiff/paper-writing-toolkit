@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Minimal counterexample SVG proving audit_svg.py detects paint-order label occlusion & circle-rim text collisions -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 260" width="600" height="260">
+  <rect x="0" y="0" width="600" height="260" fill="#FFFFFF"/>
+  <g id="base-layer">
+    <!-- Earlier band label that gets covered by a later white label pill -->
+    <text x="80" y="90" font-size="13" fill="#111827">VB (B)</text>
+    <!-- Earlier molecule sphere and arrow that get covered by a later floating label box -->
+    <circle cx="290" cy="110" r="9" fill="#40AA3E"/>
+    <path d="M 240 160 L 360 160" stroke="#1E3A5F" stroke-width="2" data-connector="true"/>
+    <!-- Cell circle whose border is straddled by text -->
+    <circle cx="480" cy="120" r="52" fill="#D8EFF5" stroke="#1A7AB6" stroke-width="2"/>
+  </g>
+  <g id="bad-overlay">
+    <!-- Defect 1: later opaque white pill covers earlier 'VB (B)' text -->
+    <rect x="70" y="72" width="110" height="26" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="125" y="89" font-size="11" text-anchor="middle" fill="#111827">遮挡上方文字</text>
+    <!-- Defect 2: later opaque pill covers earlier green molecule sphere -->
+    <rect x="248" y="96" width="96" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="296" y="112" font-size="11" text-anchor="middle" fill="#111827">遮挡分子球</text>
+    <!-- Defect 3: later opaque pill covers earlier connector arrow -->
+    <rect x="258" y="148" width="92" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+    <text x="304" y="164" font-size="11" text-anchor="middle" fill="#111827">遮挡箭头线</text>
+    <!-- Defect 4: text straddles cell circle perimeter -->
+    <text x="515" y="124" font-size="12" fill="#111827">抗原阴性肿瘤细胞</text>
+  </g>
+</svg>
