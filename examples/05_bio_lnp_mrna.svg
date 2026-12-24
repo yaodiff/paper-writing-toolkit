@@ -794,8 +794,8 @@
 <text x="874.0" y="516.0" font-size="11.5" text-anchor="middle" fill="#64748B">Intact mRNA released to cytosol</text>
 <ellipse cx="546.0" cy="576.0" rx="66.0" ry="42.0" fill="url(#nucGrad)" stroke="#4A729A" stroke-width="2.0" stroke-dasharray="10 4"/>
 <ellipse cx="546.0" cy="576.0" rx="60.0" ry="36.0" fill="none" stroke="#7CA1C4" stroke-width="1.0"/>
-<circle cx="528.0" cy="570.0" r="12.0" fill="#8FB4D8" stroke="#4A729A" stroke-width="1.0"/>
-<text x="564.0" y="575.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1E3A5F">Nucleus</text>
+<circle cx="515.0" cy="569.0" r="10.5" fill="#8FB4D8" stroke="#4A729A" stroke-width="1.0"/>
+<text x="566.0" y="581.0" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#1E3A5F">Nucleus</text>
 <text x="456.0" y="636.0" font-size="11.5" text-anchor="start" font-style="italic" fill="#475569">No nuclear entry / non-integrating</text>
 </g>
 <g id="panel-c-translation">

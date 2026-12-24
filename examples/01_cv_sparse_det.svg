@@ -263,8 +263,8 @@
 <path transform="translate(982.0,534.0) scale(0.9)" d="M0 -9.5 C4.2 -4.5 6.8 -1.5 6.0 3.8 A6.4 6.4 0 0 1 -6.0 4.2 C-6.8 0.8 -4.4 -1.0 -3.4 -4.4 C-1.8 -2.6 -1.0 -1.6 -0.8 -0.8 C0.8 -3.6 0.8 -6.2 0 -9.5 Z" fill="#E45A26" stroke="#9A3412" stroke-width="0.6"/>
 <path d="M995 452.0 H1007.0 V483.0" fill="none" stroke="#222" stroke-width="1.7" marker-end="url(#k)" data-connector="true"/>
 <path d="M995 546.0 H1021.0 V514.0" fill="none" stroke="#7E8794" stroke-width="1.7" stroke-dasharray="5 4" marker-end="url(#g)" data-connector="true"/>
-<path d="M130.0 410.0 V384.0 H1025.0 V482.0" fill="none" stroke="#355C8A" stroke-width="1.6" marker-end="url(#k)" data-connector="true"/>
-<text x="577.5" y="378.0" font-size="14.5" text-anchor="middle" font-weight="bold" font-style="italic" fill="#355C8A">Residual <tspan font-style="italic">z</tspan><tspan baseline-shift="sub" font-size="70%">l</tspan></text>
+<path d="M130.0 410.0 V392.0 H1025.0 V482.0" fill="none" stroke="#355C8A" stroke-width="1.6" marker-end="url(#k)" data-connector="true"/>
+<text x="577.5" y="380.0" font-size="14.0" text-anchor="middle" font-weight="bold" font-style="italic" fill="#355C8A">Residual <tspan font-style="italic">z</tspan><tspan baseline-shift="sub" font-size="70%">l</tspan></text>
 <circle cx="1021.0" cy="498.0" r="14" fill="#fff" stroke="#222" stroke-width="1.6"/>
 <text x="1021.0" y="504.5" font-size="22" text-anchor="middle" font-weight="bold" fill="#111">+</text>
 <line x1="1036.0" y1="498.0" x2="1045.0" y2="498.0" stroke="#222" stroke-width="1.7" marker-end="url(#k)" data-connector="true"/>
