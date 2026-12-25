@@ -83,7 +83,7 @@ python3 skill/scripts/inspect_pptx.py output.pptx --svg input.svg
 
 ## 已知限制
 
-- 新替换的四张计算机方向示例（`01`–`04`）均已通过 `audit_svg.py` 与 `inspect_pptx.py --svg` 自动化校验（零错误、零位图嵌入、字体与逐字配色匹配），但**尚未在真实 Microsoft PowerPoint 和 WPS 中打开验证**，本次更新也未对这四张新 PPTX 重跑 LibreOffice Impress 渲染核对；不同系统字体微差可能导致极轻微换行变化。
+- 新替换的四张计算机方向示例（`01`–`04`）均已通过 `audit_svg.py` 与 `inspect_pptx.py --svg` 自动化校验（零错误、零位图嵌入、字体与逐字配色匹配），并用 LibreOffice Impress 渲染后逐张看过版式；**尚未在真实 Microsoft PowerPoint 和 WPS 中打开验证**，不同系统字体微差可能导致极轻微换行变化。
 - 生物医药（`05`）与材料化学（`06`）两张示例仍沿用之前的 Nature 机制图画风，未在本次同步重画。
 - `audit_svg.py` 可拦截绝大多数文字溢出、重叠、遮挡、上下标碰撞和连线冲突，但不能替代人眼放大审图。
 - 科学内容由 AI 协助绘制，投稿前请自行核对所有数学符号、维度、分子原子数、生物元件与电化学方向。
