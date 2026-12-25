@@ -18,6 +18,7 @@
 | 阶段 | 模块 | 能拿到什么 |
 |---|---|---|
 | 理清贡献和章节 | [`sections/`](sections/) | 标题、摘要、引言、相关工作、方法、实验、局限的写法和虚构例子 |
+| 画开题技术路线图 | [`roadmap-template/`](roadmap-template/) | 两套可编辑 PPT 骨架，中英文各一份 |
 | 画方法图、架构图 | [`architecture-figure/`](architecture-figure/) | 可编辑 SVG / PPTX / PNG、Skill 和六个方向的示例 |
 | 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比和多方法颜色示例 |
 | 整理表格和图注 | [`tables/`](tables/) | LaTeX 模板、数值标记、提升量写法和图注好坏对照 |
