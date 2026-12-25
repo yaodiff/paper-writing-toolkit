@@ -1,33 +1,26 @@
-# 系统（Systems）顶会画法规范
+# 系统（Systems）画法规范
 
-> 适用题材：分布式 LLM 推理/训练引擎、虚拟化与分页 KV-Cache 内存管理、分层缓存与存储栈、并发调度、数据面/控制面协同架构。
-> 参考论文（详见 `PAPERS.md`）：ASPLOS 2025（vAttention）、OSDI 2025（KPerfIR）、ASPLOS 2026（LAER-MoE、Nemo、CacheMind）。
+> 色板源自 OSDI / ASPLOS 2025–2026 5 篇论文（见 `PAPERS.md`）。默认宽 `1280–1340px`、全英 Times 衬线体、正文 `14.5–16px`。
 
-## 1. 真实 OSDI / ASPLOS 视觉语法（勿套 CV/ML 版式）
+## 1. 真实硬件/数据结构细节 + 去看板化分层
 
-1. **左执行数据面 `(a) Data Plane (§3.1)` + 右异步控制规划面 `(b) Control Plane (§3.2)` + 底部时序对比 `(c)`**：
-   - **左区数据面（冷钢蓝虚线框 + 深钢蓝顶牌）**：
-     - 展示真实资源与内存布局：彩色请求批处理芯片（`Req A / B / C`）→ `GPU 0..3` 并行计算车道条 → **三列虚拟-物理地址翻译结构**（连续 `Virtual KV Blocks` → 指针点阵 `Page Table` → 非连续 `Physical GPU HBM` 槽位 + 虚线 `Free` 空页）；
-     - 中下部拉一条醒目水平虚线 **`PCIe Gen5 / CXL Tier Boundary`**，明确切分上层 GPU HBM 与下层 `Host DRAM Prefix Cache`（带槽位格与命中率）+ `Async DMA Engine & NVMe Cold Blocks`；
-     - 跨层级垂直箭头必须指向语义精确的目标：**`Evict cold` 须从已占用页面（非 Free 页！）流出至冷存储，`DMA prefetch` 从 DMA 引擎指回热缓存/块区**，左右分道绝不穿过标题。
-   - **右区控制规划面（暖杏橙虚线框 + 砖橙顶牌）**：
-     - 上半 `Sync Dispatcher`：用具体彩色圆点阵列可视化「倾斜队列 `Skewed Queue` → `Re-pack` → 均衡车道 `Balanced Lanes` (`CV=0.08`)」；
-     - 下半 `Async Placement & Watermark Tuner`：带红色 `85% cap` 阈值线的 HBM 水位条 + `High-Water Trigger` / `Prefetch Policy` 双规则卡；
-     - 数据面 ↔ 控制面之间严格分配 4 条不同高度的跨面信号线（`Queue` / `Policy` / `Stats` / `Swap`），实线与虚线分明。
-   - **底栏时序对比 `(c)`**：直观上下对比 `Static Paging`（带刺眼红色 `Swap Stall` / `Alloc Stall` 空洞）与 `Ours`（紧凑计算条 + 下方重叠 `Async DMA Prefetch (hidden)` 掩盖轨），一目了然证明吞吐收益。
+- **上带 `(a)` 系统架构（纯白开放，拒绝多层套框、编号文字墙与底部图例条）**：
+  - 左侧多租户请求画真实逻辑 KV 块序列（区分共享前缀块 `P_0` 与各自解码块）；
+  - 中间逻辑-物理页表画真实映射条目（逻辑块 → 物理槽位 + `RO, ref=3` 引用计数与状态，**不缩水成空框**）；
+  - 右侧 GPU HBM 与 Host DRAM 物理池画带 3D 顶面厚度的槽位阵列，槽内清晰标出块号与三区角色（`Sink/Prefix`、`History Top-K / Cold`、`Recent`、`Free`）及 `85%` 高水位红虚线；
+  - 控制面画紧凑视觉模块（如触发器 + 评分器内部小环节，只写核心条件 `HBM > 85%` 与公式 `A_j = Σ_q attn(q, k_j)`，**绝不写 4 条编号说明段落**）；
+  - 跨 `PCIe` 虚线边界的 `D2H Evict`、`H2D Prefetch` 与页表回收用同色平滑弧线并在弧线旁就近短标，**不放底部通栏图例条**。
+- **下带 2 块纯白底细框（`1.1–1.2px`）+ 细虚线引线（不用大浅色底板和大楔形，不重复画上带结构）**：
+  - `(b)` 注意力累计打分与三区保留演算：从 HBM 历史候选槽位用细虚线引线引出，用精简真实矩阵（如 `q_1..q_3 × B_1..B_4 → A_j → Top-K Keep / Evict`）算出累计分、保留/驱逐决定与水位前后变化（如 `7/8 (87.5%) → 5/8 (62.5%)`）；
+  - `(c)` `Compute–DMA Overlap` 流水线对比：双轨甘特示意对比 `Sync Paging`（GPU 层间出现红色 `Stall` 空转）与 `Async Overlap`（`PCIe DMA` 轨的 `Evict / Prefetch` 与下一层 GPU 计算并行隐藏停顿）。**只展示重叠机理与阶段对齐，严禁标出 `1.30× Speedup` 等像已跑出实验结果的加速比数字或徽章**。
 
-## 2. 真实论文实测色板
+## 2. OSDI / ASPLOS 实测色板
 
-| 语义角色 | 浅底 Fill | 描边 / 强调 | 用途 |
+| 语义角色 | 浅底 Fill | 描边 / 强调 | 典型用途 |
 |---|---|---|---|
-| 数据面 / GPU HBM / 计算 | `#E3F1FC` / `#F5FAFE` | `#35587A` | Data Plane 容器、Prefill/Compute 块 |
-| 异步 DMA / 热路径 | `#CAEEFE` / `#D9F3D0` | `#2C5E7A` / `#2F7A4A` | DMA 引擎、Prefix Hit、Req B、Prefetch |
-| 控制面 / 调度策略 | `#FCE5CD` / `#FFFBF5` | `#B8641F` | Control Plane 容器、Req A、Policy 虚线 |
-| 页表 / 元数据 / 共享前缀 | `#E6DCF0` | `#5F4382` | Page Table、Req C |
-| 换出 / 停顿告警 | `#FFEAED` | `#B11D2B` | Swap Stall、High-Water Trigger、Evict 虚线 |
-| 底层 DRAM / NVMe 存储 | `#EAEFF4` | `#475569` | Host DRAM、NVMe Cold Blocks、PCIe 边界 |
-
-## 3. 字体与排版
-
-- 衬线字体：`'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif`；
-- 严格区分数据面实线箭、控制面暖橙虚线箭、异步换出砖红虚线箭，并在底栏图例一一列出。
+| GPU HBM / 计算轨 / Recent | `#DCEAF7` / `#F3F8FD` | `#2F5E8E` | HBM 槽位、Recent 窗口、Compute 块 |
+| 异步预取 / 命中 | `#D8ECD4` / `#F4FAF3` | `#3A7440` | H2D Prefetch 弧线、热块 |
+| 重击手 / 控制策略 | `#FCE2C8` / `#FEF7F0` | `#BA6120` | Top-K Heavy-Hitter、控制模块 |
+| 共享前缀 / 页表元数据 | `#E6DCF0` / `#F5F2FB` | `#5F4382` | Zero-Copy Pinned Prefix、Page Table |
+| 驱逐 / 水位 / 停顿 | `#FFEAED` / `#FDF3F2` | `#B83227` | Cold Evict 弧线、85% 水位线、Sync Stall |
+| Host DRAM / PCIe 边界 | `#EAEFF4` | `#526071` | DRAM 池、PCIe 虚线边界 |

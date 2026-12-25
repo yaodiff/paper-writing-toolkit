@@ -20,7 +20,7 @@ if SCRIPT_DIR not in sys.path:
     sys.path.insert(0, SCRIPT_DIR)
 
 from svg_css import Stylesheet
-from svg_to_pptx import SUB_CHARS, SUPER_CHARS, strip_ns, text_fill, text_paragraphs
+from svg_to_pptx import SUB_CHARS, SUPER_CHARS, resolve_font_pair, strip_ns, text_fill, text_paragraphs
 
 NS = {
     "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
@@ -68,16 +68,55 @@ def svg_text_colors(svg_path):
     return texts
 
 
-def check_text(sp, errors):
-    """Super/subscript size, leftover Unicode scripts and box anchoring of one text box."""
+def font_family_kind(face: str):
+    f = (face or "").lower()
+    if any(k in f for k in ("courier", "consolas", "mono")):
+        return "mono"
+    if any(k in f for k in ("times", "serif", "song", "simsun", "georgia", "cambria")):
+        return "serif"
+    if any(k in f for k in ("arial", "sans", "helvetica", "pingfang", "yahei", "heiti")):
+        return "sans"
+    return "other"
+
+
+def svg_expected_font_pairs(svg_path):
+    root = ET.parse(svg_path).getroot()
+    css = Stylesheet(root)
+    pairs = set()
+
+    def walk(el, inherited):
+        tag = strip_ns(el.tag)
+        if tag in ("defs", "marker", "clipPath", "mask", "pattern", "style", "title", "desc"):
+            return
+        st = css.resolve(el, inherited)
+        if tag == "text":
+            for para in text_paragraphs(el, st, css):
+                for _, rst, _ in para:
+                    pairs.add(resolve_font_pair(rst.get("font-family", st.get("font-family", ""))))
+            return
+        for ch in el:
+            walk(ch, st)
+
+    walk(root, {})
+    return pairs
+
+
+def check_text(sp, errors, font_pairs=None):
+    """Super/subscript size, leftover Unicode scripts, font pairs, and box anchoring of one text box."""
     label = "".join(t.text or "" for t in sp.iterfind(".//a:t", NS))[:24]
     body = sp.find("p:txBody/a:bodyPr", NS)
     if body is not None and (body.find("a:spAutoFit", NS) is not None or body.find("a:normAutofit", NS) is not None):
         errors.append(f"Text box auto-resizes, aligned edges can drift: '{label}'")
     for para in sp.iterfind("p:txBody/a:p", NS):
         runs = [(r.find("a:rPr", NS), r.findtext("a:t", "", NS)) for r in para.iterfind("a:r", NS)]
-        base = [int(p.get("sz", 0)) for p, _ in runs if int(p.get("baseline", 0)) == 0]
+        base = [int(p.get("sz", 0)) for p, _ in runs if p is not None and int(p.get("baseline", 0)) == 0]
         for p, txt in runs:
+            if p is None:
+                continue
+            if font_pairs is not None:
+                lat = p.find("a:latin", NS)
+                ea = p.find("a:ea", NS)
+                font_pairs.add((lat.get("typeface") if lat is not None else None, ea.get("typeface") if ea is not None else None))
             if int(p.get("baseline", 0)) != 0 and base and int(p.get("sz", 0)) < min(base):
                 errors.append(f"Super/subscript '{txt}' shrunk twice (sz {p.get('sz')} < body {min(base)}): '{label}'")
             left = [c for c in txt if c in SUPER_CHARS or c in SUB_CHARS]
@@ -119,6 +158,7 @@ def inspect_pptx(path: str, svg_path=None):
     }
     media_files = []
     slide_texts = []
+    pptx_font_pairs = set()
     with zipfile.ZipFile(path, "r") as zf:
         names = zf.namelist()
         for n in names:
@@ -147,7 +187,7 @@ def inspect_pptx(path: str, svg_path=None):
                     is_tx = nv is not None and nv.attrib.get("txBox") == "1"
                     if is_tx:
                         counts["textboxes"] += 1
-                        check_text(el, errors)
+                        check_text(el, errors, pptx_font_pairs)
                         slide_texts.append(pptx_text_colors(el))
                     else:
                         spPr = el.find("p:spPr", NS)
@@ -178,8 +218,24 @@ def inspect_pptx(path: str, svg_path=None):
 
     color_matched = compare_colors(slide_texts, svg_path, errors) if svg_path else None
 
+    # Font consistency checks across PPTX runs and vs source SVG
+    latin_kinds = set()
+    for lat, ea in sorted(pptx_font_pairs):
+        lk, ek = font_family_kind(lat), font_family_kind(ea)
+        if lk in ("serif", "sans"):
+            latin_kinds.add(lk)
+        if lk in ("serif", "sans") and ek in ("serif", "sans") and lk != ek:
+            errors.append(f"PPTX font mismatch: Latin '{lat}' ({lk}) paired with EA '{ea}' ({ek})")
+    if len(latin_kinds) > 1:
+        errors.append(f"PPTX mixes serif and sans-serif fonts across slide: {sorted(pptx_font_pairs)}")
+    if svg_path:
+        exp_pairs = svg_expected_font_pairs(svg_path)
+        if exp_pairs and pptx_font_pairs != exp_pairs:
+            errors.append(f"PPTX fonts {sorted(pptx_font_pairs)} differ from SVG {sorted(exp_pairs)}")
+
     return {
         "color_matched": color_matched,
+        "font_pairs": sorted(pptx_font_pairs),
         "ok": len(errors) == 0,
         "file": path,
         "size_kb": round(os.path.getsize(path) / 1024.0, 1),
@@ -211,12 +267,14 @@ def main():
             c = res["counts"]
             st = "PASS" if res["ok"] else "FAIL"
             native_shapes = c["preset_shapes"] + c["freeform_shapes"]
+            fp_str = ",".join(f"{l}+{e}" for l, e in res.get("font_pairs", [])) or "none"
             print(
                 f"[{st}] {os.path.basename(p)} ({res['size_kb']} KB) | "
                 f"shapes={native_shapes} (preset={c['preset_shapes']}, freeform={c['freeform_shapes']}) | "
                 f"textboxes={c['textboxes']} (sub/sup={c['sub_sup_runs']}) | "
                 f"connectors={c['connectors_and_arrows']} | groups={c['groups']} | "
                 f"gradients={c['gradients']} | dashed={c['dashed_lines']} | images={c['images']} | "
+                f"fonts={fp_str} | "
                 + (f"colors={res['color_matched']}/{c['textboxes']}" if res["color_matched"] is not None
                    else "colors=not checked (no source SVG)")
             )

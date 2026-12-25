@@ -186,17 +186,45 @@ def parse_gradients(root):
 
 
 def resolve_font_pair(font_family_raw: str):
-    """Map SVG font-family string to (latin_typeface, ea_typeface) for PowerPoint / LibreOffice."""
+    """Map SVG font-family string to a style-consistent (latin_typeface, ea_typeface) pair for PPTX.
+    Serif Latin (Times New Roman) always pairs with Serif CJK (Noto Serif CJK SC / Songti SC / SimSun);
+    Sans-serif Latin (Arial) always pairs with Sans-serif CJK (Noto Sans CJK SC / PingFang SC / Microsoft YaHei).
+    """
     ff = (font_family_raw or "").lower()
+    tokens = [t.strip().strip("'\"") for t in ff.split(",") if t.strip()]
+
+    def pick_cjk(serif: bool) -> str:
+        if serif:
+            for tok in tokens:
+                if "noto serif" in tok or "source han serif" in tok:
+                    return "Noto Serif CJK SC"
+                if "songti" in tok or "stsong" in tok:
+                    return "Songti SC"
+                if "simsun" in tok or "宋体" in tok:
+                    return "SimSun"
+            return "Noto Serif CJK SC"
+        else:
+            for tok in tokens:
+                if "noto sans" in tok or "source han sans" in tok:
+                    return "Noto Sans CJK SC"
+                if "pingfang" in tok:
+                    return "PingFang SC"
+                if "yahei" in tok or "微软雅黑" in tok:
+                    return "Microsoft YaHei"
+            return "Noto Sans CJK SC"
+
     if any(k in ff for k in ("courier", "consolas", "menlo", "monaco", "liberation mono", "monospace")):
         return "Courier New", "Noto Sans CJK SC"
-    # Check serif explicitly (avoid matching 'sans-serif')
-    tokens = [t.strip().strip("'\"") for t in ff.split(",")]
+
     for tok in tokens:
-        if tok == "sans-serif" or any(k in tok for k in ("arial", "helvetica", "noto sans", "pingfang", "yahei", "liberation sans")):
-            return "Arial", "Noto Sans CJK SC"
-        if tok == "serif" or any(k in tok for k in ("times", "liberation serif", "tinos", "georgia", "stix", "cambria", "dejavu serif")):
-            return "Times New Roman", "Noto Sans CJK SC"
+        if tok == "sans-serif" or any(
+            k in tok for k in ("arial", "helvetica", "liberation sans", "dejavu sans", "noto sans", "pingfang", "yahei", "heiti")
+        ):
+            return "Arial", pick_cjk(serif=False)
+        if tok == "serif" or any(
+            k in tok for k in ("times", "liberation serif", "tinos", "georgia", "stix", "cambria", "dejavu serif", "noto serif", "songti", "simsun", "宋体")
+        ):
+            return "Times New Roman", pick_cjk(serif=True)
     return "Arial", "Noto Sans CJK SC"
 
 
@@ -241,8 +269,10 @@ def line_xml(st, scale_emu, geom_scale=1.0):
     if dash_raw and dash_raw != "none":
         nums = [fnum(x) for x in re.split(r"[\s,]+", dash_raw) if x]
         dash = '<a:prstDash val="sysDot"/>' if (nums and nums[0] <= 2.5) else '<a:prstDash val="dash"/>'
-    head = '<a:headEnd type="triangle" w="med" len="med"/>' if st.get("marker-start") else ""
-    tail = '<a:tailEnd type="triangle" w="med" len="med"/>' if st.get("marker-end") else ""
+    m_start = (st.get("marker-start") or "").strip().lower()
+    m_end = (st.get("marker-end") or "").strip().lower()
+    head = '<a:headEnd type="triangle" w="med" len="med"/>' if (m_start and m_start != "none") else ""
+    tail = '<a:tailEnd type="triangle" w="med" len="med"/>' if (m_end and m_end != "none") else ""
     return f'<a:ln w="{w_emu}" cap="rnd"><a:solidFill><a:srgbClr val="{rgb}">{alpha}</a:srgbClr></a:solidFill>{dash}<a:round/>{head}{tail}</a:ln>'
 
 
@@ -351,6 +381,7 @@ class SvgToPptxConverter:
         self.css = Stylesheet(self.root)
         self.grads = parse_gradients(self.root)
         self.next_id = 2
+        self.font_counts = {}
 
     def alloc_id(self) -> int:
         sid = self.next_id
@@ -486,6 +517,7 @@ class SvgToPptxConverter:
                 ital = ' i="1"' if str(rst.get("font-style", "")).lower() == "italic" else ""
                 bl_attr = f' baseline="{bl}"' if bl != 0 else ""
                 latin_ff, ea_ff = resolve_font_pair(rst.get("font-family", st.get("font-family", "")))
+                self.font_counts[(latin_ff, ea_ff)] = self.font_counts.get((latin_ff, ea_ff), 0) + 1
                 fill = text_fill(rst)
                 if fill:
                     rgb, op = fill
@@ -671,7 +703,11 @@ class SvgToPptxConverter:
         items = self.walk(self.root)
         shapes_xml = "\n".join(x for x, _ in items if x)
         os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
-        write_pptx_archive(out_path, self.slide_cx, self.slide_cy, shapes_xml, bg_hex="FFFFFF")
+        if self.font_counts:
+            lat_f, ea_f = max(self.font_counts.items(), key=lambda kv: kv[1])[0]
+        else:
+            lat_f, ea_f = "Arial", "Noto Sans CJK SC"
+        write_pptx_archive(out_path, self.slide_cx, self.slide_cy, shapes_xml, bg_hex="FFFFFF", latin_font=lat_f, ea_font=ea_f)
         return len(items)
 
 

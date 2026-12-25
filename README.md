@@ -80,11 +80,11 @@ Markdown 文件可直接复制到论文目录；`sections/` 按章节顺序阅�
 
 | 视觉与多模态 | 大模型与智能体 |
 |---|---|
-| ![视觉示例](examples/01_cv_sparse_det.png) | ![LLM 示例](examples/02_llm_agent_memory.png) |
+| ![视觉示例](examples/01_cv_change_detection.png) | ![LLM 示例](examples/02_llm_agent_memory.png) |
 
 | 机器学习方法 | 系统 |
 |---|---|
-| ![ML 示例](examples/03_ml_spectral_gating.png) | ![系统示例](examples/04_sys_kv_scheduler.png) |
+| ![ML 示例](examples/03_ml_lossfree_moe.png) | ![系统示例](examples/04_sys_kv_eviction.png) |
 
 | 生物医药 | 材料与化学 |
 |---|---|

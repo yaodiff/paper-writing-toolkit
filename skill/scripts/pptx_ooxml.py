@@ -44,7 +44,8 @@ SLIDE1_RELS = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
   <Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/slideLayout" Target="../slideLayouts/slideLayout1.xml"/>
 </Relationships>"""
 
-THEME_XML = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+def build_theme_xml(latin_font: str = "Arial", ea_font: str = "Noto Sans CJK SC") -> str:
+    return f"""<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="PaperFigureTheme">
   <a:themeElements>
     <a:clrScheme name="PaperFigure">
@@ -56,8 +57,8 @@ THEME_XML = """<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
       <a:hlink><a:srgbClr val="1A7AB6"/></a:hlink><a:folHlink><a:srgbClr val="662D91"/></a:folHlink>
     </a:clrScheme>
     <a:fontScheme name="PaperFigureFonts">
-      <a:majorFont><a:latin typeface="Arial"/><a:ea typeface="Noto Sans SC"/><a:cs typeface="Arial"/></a:majorFont>
-      <a:minorFont><a:latin typeface="Arial"/><a:ea typeface="Noto Sans SC"/><a:cs typeface="Arial"/></a:minorFont>
+      <a:majorFont><a:latin typeface="{latin_font}"/><a:ea typeface="{ea_font}"/><a:cs typeface="{latin_font}"/></a:majorFont>
+      <a:minorFont><a:latin typeface="{latin_font}"/><a:ea typeface="{ea_font}"/><a:cs typeface="{latin_font}"/></a:minorFont>
     </a:fontScheme>
     <a:fmtScheme name="PaperFigureFmt">
       <a:fillStyleLst>
@@ -139,7 +140,15 @@ def build_slide_xml(shapes_xml: str, bg_hex: str = "FFFFFF") -> str:
 </p:sld>"""
 
 
-def write_pptx_archive(out_path: str, slide_cx: int, slide_cy: int, shapes_xml: str, bg_hex: str = "FFFFFF"):
+def write_pptx_archive(
+    out_path: str,
+    slide_cx: int,
+    slide_cy: int,
+    shapes_xml: str,
+    bg_hex: str = "FFFFFF",
+    latin_font: str = "Arial",
+    ea_font: str = "Noto Sans CJK SC",
+):
     files = {
         "[Content_Types].xml": CONTENT_TYPES,
         "_rels/.rels": ROOT_RELS,
@@ -149,7 +158,7 @@ def write_pptx_archive(out_path: str, slide_cx: int, slide_cy: int, shapes_xml: 
         "ppt/slideMasters/_rels/slideMaster1.xml.rels": SLIDE_MASTER_RELS,
         "ppt/slideLayouts/slideLayout1.xml": SLIDE_LAYOUT_XML,
         "ppt/slideLayouts/_rels/slideLayout1.xml.rels": SLIDE_LAYOUT_RELS,
-        "ppt/theme/theme1.xml": THEME_XML,
+        "ppt/theme/theme1.xml": build_theme_xml(latin_font, ea_font),
         "ppt/slides/slide1.xml": build_slide_xml(shapes_xml, bg_hex),
         "ppt/slides/_rels/slide1.xml.rels": SLIDE1_RELS,
     }

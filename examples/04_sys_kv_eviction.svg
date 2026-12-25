@@ -1,0 +1,340 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="748" viewBox="0 0 1300 748">
+<defs>
+  <marker id="arr-slate" viewBox="0 0 7.5 5.4" refX="6.5" refY="2.7" markerWidth="7.5" markerHeight="5.4" orient="auto-start-reverse"><path d="M 0 0 L 7.5 2.7 L 0 5.4 z" fill="#526071"/></marker>
+  <marker id="arr-purple" viewBox="0 0 7.5 5.4" refX="6.5" refY="2.7" markerWidth="7.5" markerHeight="5.4" orient="auto-start-reverse"><path d="M 0 0 L 7.5 2.7 L 0 5.4 z" fill="#5F4382"/></marker>
+  <marker id="arr-blue" viewBox="0 0 7.5 5.4" refX="6.5" refY="2.7" markerWidth="7.5" markerHeight="5.4" orient="auto-start-reverse"><path d="M 0 0 L 7.5 2.7 L 0 5.4 z" fill="#2F5E8E"/></marker>
+  <marker id="arr-amber" viewBox="0 0 7.5 5.4" refX="6.5" refY="2.7" markerWidth="7.5" markerHeight="5.4" orient="auto-start-reverse"><path d="M 0 0 L 7.5 2.7 L 0 5.4 z" fill="#BA6120"/></marker>
+  <marker id="arr-red" viewBox="0 0 8.0 5.8" refX="7.0" refY="2.9" markerWidth="8.0" markerHeight="5.8" orient="auto-start-reverse"><path d="M 0 0 L 8.0 2.9 L 0 5.8 z" fill="#B83227"/></marker>
+  <marker id="arr-green" viewBox="0 0 8.0 5.8" refX="7.0" refY="2.9" markerWidth="8.0" markerHeight="5.8" orient="auto-start-reverse"><path d="M 0 0 L 8.0 2.9 L 0 5.8 z" fill="#3A7440"/></marker>
+</defs>
+<style>
+  text { font-family: 'Times New Roman','Liberation Serif',Times,serif; fill: #1E293B; font-weight: 400; }
+  .panel-title { font-size: 18.5px; font-weight: 700; fill: #1E293B; }
+  .mod-title { font-size: 16px; font-weight: 700; fill: #1E293B; }
+  .sub-title { font-size: 15px; font-weight: 700; fill: #1E293B; }
+  .body { font-size: 15px; font-weight: 400; fill: #1E293B; }
+  .body-sm { font-size: 14px; font-weight: 400; fill: #1E293B; }
+  .muted { font-size: 14px; font-weight: 400; fill: #526071; }
+</style>
+<rect x="0" y="0" width="1300" height="748" fill="#FFFFFF"/>
+
+<g id="panel_a_header">
+<text x="22" y="34" class="panel-title">(a) Prefix-Aware Heavy-Hitter Paged KV-Cache Architecture</text>
+</g>
+<g id="panel_a_requests">
+<text x="22" y="64" class="mod-title">Multi-Tenant Requests</text>
+<line x1="90.0" y1="152.0" x2="90.0" y2="188.0" stroke="#5F4382" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="90.0" y1="222.0" x2="90.0" y2="258.0" stroke="#5F4382" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="22" y="140.0" class="body">Req 1</text>
+<rect x="74.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.25"/>
+<text x="90.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#5F4382">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<rect x="109.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.25"/>
+<text x="125.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<rect x="144.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.25" stroke-dasharray="3 2"/>
+<text x="160.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<rect x="179.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.25"/>
+<text x="195.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<rect x="214.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.25" stroke-dasharray="3 2"/>
+<text x="230.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<rect x="249.0" y="118.0" width="32.0" height="34.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.25"/>
+<text x="265.0" y="140.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">R<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="22" y="210.0" class="body">Req 2</text>
+<rect x="74.0" y="188.0" width="32.0" height="34.0" rx="4" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.25"/>
+<text x="90.0" y="210.0" class="body-sm" text-anchor="middle" style="fill:#5F4382">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<rect x="109.0" y="188.0" width="32.0" height="34.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.25"/>
+<text x="125.0" y="210.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">R<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="22" y="280.0" class="body">Req 3</text>
+<rect x="74.0" y="258.0" width="32.0" height="34.0" rx="4" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.25"/>
+<text x="90.0" y="280.0" class="body-sm" text-anchor="middle" style="fill:#5F4382">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<rect x="109.0" y="258.0" width="32.0" height="34.0" rx="4" fill="#F4FAF3" stroke="#3A7440" stroke-width="1.25" stroke-dasharray="3 2"/>
+<text x="125.0" y="280.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">R<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<text x="148" y="280" class="body-sm" style="fill:#3A7440">new slot</text>
+<text x="22" y="324" class="body-sm" style="fill:#5F4382">Shared prefix P<tspan baseline-shift="sub" font-size="70%">0</tspan> (RO, ref=3)</text>
+</g>
+<g id="panel_a_page_table">
+<text x="436.0" y="64" class="mod-title" text-anchor="middle">Logical–Physical Page Table</text>
+<rect x="318.0" y="82.0" width="236.0" height="256.0" rx="6" fill="#FFFFFF" stroke="#5F4382" stroke-width="1.25"/>
+<rect x="318.8" y="82.8" width="234.4" height="30.2" rx="5" fill="#E6DCF0" stroke="none"/>
+<line x1="318.0" y1="113.0" x2="554.0" y2="113.0" stroke="#5F4382" stroke-width="1.0"/>
+<text x="359.0" y="103.0" class="body-sm" text-anchor="middle">Logical</text>
+<text x="438.0" y="103.0" class="body-sm" text-anchor="middle">Phys.</text>
+<text x="515.0" y="103.0" class="body-sm" text-anchor="middle">State</text>
+<rect x="319.0" y="113.0" width="234.0" height="37.5" fill="#F5F2FB" stroke="none"/>
+<line x1="318.0" y1="150.5" x2="554.0" y2="150.5" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="359.0" y="136.5" class="body-sm" text-anchor="middle" style="fill:#5F4382">P<tspan baseline-shift="sub" font-size="70%">0</tspan> (R1–3)</text>
+<text x="438.0" y="136.5" class="body-sm" text-anchor="middle" style="fill:#5F4382">S<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<text x="515.0" y="136.5" class="body-sm" text-anchor="middle" style="fill:#5F4382">RO, ref=3</text>
+<rect x="319.0" y="150.5" width="234.0" height="37.5" fill="#FEF7F0" stroke="none"/>
+<line x1="318.0" y1="188.0" x2="554.0" y2="188.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="359.0" y="174.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">R1: B<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="438.0" y="174.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">S<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="515.0" y="174.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">HBM (H2)</text>
+<rect x="319.0" y="188.0" width="234.0" height="37.5" fill="#FDF3F2" stroke="none"/>
+<line x1="318.0" y1="225.5" x2="554.0" y2="225.5" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="359.0" y="211.5" class="body-sm" text-anchor="middle" style="fill:#B83227">R1: B<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="438.0" y="211.5" class="body-sm" text-anchor="middle" style="fill:#B83227">S<tspan baseline-shift="sub" font-size="70%">2</tspan>→D<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<text x="515.0" y="211.5" class="body-sm" text-anchor="middle" style="fill:#B83227">Evict</text>
+<rect x="319.0" y="225.5" width="234.0" height="37.5" fill="#FEF7F0" stroke="none"/>
+<line x1="318.0" y1="263.0" x2="554.0" y2="263.0" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="359.0" y="249.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">R1: B<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<text x="438.0" y="249.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">S<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<text x="515.0" y="249.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">HBM (H2)</text>
+<rect x="319.0" y="263.0" width="234.0" height="37.5" fill="#FDF3F2" stroke="none"/>
+<line x1="318.0" y1="300.5" x2="554.0" y2="300.5" stroke="#E2E8F0" stroke-width="0.9"/>
+<text x="359.0" y="286.5" class="body-sm" text-anchor="middle" style="fill:#B83227">R1: B<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<text x="438.0" y="286.5" class="body-sm" text-anchor="middle" style="fill:#B83227">S<tspan baseline-shift="sub" font-size="70%">4</tspan>→D<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="515.0" y="286.5" class="body-sm" text-anchor="middle" style="fill:#B83227">Evict</text>
+<rect x="319.0" y="300.5" width="234.0" height="36.5" rx="4" fill="#F3F8FD" stroke="none"/>
+<text x="359.0" y="324.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">R<tspan baseline-shift="sub" font-size="70%">1</tspan>, R<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="438.0" y="324.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">S<tspan baseline-shift="sub" font-size="70%">5</tspan>, S<tspan baseline-shift="sub" font-size="70%">6</tspan></text>
+<text x="515.0" y="324.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Recent</text>
+<line x1="400.0" y1="82.0" x2="400.0" y2="338.0" stroke="#CBD5E1" stroke-width="0.9"/>
+<line x1="476.0" y1="82.0" x2="476.0" y2="338.0" stroke="#CBD5E1" stroke-width="0.9"/>
+</g>
+<g id="panel_a_req_to_pt">
+<path d="M 90.0 117.0 Q 90.0 90 198 92 Q 282 94 316.0 131.0" fill="none" stroke="#5F4382" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr-purple)" data-connector="true"/>
+<path d="M 283.0 135.0 C 298.8 135.0 300.2 206.0 316.0 206.0" fill="none" stroke="#BA6120" stroke-width="1.45" stroke-linecap="round" data-connector="true" marker-end="url(#arr-amber)"/>
+<path d="M 143.0 205.0 C 276 205.0 272 318.0 316.0 318.0" fill="none" stroke="#2F5E8E" stroke-width="1.45" marker-end="url(#arr-blue)" data-connector="true"/>
+</g>
+<g id="panel_a_hbm_pool">
+<text x="622.0" y="64" class="mod-title" style="fill:#2F5E8E">GPU HBM Pool <tspan font-weight="400" font-size="14px" fill="#B83227">(7/8 = 87.5% &gt; 85% HWM)</tspan></text>
+<rect x="622.0" y="82.0" width="372.0" height="148.0" rx="6" fill="#FFFFFF" stroke="#2F5E8E" stroke-width="1.3"/>
+<text x="655.0" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<polygon points="634.0,121.0 639.5,115.5 677.5,115.5 672.0,121.0" fill="#F2ECF9" stroke="#5F4382" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="672.0,121.0 677.5,115.5 677.5,187.5 672.0,193.0" fill="#CEBBE2" stroke="#5F4382" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="634.0" y="121.0" width="38.0" height="72.0" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="653.0" y="162.0" class="body" text-anchor="middle" style="fill:#5F4382">P<tspan baseline-shift="sub" font-size="70%">0</tspan></text>
+<text x="698.5" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<polygon points="677.5,121.0 683.0,115.5 721.0,115.5 715.5,121.0" fill="#FEF0E1" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="715.5,121.0 721.0,115.5 721.0,187.5 715.5,193.0" fill="#F2C69B" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="677.5" y="121.0" width="38.0" height="72.0" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="696.5" y="162.0" class="body" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="742.0" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<polygon points="721.0,121.0 726.5,115.5 764.5,115.5 759.0,121.0" fill="#FFF3F5" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="759.0,121.0 764.5,115.5 764.5,187.5 759.0,193.0" fill="#F5C2C9" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="721.0" y="121.0" width="38.0" height="72.0" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="740.0" y="162.0" class="body" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="785.5" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<polygon points="764.5,121.0 770.0,115.5 808.0,115.5 802.5,121.0" fill="#FEF0E1" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="802.5,121.0 808.0,115.5 808.0,187.5 802.5,193.0" fill="#F2C69B" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="764.5" y="121.0" width="38.0" height="72.0" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="783.5" y="162.0" class="body" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<text x="829.0" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<polygon points="808.0,121.0 813.5,115.5 851.5,115.5 846.0,121.0" fill="#FFF3F5" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="846.0,121.0 851.5,115.5 851.5,187.5 846.0,193.0" fill="#F5C2C9" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="808.0" y="121.0" width="38.0" height="72.0" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="827.0" y="162.0" class="body" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<text x="872.5" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">5</tspan></text>
+<polygon points="851.5,121.0 857.0,115.5 895.0,115.5 889.5,121.0" fill="#EEF5FC" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="889.5,121.0 895.0,115.5 895.0,187.5 889.5,193.0" fill="#B7D3EE" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="851.5" y="121.0" width="38.0" height="72.0" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="870.5" y="162.0" class="body" text-anchor="middle" style="fill:#2F5E8E">R<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="916.0" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">6</tspan></text>
+<polygon points="895.0,121.0 900.5,115.5 938.5,115.5 933.0,121.0" fill="#EEF5FC" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="933.0,121.0 938.5,115.5 938.5,187.5 933.0,193.0" fill="#B7D3EE" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="895.0" y="121.0" width="38.0" height="72.0" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="914.0" y="162.0" class="body" text-anchor="middle" style="fill:#2F5E8E">R<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="959.5" y="108.0" class="muted" text-anchor="middle">S<tspan baseline-shift="sub" font-size="70%">7</tspan></text>
+<polygon points="938.5,121.0 944.0,115.5 982.0,115.5 976.5,121.0" fill="#F8FAFC" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="976.5,121.0 982.0,115.5 982.0,187.5 976.5,193.0" fill="#E2E8F0" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="938.5" y="121.0" width="38.0" height="72.0" fill="#FFFFFF" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="957.5" y="162.0" class="body-sm" text-anchor="middle" style="fill:#526071">Free</text>
+<line x1="934.5" y1="86.0" x2="934.5" y2="226.0" stroke="#B83227" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="653.0" y="220.0" class="body-sm" text-anchor="middle" style="fill:#5F4382">Sink</text>
+<text x="761.8" y="220.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">History (H2 / Cold)</text>
+<text x="892.2" y="220.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Recent</text>
+<text x="958.5" y="220.0" class="body-sm" text-anchor="middle" style="fill:#B83227">85%</text>
+</g>
+<g id="panel_a_pt_to_hbm">
+<path d="M 556.0 131.0 C 586.7 131.0 589.3 126.0 620.0 126.0" fill="none" stroke="#5F4382" stroke-width="1.45" stroke-linecap="round" data-connector="true" marker-end="url(#arr-purple)"/>
+<path d="M 556.0 226.0 C 586.7 226.0 589.3 174.0 620.0 174.0" fill="none" stroke="#BA6120" stroke-width="1.45" stroke-linecap="round" data-connector="true" marker-end="url(#arr-amber)"/>
+<path d="M 556.0 308.0 C 586.7 308.0 589.3 214.0 620.0 214.0" fill="none" stroke="#2F5E8E" stroke-width="1.45" stroke-linecap="round" data-connector="true" marker-end="url(#arr-blue)"/>
+</g>
+<g id="panel_a_controller">
+<rect x="622.0" y="260.0" width="372.0" height="96.0" rx="6" fill="#FFFFFF" stroke="#BA6120" stroke-width="1.3"/>
+<text x="634.0" y="282.0" class="sub-title" style="fill:#BA6120">Async Eviction Controller</text>
+<rect x="632.0" y="292.0" width="94.0" height="54.0" rx="4" fill="#FDF3F2" stroke="#B83227" stroke-width="1.1"/>
+<text x="679.0" y="312.0" class="body-sm" text-anchor="middle" style="fill:#B83227">Trigger</text>
+<text x="679.0" y="334.0" class="body-sm" text-anchor="middle" style="fill:#B83227">HBM &gt; 85%</text>
+<rect x="740.0" y="292.0" width="154.0" height="54.0" rx="4" fill="#FEF7F0" stroke="#BA6120" stroke-width="1.1"/>
+<text x="817.0" y="312.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">Attn Scorer</text>
+<text x="817.0" y="334.0" class="body-sm" text-anchor="middle"><tspan font-style="italic">A</tspan><tspan baseline-shift="sub" font-size="70%" font-style="italic">j</tspan> = Σ<tspan baseline-shift="sub" font-size="70%" font-style="italic">q</tspan> attn(<tspan font-style="italic">q</tspan>, <tspan font-style="italic">k</tspan><tspan baseline-shift="sub" font-size="70%" font-style="italic">j</tspan>)</text>
+<rect x="908.0" y="292.0" width="76.0" height="54.0" rx="4" fill="#F3F8FD" stroke="#2F5E8E" stroke-width="1.1"/>
+<text x="946.0" y="312.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">3-Zone</text>
+<text x="946.0" y="334.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Top-K</text>
+<line x1="727.0" y1="319.0" x2="738.0" y2="319.0" stroke="#BA6120" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<line x1="895.0" y1="319.0" x2="906.0" y2="319.0" stroke="#BA6120" stroke-width="1.3" marker-end="url(#arr-amber)"/>
+<line x1="679.0" y1="232.0" x2="679.0" y2="258.0" stroke="#B83227" stroke-width="1.4" marker-end="url(#arr-red)"/>
+<line x1="620.0" y1="330" x2="556.0" y2="330" stroke="#B83227" stroke-width="1.45" stroke-dasharray="4 3" marker-end="url(#arr-red)" data-connector="true"/>
+<text x="588.0" y="350" class="body-sm" text-anchor="middle" style="fill:#B83227">PT update</text>
+</g>
+<g id="panel_a_pcie_dma">
+<text x="1046.0" y="64" class="body-sm" text-anchor="middle" style="fill:#526071">PCIe Gen5</text>
+<line x1="1046.0" y1="74" x2="1046.0" y2="92" stroke="#526071" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="1046.0" y1="146" x2="1046.0" y2="180" stroke="#526071" stroke-width="1.3" stroke-dasharray="5 4"/>
+<line x1="1046.0" y1="252" x2="1046.0" y2="356" stroke="#526071" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M 996.0 132.0 Q 1048.0 118.0 1100.0 132.0" fill="none" stroke="#B83227" stroke-width="1.75" stroke-linecap="round" data-connector="true" marker-end="url(#arr-red)"/>
+<text x="1046.0" y="109" class="body-sm" text-anchor="middle" style="fill:#B83227">D2H Evict</text>
+<path d="M 1100.0 218.0 Q 1049.9 198.2 996.0 198.0" fill="none" stroke="#3A7440" stroke-width="1.75" stroke-linecap="round" data-connector="true" marker-end="url(#arr-green)"/>
+<text x="1046.0" y="242" class="body-sm" text-anchor="middle" style="fill:#3A7440">H2D Prefetch</text>
+<path d="M 996.0 326.0 C 1045.9 326.0 1050.1 326.0 1100.0 326.0" fill="none" stroke="#BA6120" stroke-width="1.5" stroke-linecap="round" data-connector="true" stroke-dasharray="4 3" marker-end="url(#arr-amber)"/>
+</g>
+<g id="panel_a_dram_pool">
+<text x="1190.0" y="64" class="mod-title" text-anchor="middle" style="fill:#526071">Host DRAM Pool</text>
+<rect x="1102.0" y="82.0" width="176.0" height="274.0" rx="6" fill="#FFFFFF" stroke="#526071" stroke-width="1.3"/>
+<polygon points="1113.0,100.0 1119.0,95.0 1267.0,95.0 1261.0,100.0" fill="#FFF3F5" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1261.0,100.0 1267.0,95.0 1267.0,135.0 1261.0,140.0" fill="#F5C2C9" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="1113.0" y="100.0" width="148.0" height="40.0" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1187.0" y="125.0" class="body-sm" text-anchor="middle" style="fill:#B83227">D<tspan baseline-shift="sub" font-size="70%">0</tspan>: B<tspan baseline-shift="sub" font-size="70%">2</tspan> (Evict)</text>
+<polygon points="1113.0,152.0 1119.0,147.0 1267.0,147.0 1261.0,152.0" fill="#FFF3F5" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1261.0,152.0 1267.0,147.0 1267.0,187.0 1261.0,192.0" fill="#F5C2C9" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="1113.0" y="152.0" width="148.0" height="40.0" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1187.0" y="177.0" class="body-sm" text-anchor="middle" style="fill:#B83227">D<tspan baseline-shift="sub" font-size="70%">1</tspan>: B<tspan baseline-shift="sub" font-size="70%">4</tspan> (Evict)</text>
+<polygon points="1113.0,204.0 1119.0,199.0 1267.0,199.0 1261.0,204.0" fill="#EAF6E8" stroke="#3A7440" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1261.0,204.0 1267.0,199.0 1267.0,239.0 1261.0,244.0" fill="#B6DAB0" stroke="#3A7440" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="1113.0" y="204.0" width="148.0" height="40.0" fill="#D8ECD4" stroke="#3A7440" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1187.0" y="229.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">D<tspan baseline-shift="sub" font-size="70%">2</tspan>: B<tspan baseline-shift="sub" font-size="70%" font-style="italic">h</tspan> (Prefetch)</text>
+<polygon points="1113.0,256.0 1119.0,251.0 1267.0,251.0 1261.0,256.0" fill="#F8FAFC" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<polygon points="1261.0,256.0 1267.0,251.0 1267.0,291.0 1261.0,296.0" fill="#E2E8F0" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="1113.0" y="256.0" width="148.0" height="40.0" fill="#FFFFFF" stroke="#526071" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="1187.0" y="281.0" class="body-sm" text-anchor="middle" style="fill:#526071">D<tspan baseline-shift="sub" font-size="70%">3</tspan>: Free</text>
+<rect x="1113.0" y="318.0" width="154.0" height="28" rx="4" fill="#EAEFF4" stroke="#526071" stroke-width="1.0"/>
+<text x="1190.0" y="337.0" class="body-sm" text-anchor="middle" style="fill:#526071">PCIe DMA Engine</text>
+</g>
+<g id="callout_links">
+<path d="M 813 356 L 813 377 L 520 377 L 520 396" fill="none" stroke="#BA6120" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-amber)" data-connector="true"/>
+<line x1="1190" y1="356" x2="1190" y2="396" stroke="#526071" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#arr-slate)" data-connector="true"/>
+</g>
+<g id="panel_b_scoring_retention">
+<rect x="22.0" y="398.0" width="668.0" height="336.0" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="38.0" y="426.0" class="panel-title">(b) Attention Scoring &amp; Three-Zone Retention <tspan font-weight="400" font-size="15px" fill="#BA6120">(Top-<tspan font-style="italic">K</tspan>, <tspan font-style="italic">K</tspan>=2)</tspan></text>
+<text x="210.0" y="454.0" class="body" text-anchor="middle">Decode Attention  attn(<tspan font-style="italic">q</tspan>, <tspan font-style="italic">k</tspan><tspan baseline-shift="sub" font-size="70%" font-style="italic">j</tspan>)</text>
+<text x="111.0" y="482.0" class="body" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<text x="177.0" y="482.0" class="body" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<text x="243.0" y="482.0" class="body" text-anchor="middle" style="fill:#BA6120">B<tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<text x="309.0" y="482.0" class="body" text-anchor="middle" style="fill:#B83227">B<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<text x="68.0" y="511.0" class="body" text-anchor="end"><tspan font-style="italic">q</tspan><tspan baseline-shift="sub" font-size="70%">1</tspan></text>
+<rect x="78.0" y="490.0" width="66.0" height="32.0" fill="#F9D6B2" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="111.0" y="511.0" class="body" text-anchor="middle">0.3</text>
+<rect x="144.0" y="490.0" width="66.0" height="32.0" fill="#FEF5EB" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="177.0" y="511.0" class="body" text-anchor="middle">0.1</text>
+<rect x="210.0" y="490.0" width="66.0" height="32.0" fill="#FDE8D1" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="243.0" y="511.0" class="body" text-anchor="middle">0.2</text>
+<rect x="276.0" y="490.0" width="66.0" height="32.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="309.0" y="511.0" class="body" text-anchor="middle">0.0</text>
+<text x="68.0" y="543.0" class="body" text-anchor="end"><tspan font-style="italic">q</tspan><tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<rect x="78.0" y="522.0" width="66.0" height="32.0" fill="#FDE8D1" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="111.0" y="543.0" class="body" text-anchor="middle">0.2</text>
+<rect x="144.0" y="522.0" width="66.0" height="32.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="177.0" y="543.0" class="body" text-anchor="middle">0.0</text>
+<rect x="210.0" y="522.0" width="66.0" height="32.0" fill="#F9D6B2" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="243.0" y="543.0" class="body" text-anchor="middle">0.3</text>
+<rect x="276.0" y="522.0" width="66.0" height="32.0" fill="#FEF5EB" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="309.0" y="543.0" class="body" text-anchor="middle">0.1</text>
+<text x="68.0" y="575.0" class="body" text-anchor="end"><tspan font-style="italic">q</tspan><tspan baseline-shift="sub" font-size="70%">3</tspan></text>
+<rect x="78.0" y="554.0" width="66.0" height="32.0" fill="#F9D6B2" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="111.0" y="575.0" class="body" text-anchor="middle">0.3</text>
+<rect x="144.0" y="554.0" width="66.0" height="32.0" fill="#FEF5EB" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="177.0" y="575.0" class="body" text-anchor="middle">0.1</text>
+<rect x="210.0" y="554.0" width="66.0" height="32.0" fill="#FDE8D1" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="243.0" y="575.0" class="body" text-anchor="middle">0.2</text>
+<rect x="276.0" y="554.0" width="66.0" height="32.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.9"/>
+<text x="309.0" y="575.0" class="body" text-anchor="middle">0.0</text>
+<line x1="52.0" y1="592.0" x2="342.0" y2="592.0" stroke="#1E293B" stroke-width="1.2"/>
+<text x="68.0" y="619.0" class="body" text-anchor="end"><tspan font-style="italic">A</tspan><tspan baseline-shift="sub" font-size="70%" font-style="italic">j</tspan></text>
+<rect x="80.0" y="597.0" width="62.0" height="32" rx="4" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.2"/>
+<text x="111.0" y="618.0" class="body" text-anchor="middle" style="fill:#BA6120">0.8</text>
+<text x="111.0" y="649.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">Keep</text>
+<rect x="146.0" y="597.0" width="62.0" height="32" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.2"/>
+<text x="177.0" y="618.0" class="body" text-anchor="middle" style="fill:#B83227">0.2</text>
+<text x="177.0" y="649.0" class="body-sm" text-anchor="middle" style="fill:#B83227">Evict</text>
+<rect x="212.0" y="597.0" width="62.0" height="32" rx="4" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.2"/>
+<text x="243.0" y="618.0" class="body" text-anchor="middle" style="fill:#BA6120">0.7</text>
+<text x="243.0" y="649.0" class="body-sm" text-anchor="middle" style="fill:#BA6120">Keep</text>
+<rect x="278.0" y="597.0" width="62.0" height="32" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.2"/>
+<text x="309.0" y="618.0" class="body" text-anchor="middle" style="fill:#B83227">0.1</text>
+<text x="309.0" y="649.0" class="body-sm" text-anchor="middle" style="fill:#B83227">Evict</text>
+<line x1="350.0" y1="552.0" x2="382.0" y2="552.0" stroke="#BA6120" stroke-width="1.5" marker-end="url(#arr-amber)"/>
+<rect x="392.0" y="450.0" width="282.0" height="30.0" rx="4" fill="#F5F2FB" stroke="#5F4382" stroke-width="1.0"/>
+<rect x="392.0" y="450.0" width="4.5" height="30.0" rx="2" fill="#5F4382" stroke="none"/>
+<text x="404.0" y="469.5" class="body-sm" style="fill:#5F4382">1. Sink: P<tspan baseline-shift="sub" font-size="70%">0</tspan> (RO, ref=3) · Pin</text>
+<rect x="392.0" y="487.0" width="282.0" height="30.0" rx="4" fill="#F3F8FD" stroke="#2F5E8E" stroke-width="1.0"/>
+<rect x="392.0" y="487.0" width="4.5" height="30.0" rx="2" fill="#2F5E8E" stroke="none"/>
+<text x="404.0" y="506.5" class="body-sm" style="fill:#2F5E8E">2. Recent: R<tspan baseline-shift="sub" font-size="70%">1</tspan>, R<tspan baseline-shift="sub" font-size="70%">2</tspan> · Keep</text>
+<rect x="392.0" y="524.0" width="282.0" height="30.0" rx="4" fill="#FEF7F0" stroke="#BA6120" stroke-width="1.0"/>
+<rect x="392.0" y="524.0" width="4.5" height="30.0" rx="2" fill="#BA6120" stroke="none"/>
+<text x="404.0" y="543.5" class="body-sm" style="fill:#BA6120">3. Top-2 H2: B<tspan baseline-shift="sub" font-size="70%">1</tspan>(0.8), B<tspan baseline-shift="sub" font-size="70%">3</tspan>(0.7) · Keep</text>
+<rect x="392.0" y="561.0" width="282.0" height="30.0" rx="4" fill="#FDF3F2" stroke="#B83227" stroke-width="1.0"/>
+<rect x="392.0" y="561.0" width="4.5" height="30.0" rx="2" fill="#B83227" stroke="none"/>
+<text x="404.0" y="580.5" class="body-sm" style="fill:#B83227">Cold Evict: B<tspan baseline-shift="sub" font-size="70%">2</tspan>(0.2), B<tspan baseline-shift="sub" font-size="70%">4</tspan>(0.1) → DRAM</text>
+<text x="392.0" y="628.0" class="body-sm">Before Evict: <tspan fill="#B83227">7/8 (87.5%) &gt; 85%</tspan></text>
+<text x="392.0" y="682.0" class="body-sm">After Reclaim: <tspan fill="#3A7440">5/8 (62.5%) ≤ 85%</tspan></text>
+<rect x="392.0" y="636.0" width="32.5" height="23.0" rx="3" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.1"/>
+<rect x="427.5" y="636.0" width="32.5" height="23.0" rx="3" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.1"/>
+<rect x="463.0" y="636.0" width="32.5" height="23.0" rx="3" fill="#FFEAED" stroke="#B83227" stroke-width="1.1" stroke-dasharray="3 2"/>
+<rect x="498.5" y="636.0" width="32.5" height="23.0" rx="3" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.1"/>
+<rect x="534.0" y="636.0" width="32.5" height="23.0" rx="3" fill="#FFEAED" stroke="#B83227" stroke-width="1.1" stroke-dasharray="3 2"/>
+<rect x="569.5" y="636.0" width="32.5" height="23.0" rx="3" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.1"/>
+<rect x="605.0" y="636.0" width="32.5" height="23.0" rx="3" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.1"/>
+<rect x="640.5" y="636.0" width="32.5" height="23.0" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+<rect x="392.0" y="690.0" width="32.5" height="23.0" rx="3" fill="#E6DCF0" stroke="#5F4382" stroke-width="1.1"/>
+<rect x="427.5" y="690.0" width="32.5" height="23.0" rx="3" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.1"/>
+<rect x="463.0" y="690.0" width="32.5" height="23.0" rx="3" fill="#F4FAF3" stroke="#3A7440" stroke-width="1.1" stroke-dasharray="3 2"/>
+<text x="479.2" y="706.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">S<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
+<rect x="498.5" y="690.0" width="32.5" height="23.0" rx="3" fill="#FCE2C8" stroke="#BA6120" stroke-width="1.1"/>
+<rect x="534.0" y="690.0" width="32.5" height="23.0" rx="3" fill="#F4FAF3" stroke="#3A7440" stroke-width="1.1" stroke-dasharray="3 2"/>
+<text x="550.2" y="706.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">S<tspan baseline-shift="sub" font-size="70%">4</tspan></text>
+<rect x="569.5" y="690.0" width="32.5" height="23.0" rx="3" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.1"/>
+<rect x="605.0" y="690.0" width="32.5" height="23.0" rx="3" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.1"/>
+<rect x="640.5" y="690.0" width="32.5" height="23.0" rx="3" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.1" stroke-dasharray="3 2"/>
+<line x1="639.0" y1="633.0" x2="639.0" y2="662.0" stroke="#B83227" stroke-width="1.5" stroke-dasharray="3 2"/>
+<line x1="639.0" y1="687.0" x2="639.0" y2="716.0" stroke="#B83227" stroke-width="1.5" stroke-dasharray="3 2"/>
+</g>
+<g id="panel_c_pipeline">
+<rect x="708.0" y="398.0" width="570.0" height="336.0" rx="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.2"/>
+<text x="724.0" y="426.0" class="panel-title">(c) Compute–DMA Overlap Pipeline <tspan font-weight="400" font-size="14px" fill="#526071">(schematic)</tspan></text>
+<text x="724.0" y="456.0" class="sub-title" style="fill:#B83227">Sync Paging (Baseline)</text>
+<text x="796.0" y="486.0" class="body-sm" text-anchor="end">GPU</text>
+<text x="796.0" y="524.0" class="body-sm" text-anchor="end">PCIe DMA</text>
+<line x1="806.0" y1="481.0" x2="1260.0" y2="481.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="806.0" y1="519.0" x2="1260.0" y2="519.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<rect x="806.0" y="466.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="855.2" y="486.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan></text>
+<rect x="904.5" y="466.0" width="76.6" height="30.0" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="942.7" y="486.0" class="body-sm" text-anchor="middle" style="fill:#B83227">Stall</text>
+<rect x="981.0" y="466.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="1030.3" y="486.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan>+1</text>
+<rect x="1079.5" y="466.0" width="76.6" height="30.0" rx="4" fill="#FFEAED" stroke="#B83227" stroke-width="1.2" stroke-dasharray="3 2"/>
+<text x="1117.8" y="486.0" class="body-sm" text-anchor="middle" style="fill:#B83227">Stall</text>
+<rect x="1156.1" y="466.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="1205.3" y="486.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan>+2</text>
+<rect x="904.5" y="504.0" width="76.6" height="30.0" rx="4" fill="#FDF3F2" stroke="#B83227" stroke-width="1.2"/>
+<text x="942.7" y="524.0" class="body-sm" text-anchor="middle" style="fill:#B83227">D2H Evict</text>
+<rect x="1079.5" y="504.0" width="76.6" height="30.0" rx="4" fill="#D8ECD4" stroke="#3A7440" stroke-width="1.2"/>
+<text x="1117.8" y="524.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">H2D Pref.</text>
+<line x1="724.0" y1="552.0" x2="1262.0" y2="552.0" stroke="#E2E8F0" stroke-width="1.1" stroke-dasharray="4 3"/>
+<text x="724.0" y="578.0" class="sub-title" style="fill:#3A7440">Async Compute–DMA Overlap (Ours)</text>
+<text x="796.0" y="608.0" class="body-sm" text-anchor="end">GPU</text>
+<text x="796.0" y="650.0" class="body-sm" text-anchor="end">PCIe DMA</text>
+<line x1="806.0" y1="603.0" x2="1260.0" y2="603.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<line x1="806.0" y1="645.0" x2="1260.0" y2="645.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<rect x="806.0" y="588.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="855.2" y="608.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan></text>
+<rect x="904.5" y="588.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="953.7" y="608.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan>+1</text>
+<rect x="1002.9" y="588.0" width="98.5" height="30.0" rx="4" fill="#DCEAF7" stroke="#2F5E8E" stroke-width="1.2"/>
+<text x="1052.1" y="608.0" class="body-sm" text-anchor="middle" style="fill:#2F5E8E">Layer <tspan font-style="italic">l</tspan>+2</text>
+<rect x="827.9" y="630.0" width="93.0" height="30.0" rx="4" fill="#FDF3F2" stroke="#B83227" stroke-width="1.2"/>
+<text x="874.4" y="650.0" class="body-sm" text-anchor="middle" style="fill:#B83227">D2H (B<tspan baseline-shift="sub" font-size="70%">2</tspan>, B<tspan baseline-shift="sub" font-size="70%">4</tspan>)</text>
+<rect x="929.1" y="630.0" width="73.8" height="30.0" rx="4" fill="#D8ECD4" stroke="#3A7440" stroke-width="1.2"/>
+<text x="966.0" y="650.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">H2D (B<tspan baseline-shift="sub" font-size="70%" font-style="italic">h</tspan>)</text>
+<line x1="1002.9" y1="629.0" x2="1002.9" y2="620.0" stroke="#3A7440" stroke-width="1.4" marker-end="url(#arr-green)"/>
+<line x1="1101.4" y1="586.0" x2="1101.4" y2="666.0" stroke="#3A7440" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="1254.5" y1="500.0" x2="1254.5" y2="666.0" stroke="#B83227" stroke-width="1.1" stroke-dasharray="4 3"/>
+<line x1="1105.4" y1="603.0" x2="1250.5" y2="603.0" stroke="#3A7440" stroke-width="1.4" marker-start="url(#arr-green)" marker-end="url(#arr-green)"/>
+<text x="1178.0" y="629.0" class="body-sm" text-anchor="middle" style="fill:#3A7440">Stall hidden by overlap</text>
+<line x1="806.0" y1="702.0" x2="1256.0" y2="702.0" stroke="#526071" stroke-width="1.3" marker-end="url(#arr-slate)"/>
+<text x="1033.0" y="722.0" class="muted" text-anchor="middle">Execution Time (schematic)</text>
+</g>
+</svg>

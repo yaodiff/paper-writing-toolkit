@@ -17,9 +17,19 @@ Checks:
 """
 import argparse
 import json
+import math
+import os
 import re
 import sys
 import xml.etree.ElementTree as ET
+
+sys.dont_write_bytecode = True
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+if SCRIPT_DIR not in sys.path:
+    sys.path.insert(0, SCRIPT_DIR)
+
+from svg_css import Stylesheet
+from svg_path_geom import parse_svg_path
 
 
 # Emoji characters that silently disappear or turn into missing-glyph boxes in PowerPoint/LibreOffice
@@ -91,7 +101,69 @@ def estimate_text_width(text: str, font_size: float) -> float:
     return w
 
 
-import math
+def classify_font_stack(ff_raw: str):
+    """Return (primary_kind, has_cjk_mismatch) where primary_kind in ('serif','sans','mono','unset')."""
+    if not ff_raw or not ff_raw.strip():
+        return "unset", False
+    ff = ff_raw.lower()
+    tokens = [t.strip().strip("'\"") for t in ff.split(",") if t.strip()]
+    primary = "unset"
+    for tok in tokens:
+        if any(k in tok for k in ("courier", "consolas", "menlo", "monaco", "mono")):
+            primary = "mono"; break
+        if tok == "sans-serif" or any(k in tok for k in ("arial", "helvetica", "liberation sans", "dejavu sans", "noto sans", "pingfang", "yahei", "heiti")):
+            primary = "sans"; break
+        if tok == "serif" or any(k in tok for k in ("times", "liberation serif", "tinos", "georgia", "stix", "cambria", "dejavu serif", "noto serif", "songti", "simsun", "宋体")):
+            primary = "serif"; break
+    has_sans_cjk = any(any(k in tok for k in ("noto sans cjk", "source han sans", "pingfang", "yahei", "heiti", "微软雅黑")) for tok in tokens)
+    has_serif_cjk = any(any(k in tok for k in ("noto serif cjk", "source han serif", "songti", "simsun", "stsong", "宋体")) for tok in tokens)
+    mismatch = (primary == "serif" and has_sans_cjk) or (primary == "sans" and has_serif_cjk)
+    return primary, mismatch
+
+
+def sample_bezier_segments(ops, m, z, pid, steps=8):
+    """Convert normalized SVG path ops into (x1, y1, x2, y2, z, pid, is_straight) segments."""
+    out = []
+    px, py = 0.0, 0.0
+    sx, sy = 0.0, 0.0
+    for op in ops:
+        k = op[0]
+        if k == "M":
+            px, py = op[1], op[2]
+            sx, sy = px, py
+        elif k == "L":
+            nx, ny = op[1], op[2]
+            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
+            out.append((ax, ay, bx, by, z, pid, True))
+            px, py = nx, ny
+        elif k == "Q":
+            cx, cy, nx, ny = op[1], op[2], op[3], op[4]
+            prev = mat_apply(m, px, py)
+            for s in range(1, steps + 1):
+                t = s / steps; mt = 1.0 - t
+                qx = mt * mt * px + 2 * mt * t * cx + t * t * nx
+                qy = mt * mt * py + 2 * mt * t * cy + t * t * ny
+                cur = mat_apply(m, qx, qy)
+                out.append((prev[0], prev[1], cur[0], cur[1], z, pid, False))
+                prev = cur
+            px, py = nx, ny
+        elif k == "C":
+            c1x, c1y, c2x, c2y, nx, ny = op[1], op[2], op[3], op[4], op[5], op[6]
+            prev = mat_apply(m, px, py)
+            for s in range(1, steps + 1):
+                t = s / steps; mt = 1.0 - t
+                qx = mt**3 * px + 3 * mt**2 * t * c1x + 3 * mt * t**2 * c2x + t**3 * nx
+                qy = mt**3 * py + 3 * mt**2 * t * c1y + 3 * mt * t**2 * c2y + t**3 * ny
+                cur = mat_apply(m, qx, qy)
+                out.append((prev[0], prev[1], cur[0], cur[1], z, pid, False))
+                prev = cur
+            px, py = nx, ny
+        elif k == "Z":
+            if math.hypot(px - sx, py - sy) > 0.5:
+                ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, sx, sy)
+                out.append((ax, ay, bx, by, z, pid, True))
+            px, py = sx, sy
+    return out
 
 
 def parse_transform(tr: str):
@@ -215,6 +287,7 @@ def audit_svg(svg_path: str):
         return {"ok": False, "errors": [f"XML ParseError: {e}"], "warnings": [], "stats": {}}
 
     root = tree.getroot()
+    css = Stylesheet(root)
     class_fs = parse_css_font_sizes(root)
     vb = root.attrib.get("viewBox", "")
     parts = [float(x) for x in re.split(r"[\s,]+", vb.strip()) if x]
@@ -230,7 +303,12 @@ def audit_svg(svg_path: str):
     # segment tuple: (x1, y1, x2, y2, z, path_id, is_straight)
     segments = []
     images = 0
+    clip_uses = 0
     semantic_groups = 0
+    polygons = 0
+    curved_paths = 0
+    font_kinds = set()
+    cjk_mismatches = set()
     z_counter = 0
     path_counter = 0
 
@@ -239,19 +317,26 @@ def audit_svg(svg_path: str):
         z_counter += 1
         return z_counter
 
-    def walk(el, parent_m=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0), in_defs=False):
-        nonlocal images, semantic_groups, path_counter
+    def walk(el, parent_m=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0), inherited=None, in_defs=False):
+        nonlocal images, clip_uses, semantic_groups, path_counter, polygons, curved_paths
+        if inherited is None:
+            inherited = {}
         tag = strip_ns(el.tag)
         if tag in ("defs", "marker", "clipPath", "mask", "pattern"):
             in_defs = True
         if in_defs:
             return
+        if el.attrib.get("clip-path"):
+            clip_uses += 1
         m = mat_mul(parent_m, parse_transform(el.attrib.get("transform", "")))
+        st = css.resolve(el, inherited)
 
         if tag == "g" and el.attrib.get("id"):
             semantic_groups += 1
         elif tag == "image":
             images += 1
+        elif tag == "polygon":
+            polygons += 1
         elif tag == "rect":
             x = fnum(el.attrib.get("x"))
             y = fnum(el.attrib.get("y"))
@@ -272,7 +357,7 @@ def audit_svg(svg_path: str):
                 bx, by, bw, bh = transform_bbox(m, ex0 - rx0, ey0 - ry0, 2 * rx0, 2 * ry0)
                 ex, ey = bx + bw / 2.0, by + bh / 2.0
                 rx, ry = bw / 2.0, bh / 2.0
-                has_stroke = (el.attrib.get("stroke") or "none").strip().lower() not in ("none", "transparent")
+                has_stroke = (st.get("stroke") or "none").strip().lower() not in ("none", "transparent")
                 ellipses.append({
                     "cx": ex, "cy": ey, "rx": rx, "ry": ry,
                     "x": bx, "y": by, "w": bw, "h": bh,
@@ -285,53 +370,27 @@ def audit_svg(svg_path: str):
                 path_counter += 1
                 segments.append((x1, y1, x2, y2, next_z(), path_counter, True))
         elif tag == "path":
+            d = el.attrib.get("d", "")
+            ops = parse_svg_path(d)
+            if any(op[0] in ("C", "Q") for op in ops):
+                curved_paths += 1
             if el.attrib.get("marker-end") or el.attrib.get("marker-start") or el.attrib.get("data-connector") == "true":
-                d = el.attrib.get("d", "")
                 z = next_z()
                 path_counter += 1
-                pid = path_counter
-                nums = re.findall(r"[MLHVCSQTAZmlhvcsqtaz]|[-+]?[0-9]*\.?[0-9]+", d)
-                px, py = 0.0, 0.0
-                i, cmd = 0, ""
-                while i < len(nums):
-                    if len(nums[i]) == 1 and nums[i].isalpha():
-                        cmd = nums[i]; i += 1; continue
-                    try:
-                        if cmd == "M":
-                            px, py = float(nums[i]), float(nums[i+1]); i += 2; cmd = "L"
-                        elif cmd == "L":
-                            nx, ny = float(nums[i]), float(nums[i+1]); i += 2
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
-                            segments.append((ax, ay, bx, by, z, pid, True)); px, py = nx, ny
-                        elif cmd == "H":
-                            nx = float(nums[i]); i += 1
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, py)
-                            segments.append((ax, ay, bx, by, z, pid, True)); px = nx
-                        elif cmd == "V":
-                            ny = float(nums[i]); i += 1
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, px, ny)
-                            segments.append((ax, ay, bx, by, z, pid, True)); py = ny
-                        elif cmd == "A":
-                            nx, ny = float(nums[i+5]), float(nums[i+6]); i += 7
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
-                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
-                        elif cmd == "Q":
-                            nx, ny = float(nums[i+2]), float(nums[i+3]); i += 4
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
-                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
-                        elif cmd == "C":
-                            nx, ny = float(nums[i+4]), float(nums[i+5]); i += 6
-                            ax, ay = mat_apply(m, px, py); bx, by = mat_apply(m, nx, ny)
-                            segments.append((ax, ay, bx, by, z, pid, False)); px, py = nx, ny
-                        else:
-                            i += 1
-                    except (IndexError, ValueError):
-                        i += 1
+                segments.extend(sample_bezier_segments(ops, m, z, path_counter, steps=8))
         elif tag == "text":
-            fs = resolve_font_size(el, class_fs, 12.0)
-            anchor = el.attrib.get("text-anchor", "start")
+            fs = fnum(st.get("font-size"), resolve_font_size(el, class_fs, 12.0))
+            anchor = (st.get("text-anchor") or el.attrib.get("text-anchor") or "start").strip().lower()
             tx = fnum(el.attrib.get("x"))
             ty = fnum(el.attrib.get("y"))
+            fw_raw = str(st.get("font-weight", "400")).lower()
+            is_bold = fw_raw in ("bold", "600", "700", "800") or fnum(fw_raw, 400.0) >= 600.0
+            ff_raw = st.get("font-family", "")
+            fkind, fmismatch = classify_font_stack(ff_raw)
+            if fkind in ("serif", "sans"):
+                font_kinds.add(fkind)
+            if fmismatch:
+                cjk_mismatches.add(ff_raw)
             tspans = [c for c in el if strip_ns(c.tag) == "tspan"]
             has_multiline_tspan = any(("y" in ts.attrib or ("dy" in ts.attrib and "x" in ts.attrib)) for ts in tspans)
             lines = []
@@ -341,22 +400,25 @@ def audit_svg(svg_path: str):
                     tstr = "".join(ts.itertext()).strip()
                     if not tstr:
                         continue
+                    ts_st = css.resolve(ts, st)
                     lx = fnum(ts.attrib.get("x"), tx)
                     if "y" in ts.attrib:
                         cur_y = fnum(ts.attrib.get("y"))
                     elif "dy" in ts.attrib:
                         cur_y += fnum(ts.attrib.get("dy"))
                     raw_fs = ts.attrib.get("font-size")
-                    lfs = fs * fnum(raw_fs, 100.0) / 100.0 if (raw_fs and "%" in str(raw_fs)) else resolve_font_size(ts, class_fs, fs)
+                    lfs = fs * fnum(raw_fs, 100.0) / 100.0 if (raw_fs and "%" in str(raw_fs)) else fnum(ts_st.get("font-size"), fs)
+                    ts_fw = str(ts_st.get("font-weight", fw_raw)).lower()
+                    ts_bold = ts_fw in ("bold", "600", "700", "800") or fnum(ts_fw, 400.0) >= 600.0
                     h_sub, h_sup = detect_sub_sup(ts, tstr)
-                    lines.append((tstr, lx, cur_y, lfs, h_sub, h_sup))
+                    lines.append((tstr, lx, cur_y, lfs, h_sub, h_sup, ts_bold))
             else:
                 tstr = "".join(el.itertext()).strip()
                 if tstr:
                     h_sub, h_sup = detect_sub_sup(el, tstr)
-                    lines.append((tstr, tx, ty, fs, h_sub, h_sup))
+                    lines.append((tstr, tx, ty, fs, h_sub, h_sup, is_bold))
             z = next_z()
-            for tstr, lx, ly, lfs, h_sub, h_sup in lines:
+            for tstr, lx, ly, lfs, h_sub, h_sup, tbold in lines:
                 tw_l = estimate_text_width(tstr, lfs)
                 th_l = lfs * 1.15
                 bx_l = lx - tw_l / 2.0 if anchor == "middle" else (lx - tw_l if anchor == "end" else lx)
@@ -367,21 +429,75 @@ def audit_svg(svg_path: str):
                 _, ext_top, _, ext_h = transform_bbox(m, bx_l, ext_top_l, tw_l, ext_bot_l - ext_top_l)
                 texts.append({
                     "text": tstr, "x": bx, "y": by, "w": tw, "h": th, "fs": lfs, "z": z,
-                    "has_sub": h_sub, "has_sup": h_sup,
+                    "has_sub": h_sub, "has_sup": h_sup, "bold": tbold,
                     "ext_y": ext_top, "ext_h": ext_h,
                 })
 
         for child in el:
-            walk(child, m, in_defs)
+            walk(child, m, st, in_defs)
 
     walk(root)
 
     if images > 0:
         errors.append(f"Found {images} embedded <image> element(s); architecture SVGs must be 100% native vector.")
+    if clip_uses > 0:
+        errors.append(f"Found {clip_uses} clip-path usage(s); PowerPoint DrawingML does not support SVG <clipPath> clipping.")
     if len(texts) == 0:
         errors.append("No editable <text> elements found.")
     if semantic_groups < 2:
         warnings.append(f"Low semantic grouping ({semantic_groups} named <g id=...> groups); add layer groups for editability.")
+
+    # 0. Two-column paper readability (7 in = 504 pt full width), font consistency, bold restraint & anti-boxy checks
+    pt_scale = 504.0 / vw if vw > 0 else 1.0
+    fss_pt = sorted(t["fs"] * pt_scale for t in texts)
+    med_pt = fss_pt[len(fss_pt) // 2] if fss_pt else 0.0
+    min_pt = fss_pt[0] if fss_pt else 0.0
+    cell_re = re.compile(r"^[+-]?(?:\d+\.?\d*|\.\d+)%?$")
+    non_cell_list = [t for t in texts if not cell_re.match(t["text"].strip())]
+    non_cell_texts = len(non_cell_list)
+    bold_non_cell = sum(1 for t in non_cell_list if t.get("bold"))
+    bold_ratio = (bold_non_cell / non_cell_texts) if non_cell_texts else 0.0
+
+    if len(font_kinds) > 1:
+        errors.append(
+            f"Mixed font styles ({', '.join(sorted(font_kinds))}); use one single font set across the entire figure"
+        )
+    for bad_ff in sorted(cjk_mismatches):
+        errors.append(
+            f"Font stack mixes serif/sans-serif CJK ({bad_ff[:60]}); pair Times with Noto Serif CJK SC/Songti/SimSun, or use unified sans-serif"
+        )
+    if non_cell_texts >= 10:
+        if bold_ratio > 0.60:
+            errors.append(
+                f"Excessive bold text ({bold_ratio:.0%} of labels); reserve bold for panel titles and key module headers only"
+            )
+        elif bold_ratio > 0.45:
+            warnings.append(
+                f"High bold ratio ({bold_ratio:.0%} of labels); keep body, formulas, and cells at regular weight (400)"
+            )
+    if len(rects) >= 40 and curved_paths == 0 and polygons == 0:
+        errors.append(
+            f"Flat boxy layout ({len(rects)} rects, 0 curves, 0 polygons); use 3D/stacked blocks, trapezoids, or meaningful curved connectors"
+        )
+    elif len(rects) >= 25 and curved_paths == 0:
+        warnings.append(
+            f"No curved paths ({len(rects)} rects, 0 curves); consider smooth Bezier curves at fork/merge/feedback or signal plots"
+        )
+    if vw >= 900 and texts:
+        if med_pt < 4.0:
+            errors.append(
+                f"Text too small at two-column width (504pt): median {round(med_pt, 2):.1f}pt < 4.0pt "
+                f"(raise body/grid font sizes to >=15px on ~1300px canvas)"
+            )
+        elif med_pt < 5.2:
+            warnings.append(
+                f"Small median text at two-column width (504pt): {round(med_pt, 2):.1f}pt < 5.2pt "
+                f"(prefer ~1280-1320px canvas with 15-17px body text)"
+            )
+        if non_cell_texts > 120:
+            warnings.append(
+                f"High label density ({non_cell_texts} non-cell texts > 120); merge duplicate labels or trim prose"
+            )
 
     # 1. Canvas boundary & Emoji check
     for t in texts:
@@ -432,10 +548,15 @@ def audit_svg(svg_path: str):
                     errors.append(f"Sub/Sup vertical collision: '{a['text'][:26]}' <-> '{b['text'][:26]}' (sub/sup overlap {e_oy:.1f}px)")
 
     # 4. Connector crossing text check
+    reported_cross = set()
     for seg in segments:
-        for t in texts:
+        pid = seg[5]
+        for idx_t, t in enumerate(texts):
+            if (pid, idx_t) in reported_cross:
+                continue
             if seg_intersects_rect(seg[0], seg[1], seg[2], seg[3], t["x"], t["y"], t["w"], t["h"], pad=1.5):
                 errors.append(f"Connector arrow crosses text: '{t['text'][:28]}'")
+                reported_cross.add((pid, idx_t))
                 break
 
     # 5. Paint-order occlusion: later opaque rect or sphere covering an earlier <text>
@@ -521,8 +642,15 @@ def audit_svg(svg_path: str):
         "viewBox": [vw, vh],
         "stats": {
             "rects": len(rects),
+            "polygons": polygons,
+            "curved_paths": curved_paths,
             "ellipses": len(ellipses),
             "texts": len(texts),
+            "non_cell_texts": non_cell_texts,
+            "bold_ratio": round(bold_ratio, 3),
+            "font_style": "+".join(sorted(font_kinds)) or "unset",
+            "med_pt_2col": round(med_pt, 2),
+            "min_pt_2col": round(min_pt, 2),
             "connector_segments": len(segments),
             "semantic_groups": semantic_groups,
             "raster_images": images,
@@ -533,7 +661,7 @@ def audit_svg(svg_path: str):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Audit academic SVG for editability, overflow, overlap, occlusion, sub/sup collision, and collinear connectors.")
+    ap = argparse.ArgumentParser(description="Audit academic SVG for editability, overflow, overlap, occlusion, sub/sup collision, readability, and collinear connectors.")
     ap.add_argument("svgs", nargs="+", help="SVG file(s) to audit")
     ap.add_argument("--json", action="store_true", help="Output JSON")
     args = ap.parse_args()
@@ -547,7 +675,14 @@ def main():
             all_ok = False
         if not args.json:
             status = "PASS" if res["ok"] else "FAIL"
-            print(f"[{status}] {p} | texts={res['stats'].get('texts',0)} groups={res['stats'].get('semantic_groups',0)} errors={len(res['errors'])} warnings={len(res['warnings'])}")
+            st = res["stats"]
+            print(
+                f"[{status}] {p} | texts={st.get('texts',0)} (labels={st.get('non_cell_texts',0)}, bold={st.get('bold_ratio',0):.0%}) "
+                f"2col={st.get('med_pt_2col',0):.1f}pt(min {st.get('min_pt_2col',0):.1f}pt) "
+                f"geom=R{st.get('rects',0)}/P{st.get('polygons',0)}/C{st.get('curved_paths',0)} "
+                f"font={st.get('font_style','unset')} groups={st.get('semantic_groups',0)} "
+                f"errors={len(res['errors'])} warnings={len(res['warnings'])}"
+            )
             for e in res["errors"]:
                 print(f"  ERROR: {e}")
             for w in res["warnings"]:
