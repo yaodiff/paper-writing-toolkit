@@ -14,10 +14,7 @@ P=[]
 def rect(x,y,w,h,fc,lw=1.1,r=0,ec=INK,dash=False,z=2):P.append(("rect",x,y,w,h,fc,lw,r,ec,dash,z))
 def img(k,x,y,w,h,z=3):P.append(("img",k,x,y,w,h,z))
 def arr(*pts,lw=1.4,dash=False,head=True,c=INK):
-    if dash and head:  # 虚线身子 + 实线箭头，避免箭头被虚线切碎
-        (x0,y0),(x1,y1)=pts[-2:];L=((x1-x0)**2+(y1-y0)**2)**.5;q=(x1-(x1-x0)*.13/L,y1-(y1-y0)*.13/L)
-        P.append(("arr",(*pts[:-1],q),lw,True,False,c));P.append(("arr",(q,pts[-1]),lw,False,True,c))
-    else:P.append(("arr",pts,lw,dash,head,c))
+    P.append(("arr",pts,lw,dash,head,c))
 def txt(s,x,y,sz=12,ha="center",va="center",rot=0,it=False,b=False,c=INK):P.append(("txt",s,x,y,sz,ha,va,rot,it,b,c))
 def circ(x,y,r,s,fc="white"):P.append(("circ",x,y,r,fc));txt(s,x,y,12)
 cm=colormaps["YlGnBu_r"]
@@ -104,7 +101,13 @@ arr((px+.13,yt),(hx-.01,yt),lw=1.1)
 # ---------- matplotlib ----------
 def mpl():
     f=plt.figure(figsize=(FW,FH));a=f.add_axes([0,0,1,1]);a.set_xlim(0,FW);a.set_ylim(0,FH);a.axis("off");T=[]
-    for i,p in enumerate(P):
+    Q=[]
+    for p in P:  # matplotlib 会把箭头一起切成虚线，这里拆成虚线身子 + 实线箭头；PPT 里仍是一根完整的线
+        if p[0]=="arr" and p[3] and p[4]:
+            _,pts,lw,_d,_h,c=p;(x0,y0),(x1,y1)=pts[-2:];L=((x1-x0)**2+(y1-y0)**2)**.5;q=(x1-(x1-x0)*.13/L,y1-(y1-y0)*.13/L)
+            Q+=[("arr",(*pts[:-1],q),lw,True,False,c),("arr",(q,pts[-1]),lw,False,True,c)]
+        else:Q.append(p)
+    for i,p in enumerate(Q):
         z=2+i*.01
         if p[0]=="rect":
             _,x,y,w,h,fc,lw,r,ec,dash,_z=p

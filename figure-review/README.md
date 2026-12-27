@@ -35,4 +35,4 @@ python3 figure-review/examples/unet/draw_unet.py /tmp/unet
 
 另一张 [MAE 初稿](examples/mae_ai_draft.png)写着遮 75%，16 格里只遮了 10 格；右下角原图是树林，遮完却露出蓝天。
 
-重画的图也由 AI 写代码完成，再逐处核对。PPT 还没在 PowerPoint 或 WPS 里打开检查过。
+重画的图也由 AI 写代码完成，再逐处核对。PPT 在 Mac 版 WPS 里试过：显示正常，改字、改色、挪箭头后保存，重新打开都在。没在 PowerPoint 里试过。
