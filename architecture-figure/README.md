@@ -54,6 +54,8 @@ mkdir -p ~/.claude/skills && cp -r skill ~/.claude/skills/paper-architecture-fig
 mkdir -p ~/.agents/skills && cp -r skill ~/.agents/skills/paper-architecture-figure
 ```
 
+想一次装齐仓库里的 5 个 Skill，见[首页的安装说明](../README.md#安装-skill)。
+
 需要 Python 3.8+，全部脚本只用标准库。导出 PNG 需要系统装有 Chrome / Chromium、`rsvg-convert` 或 Inkscape 之一。
 
 ## 使用

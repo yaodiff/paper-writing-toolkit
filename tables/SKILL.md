@@ -163,7 +163,7 @@ description: 为计算机、生物、材料方向的学术论文设计主结果�
 ## 6. 工作流程（AI 助手执行步骤）
 
 1. **确认目标模板**：问清/查找目标会议或期刊的官方模板与作者须知；未确认前按通用建议，并在交付物中标注待核对项。
-2. **收集真实数据与口径**：向作者索取每个数字的来源、n、重复单元、误差类型、检验方法；缺失项写 `[填：缺失口径]`，不补造。本模块的样本统计见 [`../research/findings.md`](../research/findings.md)，只用于说明常见做法，不替代作者自己的数据。
+2. **收集真实数据与口径**：向作者索取每个数字的来源、n、重复单元、误差类型、检验方法；缺失项写 `[填：缺失口径]`，不补造。本模块的样本统计见 [`../research/findings.md`](https://github.com/yaodiff/paper-writing-toolkit/blob/main/research/findings.md)，只用于说明常见做法，不替代作者自己的数据。
 3. **选表型**：主结果表 / 消融表 / 效率表 / 生物材料多条件表；确定行列与分组。
 4. **计算与核对**：由原始数据计算 mean±std、绝对差、相对提升（注明分母）、显著性；用未舍入值计算后再统一显示精度。
 5. **套模板**：复制 `templates/main_results.tex` 或 `templates/ablation.tex`，替换占位；图注参考 `templates/caption_examples.md`。
@@ -175,7 +175,7 @@ description: 为计算机、生物、材料方向的学术论文设计主结果�
 ## 7. 占位符约定
 
 - `[填：说明]`：作者需要用自己的实验数据填写的位置，写清需要什么、如何计算、分母与口径。LaTeX 模板宏为兼容无中文字体的 XeTeX/Tectonic 输出 `[FILL: 说明]`，二者是同一类作者空位；投稿前必须替换。
-- 本次论文调研结论已统一写入 [`../research/findings.md`](../research/findings.md)；模板中的表格规则引用结论即可，不再保留待替换的调研统计占位。`{{STAT:...}}` 仅作为检查脚本识别占位符的语法示例。
+- 本次论文调研结论已统一写入 [`../research/findings.md`](https://github.com/yaodiff/paper-writing-toolkit/blob/main/research/findings.md)；模板中的表格规则引用结论即可，不再保留待替换的调研统计占位。`{{STAT:...}}` 仅作为检查脚本识别占位符的语法示例。
 - `{{DATASET}}`、`{{METHOD}}`、`{{BASELINE}}` 等：需要替换的名称占位。
 - 占位符在定稿前必须全部处理：替换为真实值，或删除该主张/该列。**禁止把占位符留在投稿稿中**。
 

@@ -20,8 +20,10 @@
 | 理清贡献和章节 | [`sections/`](sections/) | 标题、摘要、引言、相关工作、方法、实验、局限的写法和虚构例子 |
 | 画开题技术路线图 | [`roadmap-template/`](roadmap-template/) | 两套可编辑 PPT 骨架，中英文各一份 |
 | 画方法图、架构图 | [`architecture-figure/`](architecture-figure/) | 可编辑 SVG / PPTX / PNG、Skill 和六个方向的示例 |
+| 做图形摘要 | [`graphical-abstract/`](graphical-abstract/) | 先选结论再画的步骤、五个专业的改前改后 |
 | 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比和多方法颜色示例 |
 | 整理表格和图注 | [`tables/`](tables/) | LaTeX 模板、数值标记、提升量写法和图注好坏对照 |
+| 交图前核对 | [`figure-review/`](figure-review/) | 结构图核对表、8 个容易写过头的词、拿 CSV 核图注的脚本、可编辑的 U-Net |
 | 投稿前先查内容 | [`checklist/REJECTION_PRECHECK.md`](checklist/REJECTION_PRECHECK.md) | 十分钟八项自审：验证、贡献、范围、对比、正确性和可读性 |
 | 投稿前查格式 | [`checklist/`](checklist/) | 完整人工清单和可运行的占位符、引用、图片检查脚本 |
 | 回复审稿意见 | [`rebuttal/`](rebuttal/) | 一页要点和 11 类中英回复模板 |
@@ -38,9 +40,33 @@ git clone https://github.com/yaodiff/paper-writing-toolkit.git
 cd paper-writing-toolkit
 ```
 
-### 架构图 Skill
+### 安装 Skill
 
-Skill 源码在根目录的 [`skill/`](skill/)，可编辑示例在 [`examples/`](examples/)。Claude Code 和 Codex 的安装命令见 [架构图使用说明](architecture-figure/README.md#安装)。
+仓库里有 5 个给 AI 助手用的 Skill，一条命令全装上：
+
+```bash
+sh install.sh                    # Claude Code
+sh install.sh ~/.agents/skills   # Codex 等
+```
+
+| Skill | 什么时候用 | 源码 |
+|---|---|---|
+| `paper-architecture-figure` | 从文字、代码画方法图、架构图 | [`skill/`](skill/) |
+| `paper-graphical-abstract` | 做图形摘要，或者改掉 PPT 味 | [`graphical-abstract/`](graphical-abstract/) |
+| `paper-result-figures` | 柱状图、折线图、热力图重画 | [`result-figures/`](result-figures/) |
+| `paper-tables-captions` | 主结果表、消融表、图注 | [`tables/`](tables/) |
+| `paper-figure-review` | 交图前查错，查图注有没有写过头 | [`figure-review/`](figure-review/) |
+
+只想装一个，就把对应目录复制过去，目录名改成表里的 Skill 名。遇到同名目录，脚本会停下，不覆盖。架构图的可编辑示例在 [`examples/`](examples/)，用法见[架构图使用说明](architecture-figure/README.md)。
+
+### 核对图注
+
+```bash
+python3 figure-review/scripts/check_claim.py trend \
+  figure-review/examples/captions/auto_mpg.csv --x model_year --y mpg
+```
+
+会列出哪几年是回落的。占比、分组方向和样本数的查法见 [8 个容易写过头的词](figure-review/references/caption-words.md)。
 
 ### 结果图
 
@@ -76,7 +102,7 @@ Markdown 文件可直接复制到论文目录；`sections/` 按章节顺序阅�
 
 ## 效果图
 
-以下示例数据均为虚构。架构图有六个方向的完整示例：
+下面的架构图、结果图和表格示例，数据均为虚构；`figure-review/` 和 `graphical-abstract/` 用的是公开数据或自己跑的仿真，来源写在各自目录里。架构图有六个方向的完整示例：
 
 | 视觉与多模态 | 大模型与智能体 |
 |---|---|

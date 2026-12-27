@@ -1,0 +1,5 @@
+matplotlib
+numpy
+Pillow
+python-pptx
+scipy  # 只有 train_unet.py 用到
