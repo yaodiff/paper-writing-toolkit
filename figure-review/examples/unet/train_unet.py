@@ -194,7 +194,7 @@ class MaxPool2x2:
         return (dout[:, :, :, None, :, None] * self.mask).reshape(N, C, H, W)
 
 
-class Up2x2Conv:
+class UpsampleConv:
     def __init__(self, cin, cout, rng):
         self.conv = Conv2d(cin, cout, k=3, rng=rng)
 
@@ -252,13 +252,13 @@ class TinyUNet:
         self.p4 = MaxPool2x2()
         self.bot = DoubleConvBN(c4, c5, rng)
 
-        self.up4 = Up2x2Conv(c5, c4, rng)
+        self.up4 = UpsampleConv(c5, c4, rng)
         self.dec4 = DoubleConvBN(c4 * 2, c4, rng)
-        self.up3 = Up2x2Conv(c4, c3, rng)
+        self.up3 = UpsampleConv(c4, c3, rng)
         self.dec3 = DoubleConvBN(c3 * 2, c3, rng)
-        self.up2 = Up2x2Conv(c3, c2, rng)
+        self.up2 = UpsampleConv(c3, c2, rng)
         self.dec2 = DoubleConvBN(c2 * 2, c2, rng)
-        self.up1 = Up2x2Conv(c2, c1, rng)
+        self.up1 = UpsampleConv(c2, c1, rng)
         self.dec1 = DoubleConvBN(c1 * 2, c1, rng)
         self.head = Conv2d(c1, n_classes, k=1, rng=rng)
 

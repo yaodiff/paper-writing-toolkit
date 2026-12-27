@@ -66,14 +66,18 @@ for s in [3,2,1,0]:
 last=w0+qq
 # 输出
 ox=last+.88
-rect(last+.27,Y[0]-.5,.32,1.0,YEL);txt("Conv 1×1",last+.43,Y[0],12,rot=90)
+rect(last+.27,Y[0]-.5,.32,1.0,YEL);txt("1×1, K = 3",last+.43,Y[0],11,rot=90)
 arr((last+.03,Y[0]),(last+.26,Y[0]));arr((last+.6,Y[0]),(ox-.02,Y[0]))
 rect(ox,Y[0]-.56,1.12,1.12,"white");img("pred",ox,Y[0]-.56,1.12,1.12)
-txt("Prediction",ox+.56,Y[0]+.72,13);txt("3×128×128",ox+.56,Y[0]-.68,10.5)
+txt("Argmax mask",ox+.56,Y[0]+.72,12);txt("128×128",ox+.56,Y[0]-.68,10.5)
 for i,(n,c) in enumerate([("background","#141828"),("nucleus","#5B9BD5"),("boundary","#F49650")]):
     yy=Y[0]-.92-.2*i;rect(ox+.1,yy-.06,.13,.13,c,.7);txt(n,ox+.3,yy,10.5,ha="left")
 txt("skip connection (copy)",(enc[0][1]+enc[0][3]+cx)/2,Y[0]+.13,11,it=True)
-txt("(a)",.32,Y[0]-1.2,13)
+txt("(a)  Tiny U-Net",.20,4.34,12,ha="left")
+txt("Pool: 2×2, stride 2",.20,4.03,11,ha="left")
+txt("C: concatenate",.20,3.78,11,ha="left")
+txt("Scores: 3×128×128",13.57,3.80,11,ha="right")
+txt("Mask: argmax over classes",13.57,3.55,11,ha="right")
 # (b) Conv Block 放大
 bx0,by0=.2,.42;bw,bh=2.95,1.5
 rect(bx0,by0,bw,bh,"#EDF3FA",1.0,r=.08)
@@ -86,12 +90,12 @@ for i,(n,c) in enumerate([("Conv 3×3",BLUE),("BN",YEL),("ReLU",RED)]*2):
     arr((xx+.15,by0+bh/2),((nx-.13) if i<5 else bx0+bw-.04,by0+bh/2),lw=1.1);xx=nx
 # (c) 拼接放大
 cx0,cy0=9.45,.42;cw,chh=4.15,1.45
-rect(cx0,cy0,cw,chh,"#EEF6E9",1.0,r=.08);txt("(c)  Up-sample and concatenate",cx0+cw/2,cy0-.2,13)
+rect(cx0,cy0,cw,chh,"#EEF6E9",1.0,r=.08);txt("(c)  Nearest ×2, 3×3 conv, then concatenate",cx0+cw/2,cy0-.2,11.5)
 yt,yb=cy0+1.08,cy0+.42
 def bar(x,y,w,c,s,sub):rect(x,y-.17,w,.34,c,1.0);txt(s,x+w/2,y,11);txt(sub,x+w/2,y-.27,9.5)
 bar(cx0+.15,yt,.75,PUR,"encoder","48×16×16")
 bar(cx0+.15,yb,.75,ORANGE,"bottom","96×8×8")
-rect(cx0+1.25,yb-.17,.92,.34,YEL,1.0);txt("Up-conv 2×2",cx0+1.71,yb,10.5);txt("48×16×16",cx0+1.71,yb-.27,9.5)
+rect(cx0+1.25,yb-.17,.92,.34,YEL,1.0);txt("Up ×2",cx0+1.71,yb+.075,9.5);txt("Conv 3×3",cx0+1.71,yb-.075,9.5);txt("48×16×16",cx0+1.71,yb-.27,9.5)
 arr((cx0+.91,yb),(cx0+1.24,yb),lw=1.1)
 px=cx0+2.5;circ(px,yt,.12,"C")
 arr((cx0+.91,yt),(px-.13,yt),dash=True,lw=1.1);arr((cx0+2.18,yb),(px,yb),(px,yt-.13),lw=1.1)
