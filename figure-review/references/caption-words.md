@@ -24,6 +24,8 @@ python3 scripts/check_claim.py groups examples/captions/penguins.csv --x bill_le
 python3 scripts/check_claim.py unit   examples/captions/voice_recordings.csv --id subject
 ```
 
+`share` 数的是行。同一个人测了多次，要先整理成一人一行再数，否则「大多数患者」会变成「大多数记录」。
+
 四份真实数据的结果：
 
 | 数据 | 容易写成 | 算出来 |
