@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40mm" height="25.60000mm" viewBox="0 0 250 160">
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="3.4" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 0,5Z" fill="#080b0e"/></marker><marker id="back" markerWidth="5" markerHeight="4" refX="0.2" refY="2" orient="auto"><path d="M5,0 L0,2 5,4Z" fill="#080b0e"/></marker></defs>
+<g id="Microscope-objective" transform="translate(125 105) scale(1.48)">
+<path d="M-13,-54 H13 L24,-31 V10 H-24 V-31Z" fill="#d6e2ea" stroke="#13191e" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-15" y="-59" width="30" height="8" rx="0" fill="#476071" stroke="#13191e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-26" y="-16" width="52" height="16" rx="0" fill="#476071" stroke="#13191e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="-21" y1="-12" x2="-21" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="-15" y1="-12" x2="-15" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="-9" y1="-12" x2="-9" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="-3" y1="-12" x2="-3" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="3" y1="-12" x2="3" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="9" y1="-12" x2="9" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="15" y1="-12" x2="15" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="21" y1="-12" x2="21" y2="-4" fill="none" stroke="#d6e2ea" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-21" y="10" width="42" height="8" rx="0" fill="#8da6b8" stroke="#13191e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-17" y="18" width="34" height="6" rx="0" fill="#214f70" stroke="#13191e" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="-17" y1="-29" x2="17" y2="-29" fill="none" stroke="#dd783f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="141.50391mm" viewBox="0 0 1280 1035">
+<defs><marker id="end" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#101519"/></marker><marker id="start" refX="0" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M5 0L0 2.5L5 5Z" fill="#101519"/></marker></defs>
+<g id="node-survey-1">
+<rect x="793" y="21.5" width="462" height="65" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M803 21.5 L1245 21.5 Q1255 21.5 1255 31.5 L1255 76.5 Q1255 86.5 1245 86.5 L803 86.5 Q793 86.5 793 76.5 L793 31.5 Q793 21.5 803 21.5 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1024" y="62.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">LUCAS SOC/LC point data</text>
+</g>
+<g id="node-eco-2">
+<rect x="793" y="102.5" width="462" height="65" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M803 102.5 L1245 102.5 Q1255 102.5 1255 112.5 L1255 157.5 Q1255 167.5 1245 167.5 L803 167.5 Q793 167.5 793 157.5 L793 112.5 Q793 102.5 803 102.5 Z" fill="#D9EAFF" stroke="#245C97" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1024" y="143.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">EcoDataCube Landsat component</text>
+</g>
+<g id="node-ours-3">
+<rect x="793" y="183.5" width="462" height="65" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M803 183.5 L1245 183.5 Q1255 183.5 1255 193.5 L1255 238.5 Q1255 248.5 1245 248.5 L803 248.5 Q793 248.5 793 238.5 L793 193.5 Q793 183.5 803 183.5 Z" fill="#FAD9D6" stroke="#A0353A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1024" y="224.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">This data cube</text>
+</g>
+<g id="node-overlay-4">
+<rect x="345.5" y="59.5" width="243" height="151" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M345.5 135 L467 59.5 L588.5 135 L467 210.5 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="467" y="143.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Overlay</text>
+</g>
+<g id="node-combined-5">
+<rect x="25" y="90" width="254" height="90" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M35 90 L269 90 Q279 90 279 100 L279 170 Q279 180 269 180 L35 180 Q25 180 25 170 L25 100 Q25 90 35 90 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="143.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Training dataset</text>
+</g>
+<g id="node-split-6">
+<rect x="24" y="260" width="256" height="168" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M24 344 L152 260 L280 344 L152 428 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="336.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Train-test</text>
+<text x="152" y="368.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">split</text>
+</g>
+<g id="node-test-7">
+<rect x="341" y="299" width="252" height="90" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M351 299 L583 299 Q593 299 593 309 L593 379 Q593 389 583 389 L351 389 Q341 389 341 379 L341 309 Q341 299 351 299 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="467" y="336.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Dataset for</text>
+<text x="467" y="368.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">testing</text>
+</g>
+<g id="node-train-8">
+<rect x="25" y="497" width="254" height="90" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M35 497 L269 497 Q279 497 279 507 L279 577 Q279 587 269 587 L35 587 Q25 587 25 577 L25 507 Q25 497 35 497 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="534.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Dataset for</text>
+<text x="152" y="566.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">training</text>
+</g>
+<g id="node-fit-9">
+<rect x="36" y="668.5" width="232" height="163" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 750 L152 668.5 L268 750 L152 831.5 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="152" y="758.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Train model</text>
+</g>
+<g id="node-carbon-10">
+<rect x="349.5" y="488" width="305" height="108" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.5 488 L644.5 488 Q654.5 488 654.5 498 L654.5 586 Q654.5 596 644.5 596 L359.5 596 Q349.5 596 349.5 586 L349.5 498 Q349.5 488 359.5 488 Z" fill="#FAD9D6" stroke="#A0353A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-carbon-lhs" x="350.5" y="539" width="6" height="6" fill="#FAD9D6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-carbon-rhs" x="647.5" y="539" width="6" height="6" fill="#FAD9D6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="534.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">SOC regression model</text>
+<text x="502" y="566.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">using this data cube</text>
+</g>
+<g id="node-land-11">
+<rect x="349.5" y="696" width="305" height="108" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.5 696 L644.5 696 Q654.5 696 654.5 706 L654.5 794 Q654.5 804 644.5 804 L359.5 804 Q349.5 804 349.5 794 L349.5 706 Q349.5 696 359.5 696 Z" fill="#FAD9D6" stroke="#A0353A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-land-lhs" x="350.5" y="747" width="6" height="6" fill="#FAD9D6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-analysis" x="647.5" y="729" width="6" height="6" fill="#FAD9D6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-comparison" x="647.5" y="765" width="6" height="6" fill="#FAD9D6" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="742.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">LC classification model</text>
+<text x="502" y="774.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">using this data cube</text>
+</g>
+<g id="node-baseline-12">
+<rect x="349.5" y="904" width="305" height="108" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M359.5 904 L644.5 904 Q654.5 904 654.5 914 L654.5 1002 Q654.5 1012 644.5 1012 L359.5 1012 Q349.5 1012 349.5 1002 L349.5 914 Q349.5 904 359.5 904 Z" fill="#D9EAFF" stroke="#245C97" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-baseline-lhs" x="350.5" y="955" width="6" height="6" fill="#D9EAFF" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-baseline-rhs" x="647.5" y="955" width="6" height="6" fill="#D9EAFF" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="502" y="950.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">LC classification model</text>
+<text x="502" y="982.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">using EcoDataCube</text>
+</g>
+<g id="node-importance-13">
+<rect x="728" y="542" width="320" height="208" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M728 646 L888 542 L1048 646 L888 750 Z" fill="#FAD9D6" stroke="#A0353A" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="888" y="638.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Analyze feature</text>
+<text x="888" y="670.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">importance</text>
+</g>
+<g id="node-compare-14">
+<rect x="905.5" y="748" width="349" height="212" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M905.5 854 L1080 748 L1254.5 854 L1080 960 Z" fill="#FFF0CC" stroke="#976725" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1080" y="846.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">Compare model</text>
+<text x="1080" y="878.32" font-family="'Times New Roman','Liberation Serif',Times,serif" font-size="26" fill="#172934" text-anchor="middle" font-weight="normal">performance</text>
+</g>
+<g id="node-inputs-15">
+<rect x="673" y="52.4" width="22" height="165.2" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M695 54 L683 54 L683 216 L695 216" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="673" y="133.4" width="22" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-inputs-top" x="693.4" y="52.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-inputs-base" x="693.4" y="214.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-inputs-tip" x="671.4" y="133.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-inputs-middle" x="681.4" y="133.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="node-models-16">
+<rect x="308" y="540.4" width="22" height="419.2" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330 542 Q318 542 318 556 L318 737 Q318 750 308 750 Q318 750 318 763 L318 944 Q318 958 330 958" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-models-top" x="328.4" y="540.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-models-base" x="328.4" y="956.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-models-tip" x="306.4" y="748.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-models-middle" x="306.4" y="748.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="node-feature-17">
+<rect x="680" y="540.4" width="22" height="193.2" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 542 Q692 542 692 556 L692 633 Q692 646 702 646 Q692 646 692 659 L692 718 Q692 732 680 732" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-feature-top" x="678.4" y="540.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-feature-base" x="678.4" y="730.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-feature-tip" x="700.4" y="644.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="node-performance-18">
+<rect x="680" y="766.4" width="22" height="193.2" fill="none" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680 768 Q692 768 692 782 L692 841 Q692 854 702 854 Q692 854 692 867 L692 944 Q692 958 680 958" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-performance-top" x="678.4" y="766.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-performance-base" x="678.4" y="956.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-performance-tip" x="700.4" y="852.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="node-validation-19">
+<rect x="886.4" y="342.4" width="195.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-to-importance" x="886.4" y="342.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+<rect id="anchor-to-compare" x="1078.4" y="342.4" width="3.2" height="3.2" fill="#101519" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<path d="M793 54 L696.6 54" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M793 135 L684.6 135" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M793 216 L696.6 216" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M671.4 135 L588.5 135" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M345.5 135 L279 135" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M152 180 L152 260" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M280 344 L341 344" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M152 428 L152 497" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M152 587 L152 668.5" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M268 750 L306.4 750" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M331.6 542 L350.5 542" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M309.6 750 L350.5 750" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M331.6 958 L350.5 958" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M593 344 L886.4 344" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M888 345.6 L888 542" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M1080 345.6 L1080 748" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M653.5 542 L678.4 542" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M653.5 732 L678.4 732" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M703.6 646 L728 646" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+<path d="M653.5 768 L678.4 768" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M653.5 958 L678.4 958" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M703.6 854 L905.5 854" fill="none" stroke="#101519" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#end)"/>
+</svg>

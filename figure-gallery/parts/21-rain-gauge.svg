@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28mm" height="23.33333mm" viewBox="0 0 120 100">
+<defs><marker id="end" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#101519"/></marker><marker id="start" refX="0" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M5 0L0 2.5L5 5Z" fill="#101519"/></marker></defs>
+<g id="rain_gauge-1">
+<rect x="55" y="75" width="10" height="19" fill="#425E6D" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M33 23 L87 23 L87 78 Q60 88 33 78 Z" fill="#BDC9CF" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M36 26 L57 46 L57 54 L63 54 L63 46 L85 26 Z" fill="#CDE6F3" stroke="#425E6D" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="60" cy="23" rx="27" ry="6" fill="#E1F5FB" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 20 Q60 26 80 20" fill="none" stroke="#245B93" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="36" y="54" width="48" height="22" fill="#F6F7EC" stroke="#425E6D" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M40 59 L58 67 L77 58 L67 71 L51 71 Z" fill="#E69D46" stroke="#172934" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="59" cy="68" rx="3" ry="3" fill="#425E6D" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M42 6 L40 14" fill="none" stroke="#245B93" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59 3 L57 11" fill="none" stroke="#245B93" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 5 L74 13" fill="none" stroke="#245B93" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

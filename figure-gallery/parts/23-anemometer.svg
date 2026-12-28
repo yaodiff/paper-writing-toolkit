@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28mm" height="23.33333mm" viewBox="0 0 120 100">
+<defs><marker id="end" refX="5" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#101519"/></marker><marker id="start" refX="0" refY="2.5" markerWidth="5" markerHeight="5" orient="auto"><path d="M5 0L0 2.5L5 5Z" fill="#101519"/></marker></defs>
+<g id="anemometer-1">
+<rect x="56" y="40" width="8" height="52" fill="#A6B8C0" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="49" y="44" width="22" height="15" fill="#DCA958" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 41 L60 14" fill="none" stroke="#172934" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 41 L22 59" fill="none" stroke="#172934" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M60 41 L97 56" fill="none" stroke="#172934" stroke-width="3.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 15 Q53 -2 73 10 L73 23 Q56 29 47 15 Z" fill="#425E6D" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="72" cy="16" rx="4" ry="7" fill="#CDE6F3" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M9 50 Q4 70 21 73 Q39 75 36 57 Z" fill="#425E6D" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="22" cy="54" rx="14" ry="4" fill="#CDE6F3" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 61 Q82 44 99 42 Q115 43 112 53 Z" fill="#425E6D" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84 61 Q94 54 112 53 Q103 61 84 61 Z" fill="#CDE6F3" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="60" cy="40" rx="7" ry="7" fill="#E69D46" stroke="#12212A" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>

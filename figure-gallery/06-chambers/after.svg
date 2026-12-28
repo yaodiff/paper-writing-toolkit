@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="175mm" height="138.54167mm" viewBox="0 0 1440 1140">
+<defs><marker id="tip" markerWidth="5" markerHeight="5" refX="3.4" refY="2.5" orient="auto"><path d="M0,0 L5,2.5 0,5Z" fill="#080b0e"/></marker><marker id="back" markerWidth="5" markerHeight="4" refX="0.2" refY="2" orient="auto"><path d="M5,0 L0,2 5,4Z" fill="#080b0e"/></marker></defs>
+<rect x="0" y="0" width="1440" height="1140" rx="0" fill="#ffffff" stroke="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="c-title">
+<text x="30" y="62" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="700" font-style="normal" font-size="46" fill="#13191e" text-anchor="start">c</text>
+<text x="409.5" y="60" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="37" fill="#13191e" text-anchor="middle">Single-chambered</text>
+</g>
+<g id="c-upper-axes">
+<rect x="137" y="100" width="545" height="340" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="449" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">0</text>
+<line x1="137" y1="426.4" x2="142" y2="426.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="412.8" x2="142" y2="412.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="399.2" x2="142" y2="399.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="385.6" x2="142" y2="385.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="381" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">100</text>
+<line x1="137" y1="372" x2="147" y2="372" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="358.4" x2="142" y2="358.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="344.8" x2="142" y2="344.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="331.2" x2="142" y2="331.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="317.6" x2="142" y2="317.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="313" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">200</text>
+<line x1="137" y1="304" x2="147" y2="304" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="290.4" x2="142" y2="290.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="276.8" x2="142" y2="276.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="263.2" x2="142" y2="263.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="249.6" x2="142" y2="249.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="245" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">300</text>
+<line x1="137" y1="236" x2="147" y2="236" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="222.4" x2="142" y2="222.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="208.8" x2="142" y2="208.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="195.2" x2="142" y2="195.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="181.6" x2="142" y2="181.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="177" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">400</text>
+<line x1="137" y1="168" x2="147" y2="168" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="154.4" x2="142" y2="154.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="140.8" x2="142" y2="140.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="127.2" x2="142" y2="127.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="113.6" x2="142" y2="113.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="109" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">500</text>
+<text x="137" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0</text>
+<line x1="155.167" y1="440" x2="155.167" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="173.333" y1="440" x2="173.333" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="191.5" y1="440" x2="191.5" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="209.667" y1="440" x2="209.667" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227.833" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.2</text>
+<line x1="227.833" y1="440" x2="227.833" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="246" y1="440" x2="246" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="264.167" y1="440" x2="264.167" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="282.333" y1="440" x2="282.333" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300.5" y1="440" x2="300.5" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="318.667" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.4</text>
+<line x1="318.667" y1="440" x2="318.667" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="336.833" y1="440" x2="336.833" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="355" y1="440" x2="355" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="373.167" y1="440" x2="373.167" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="391.333" y1="440" x2="391.333" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="409.5" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.6</text>
+<line x1="409.5" y1="440" x2="409.5" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="427.667" y1="440" x2="427.667" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="445.833" y1="440" x2="445.833" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="464" y1="440" x2="464" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="482.167" y1="440" x2="482.167" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500.333" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.8</text>
+<line x1="500.333" y1="440" x2="500.333" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="518.5" y1="440" x2="518.5" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="536.667" y1="440" x2="536.667" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="554.833" y1="440" x2="554.833" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="573" y1="440" x2="573" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="591.167" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1</text>
+<line x1="591.167" y1="440" x2="591.167" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="609.333" y1="440" x2="609.333" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="627.5" y1="440" x2="627.5" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="645.667" y1="440" x2="645.667" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="663.833" y1="440" x2="663.833" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="682" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1.2</text>
+<text x="409.5" y="521" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle">Displacement (mm)</text>
+<text x="45" y="270" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle" transform="rotate(-90 45 270)">Load (N)</text>
+<rect x="434" y="117" width="228" height="48" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="150" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="31" fill="#13191e" text-anchor="middle"><tspan font-style="italic">t/D</tspan> = 0.00877</text>
+</g>
+<g id="c-upper-curves">
+<g id="c-upper-Original">
+<path d="M137.00000,440.00000 142.90417,435.91524 149.26250,423.37808 156.07500,412.46136 163.34167,402.37560 171.06250,392.47276 178.32917,383.07312 186.05000,374.30588 192.40833,366.73612 198.76667,360.32100 205.12500,354.74772 210.57500,350.22028 216.47917,346.16612 221.02083,342.23980 226.47083,337.92588 231.46667,332.81704 236.46250,327.29748 242.82083,321.44132 248.27083,315.72796 254.17500,310.30156 260.07917,304.94860 265.98333,299.63100 272.34167,294.40180 278.70000,289.22768 284.60417,285.12320 290.96250,281.73884 296.86667,279.14192 301.86250,277.10736 307.31250,275.18500 313.21667,272.38612 319.12083,271.45996 324.57083,271.03768 329.56667,270.19244 335.47083,269.02556 340.01250,267.93280 345.00833,267.16916 350.45833,266.41708 356.36250,265.61468 361.81250,264.59536 367.71667,263.27752 373.16667,262.59140 379.07083,261.95220 385.42917,261.38644 391.33333,261.09948 397.23750,260.66564 403.59583,260.14952 409.95417,259.88228 415.85833,260.07200 421.30833,260.37868 427.66667,260.55684 432.66250,260.48680 438.56667,260.71188 442.65417,260.65748 448.55833,259.96796 453.10000,259.42872 458.55000,259.07648 464.00000,258.51820 469.45000,257.84772 474.44583,257.49480 480.35000,257.13848 485.80000,256.89776 491.70417,255.86280 498.06250,254.65784 503.96667,253.99892 510.32500,253.73100 516.22917,253.94044 523.49583,253.76228 528.94583,253.92140 534.39583,254.12268 540.30000,254.27024 546.20417,253.93296 551.20000,253.56032 556.19583,253.59160 561.64583,253.19652 566.18750,252.96396 571.63750,252.50632 577.08750,251.76988 581.62917,252.32000 586.17083,255.22700 588.89583,259.04928 590.25833,263.19252 590.25833,268.14632 590.71250,272.59964 589.80417,276.89384 588.89583,284.52956 585.71667,298.03776 579.81250,322.43684 567.55000,363.74344 551.65417,403.77776 538.48333,427.27108 529.40000,438.46048" fill="none" stroke="#5474a5" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="c-upper-Cold-stretched">
+<path d="M137.00000,440.00000 144.72083,421.27076 154.71250,394.19248 162.88750,370.61824 170.60833,349.13500 177.42083,329.25112 182.41667,311.86896 187.86667,295.55304 192.86250,279.70632 197.40417,263.52436 203.30833,246.66376 209.66667,228.50096 216.47917,214.63576 222.83750,209.46844 231.01250,323.69416 237.37083,369.19160" fill="none" stroke="#000000" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="c-lower-axes">
+<rect x="137" y="588" width="545" height="340" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="937" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">0</text>
+<line x1="137" y1="914.4" x2="142" y2="914.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="900.8" x2="142" y2="900.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="887.2" x2="142" y2="887.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="873.6" x2="142" y2="873.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="869" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">10</text>
+<line x1="137" y1="860" x2="147" y2="860" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="846.4" x2="142" y2="846.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="832.8" x2="142" y2="832.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="819.2" x2="142" y2="819.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="805.6" x2="142" y2="805.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="801" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">20</text>
+<line x1="137" y1="792" x2="147" y2="792" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="778.4" x2="142" y2="778.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="764.8" x2="142" y2="764.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="751.2" x2="142" y2="751.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="737.6" x2="142" y2="737.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="733" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">30</text>
+<line x1="137" y1="724" x2="147" y2="724" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="710.4" x2="142" y2="710.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="696.8" x2="142" y2="696.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="683.2" x2="142" y2="683.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="669.6" x2="142" y2="669.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="665" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">40</text>
+<line x1="137" y1="656" x2="147" y2="656" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="642.4" x2="142" y2="642.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="628.8" x2="142" y2="628.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="615.2" x2="142" y2="615.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="137" y1="601.6" x2="142" y2="601.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="122" y="597" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">50</text>
+<text x="137" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0</text>
+<line x1="155.167" y1="928" x2="155.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="173.333" y1="928" x2="173.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="191.5" y1="928" x2="191.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="209.667" y1="928" x2="209.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="227.833" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.2</text>
+<line x1="227.833" y1="928" x2="227.833" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="246" y1="928" x2="246" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="264.167" y1="928" x2="264.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="282.333" y1="928" x2="282.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="300.5" y1="928" x2="300.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="318.667" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.4</text>
+<line x1="318.667" y1="928" x2="318.667" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="336.833" y1="928" x2="336.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="355" y1="928" x2="355" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="373.167" y1="928" x2="373.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="391.333" y1="928" x2="391.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="409.5" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.6</text>
+<line x1="409.5" y1="928" x2="409.5" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="427.667" y1="928" x2="427.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="445.833" y1="928" x2="445.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="464" y1="928" x2="464" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="482.167" y1="928" x2="482.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500.333" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.8</text>
+<line x1="500.333" y1="928" x2="500.333" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="518.5" y1="928" x2="518.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="536.667" y1="928" x2="536.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="554.833" y1="928" x2="554.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="573" y1="928" x2="573" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="591.167" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1</text>
+<line x1="591.167" y1="928" x2="591.167" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="609.333" y1="928" x2="609.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="627.5" y1="928" x2="627.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="645.667" y1="928" x2="645.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="663.833" y1="928" x2="663.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="682" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1.2</text>
+<text x="409.5" y="1009" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle">Displacement (mm)</text>
+<text x="45" y="758" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle" transform="rotate(-90 45 758)">Load (N)</text>
+<rect x="434" y="605" width="228" height="48" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="548" y="638" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="31" fill="#13191e" text-anchor="middle"><tspan font-style="italic">t/D</tspan> = 0.00079</text>
+</g>
+<g id="c-lower-curves">
+<g id="c-lower-Original">
+<path d="M137.00000,928.00000 141.90500,913.37381 147.62750,898.99793 153.75875,885.60125 158.80000,873.38573 163.61417,860.98661 169.92708,848.56301 174.92292,837.86525 180.46375,828.82601 187.45792,820.87613 192.90792,814.33385 198.44875,809.58473 204.89792,805.74137 209.84833,802.33865 215.79792,799.04609 221.65667,795.17213 226.83417,790.82081 233.46500,786.87953 239.36917,782.75465 245.31875,778.96637 251.49542,775.49021 258.03542,773.28701 264.43917,770.88185 269.02625,769.10705 275.29375,768.12785 280.60750,767.18537 286.28458,765.86345 290.69000,764.69453 296.14000,763.78877 301.99875,763.39709 306.99458,763.51337 312.44458,763.34201 317.98542,763.54397 323.25375,763.18901 329.29417,762.28325 334.38083,761.46929 341.32958,760.30037 349.27750,759.81689 355.36333,760.24529 362.22125,760.93685 367.85292,761.81201 373.80250,763.23797 378.57125,764.57825 383.93042,765.18413 388.06333,765.34937 392.96833,765.32489 398.00958,765.28817 403.77750,764.96993 408.63708,764.16209 414.13250,764.12537 419.12833,763.92953 425.21417,763.76429 430.93667,763.34201 437.29500,763.74593 442.56333,763.89281 448.24042,764.27225 454.78042,764.60885 460.09417,765.22697 466.72500,765.58805 472.81083,765.95525 478.30625,766.57337 484.48292,767.49749 489.47875,768.16457 495.65542,768.61133 500.87833,768.92957 506.28292,769.51709 511.27875,769.18049 518.04583,769.75577 522.72375,769.65173 529.08208,769.83533 533.71458,770.63093 539.30083,770.61869 544.29667,770.65541 550.88208,770.47181 556.55917,769.91489 564.41625,767.85857 571.13792,768.74597 577.54167,769.77413 583.71833,771.07769 590.34917,772.24661 595.07250,773.62973 599.93208,774.57833 604.79167,775.00673 608.56125,775.86965 612.37625,779.67017 614.19292,784.19897 614.82875,789.97625 615.14667,794.79881 614.69250,798.42797 614.19292,800.82701 614.14750,803.79521 613.78417,806.47577 612.96667,809.62145 612.51250,813.18941 611.69500,817.24697 610.87750,822.82229 608.97000,829.75625 607.74375,835.89461 605.15500,841.99625 604.38292,846.84329 602.88417,849.82373" fill="none" stroke="#5474a5" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="c-lower-Cold-stretched">
+<path d="M137.00000,928.00000 142.45000,910.60560 147.44583,892.83720 152.44167,876.69400 158.34583,860.37400 162.88750,842.93200 168.33750,824.73520 174.24167,806.06920 180.60000,788.26680 186.50417,773.08240 192.40833,761.98480 199.22083,755.45680 205.12500,751.58080 211.93750,748.90160 218.29583,746.68480 224.65417,745.72600 231.01250,746.40600 236.00833,748.63640 242.36667,751.05720 247.36250,782.81320" fill="none" stroke="#000000" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="d-title">
+<text x="747" y="62" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="700" font-style="normal" font-size="46" fill="#13191e" text-anchor="start">d</text>
+<text x="1126.5" y="60" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="37" fill="#13191e" text-anchor="middle">Double-chambered</text>
+</g>
+<g id="d-upper-axes">
+<rect x="854" y="100" width="545" height="340" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="449" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">0</text>
+<line x1="854" y1="426.4" x2="859" y2="426.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="412.8" x2="859" y2="412.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="399.2" x2="859" y2="399.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="385.6" x2="859" y2="385.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="381" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">100</text>
+<line x1="854" y1="372" x2="864" y2="372" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="358.4" x2="859" y2="358.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="344.8" x2="859" y2="344.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="331.2" x2="859" y2="331.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="317.6" x2="859" y2="317.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="313" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">200</text>
+<line x1="854" y1="304" x2="864" y2="304" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="290.4" x2="859" y2="290.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="276.8" x2="859" y2="276.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="263.2" x2="859" y2="263.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="249.6" x2="859" y2="249.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="245" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">300</text>
+<line x1="854" y1="236" x2="864" y2="236" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="222.4" x2="859" y2="222.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="208.8" x2="859" y2="208.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="195.2" x2="859" y2="195.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="181.6" x2="859" y2="181.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="177" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">400</text>
+<line x1="854" y1="168" x2="864" y2="168" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="154.4" x2="859" y2="154.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="140.8" x2="859" y2="140.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="127.2" x2="859" y2="127.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="113.6" x2="859" y2="113.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="109" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">500</text>
+<text x="854" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0</text>
+<line x1="869.571" y1="440" x2="869.571" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="885.143" y1="440" x2="885.143" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="900.714" y1="440" x2="900.714" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="916.286" y1="440" x2="916.286" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="931.857" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.2</text>
+<line x1="931.857" y1="440" x2="931.857" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="947.429" y1="440" x2="947.429" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="963" y1="440" x2="963" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="978.571" y1="440" x2="978.571" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="994.143" y1="440" x2="994.143" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1009.714" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.4</text>
+<line x1="1009.714" y1="440" x2="1009.714" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1025.286" y1="440" x2="1025.286" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1040.857" y1="440" x2="1040.857" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1056.429" y1="440" x2="1056.429" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1072" y1="440" x2="1072" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1087.571" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.6</text>
+<line x1="1087.571" y1="440" x2="1087.571" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1103.143" y1="440" x2="1103.143" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1118.714" y1="440" x2="1118.714" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1134.286" y1="440" x2="1134.286" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1149.857" y1="440" x2="1149.857" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1165.429" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.8</text>
+<line x1="1165.429" y1="440" x2="1165.429" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1181" y1="440" x2="1181" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1196.571" y1="440" x2="1196.571" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1212.143" y1="440" x2="1212.143" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1227.714" y1="440" x2="1227.714" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1243.286" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1</text>
+<line x1="1243.286" y1="440" x2="1243.286" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1258.857" y1="440" x2="1258.857" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1274.429" y1="440" x2="1274.429" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1290" y1="440" x2="1290" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1305.571" y1="440" x2="1305.571" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1321.143" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1.2</text>
+<line x1="1321.143" y1="440" x2="1321.143" y2="430" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1336.714" y1="440" x2="1336.714" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1352.286" y1="440" x2="1352.286" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1367.857" y1="440" x2="1367.857" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1383.429" y1="440" x2="1383.429" y2="435" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1399" y="476" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1.4</text>
+<text x="1126.5" y="521" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle">Displacement (mm)</text>
+<text x="762" y="270" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle" transform="rotate(-90 762 270)">Load (N)</text>
+<rect x="1151" y="117" width="228" height="48" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1265" y="150" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="31" fill="#13191e" text-anchor="middle"><tspan font-style="italic">t/D</tspan> = 0.01070</text>
+</g>
+<g id="d-upper-curves">
+<g id="d-upper-Original">
+<path d="M854.00000,440.00000 863.34286,428.05512 871.90714,406.89488 881.25000,388.07180 891.76071,369.73152 902.27143,355.73848 912.39286,344.63952 921.73571,335.29496 930.68929,326.90852 940.03214,318.39016 949.37500,309.58076 959.88571,301.94844 969.22857,295.83796 979.73929,290.50880 990.25000,285.84808 1000.37143,281.76332 1010.49286,278.65164 1019.83571,276.52120 1029.56786,274.39008 1038.91071,272.56836 1048.25357,270.76908 1057.98571,269.90616 1067.71786,268.35236 1077.45000,267.49828 1087.18214,266.80332 1096.13571,266.28108 1105.86786,265.89484 1115.60000,264.60012 1125.33214,263.43256 1135.45357,262.18748 1145.18571,261.53332 1154.91786,260.70168 1165.42857,260.13864 1175.16071,260.36100 1184.50357,259.40696 1194.23571,259.84352 1203.96786,259.57084 1212.92143,259.77076 1222.26429,259.23016 1231.60714,258.03948 1241.33929,255.99948 1251.85000,254.71836 1262.75000,254.10976 1272.87143,255.15492 1281.82500,257.58524 1290.38929,257.12624 1299.34286,255.73156 1308.68571,254.64152 1318.02857,254.00980 1328.53929,251.62504 1339.43929,250.60232 1350.72857,250.49828 1361.62857,250.84372 1367.07857,266.01248 1365.52143,289.98656 1355.40000,339.73808 1333.98929,406.50116 1315.30357,436.59252 1301.67857,439.20236 1291.94643,439.35060 1284.16071,439.39140 1277.54286,439.48524 1269.36786,439.50632 1263.91786,439.56752" fill="none" stroke="#5474a5" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="d-upper-Cold-stretched">
+<path d="M854.00000,440.00000 868.40357,409.20008 879.30357,374.94984 888.25714,343.45700 897.21071,307.80528 906.55357,269.60424 916.28571,225.96660 927.57500,178.70864 938.86429,162.40496 950.93214,167.35332 962.61071,212.54408 972.34286,294.18216 980.90714,385.51024 988.30357,430.42152 996.08929,439.47232" fill="none" stroke="#000000" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="d-lower-axes">
+<rect x="854" y="588" width="545" height="340" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="937" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">0</text>
+<line x1="854" y1="914.4" x2="859" y2="914.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="900.8" x2="859" y2="900.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="887.2" x2="859" y2="887.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="873.6" x2="859" y2="873.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="869" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">10</text>
+<line x1="854" y1="860" x2="864" y2="860" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="846.4" x2="859" y2="846.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="832.8" x2="859" y2="832.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="819.2" x2="859" y2="819.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="805.6" x2="859" y2="805.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="801" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">20</text>
+<line x1="854" y1="792" x2="864" y2="792" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="778.4" x2="859" y2="778.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="764.8" x2="859" y2="764.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="751.2" x2="859" y2="751.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="737.6" x2="859" y2="737.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="733" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">30</text>
+<line x1="854" y1="724" x2="864" y2="724" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="710.4" x2="859" y2="710.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="696.8" x2="859" y2="696.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="683.2" x2="859" y2="683.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="669.6" x2="859" y2="669.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="665" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">40</text>
+<line x1="854" y1="656" x2="864" y2="656" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="642.4" x2="859" y2="642.4" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="628.8" x2="859" y2="628.8" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="615.2" x2="859" y2="615.2" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="854" y1="601.6" x2="859" y2="601.6" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="839" y="597" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="end">50</text>
+<text x="854" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0</text>
+<line x1="872.167" y1="928" x2="872.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="890.333" y1="928" x2="890.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="908.5" y1="928" x2="908.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="926.667" y1="928" x2="926.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="944.833" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.2</text>
+<line x1="944.833" y1="928" x2="944.833" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="963" y1="928" x2="963" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="981.167" y1="928" x2="981.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="999.333" y1="928" x2="999.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1017.5" y1="928" x2="1017.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1035.667" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.4</text>
+<line x1="1035.667" y1="928" x2="1035.667" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1053.833" y1="928" x2="1053.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1072" y1="928" x2="1072" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1090.167" y1="928" x2="1090.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1108.333" y1="928" x2="1108.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1126.5" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.6</text>
+<line x1="1126.5" y1="928" x2="1126.5" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1144.667" y1="928" x2="1144.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1162.833" y1="928" x2="1162.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1181" y1="928" x2="1181" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1199.167" y1="928" x2="1199.167" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1217.333" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">0.8</text>
+<line x1="1217.333" y1="928" x2="1217.333" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1235.5" y1="928" x2="1235.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1253.667" y1="928" x2="1253.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1271.833" y1="928" x2="1271.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1290" y1="928" x2="1290" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1308.167" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1</text>
+<line x1="1308.167" y1="928" x2="1308.167" y2="918" fill="none" stroke="#13191e" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1326.333" y1="928" x2="1326.333" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1344.5" y1="928" x2="1344.5" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1362.667" y1="928" x2="1362.667" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="1380.833" y1="928" x2="1380.833" y2="923" fill="none" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1399" y="964" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="28" fill="#13191e" text-anchor="middle">1.2</text>
+<text x="1126.5" y="1009" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle">Displacement (mm)</text>
+<text x="762" y="758" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="32" fill="#13191e" text-anchor="middle" transform="rotate(-90 762 758)">Load (N)</text>
+<rect x="1151" y="605" width="228" height="48" rx="0" fill="#ffffff" stroke="#13191e" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1265" y="638" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="31" fill="#13191e" text-anchor="middle"><tspan font-style="italic">t/D</tspan> = 0.00113</text>
+</g>
+<g id="d-lower-curves">
+<g id="d-lower-Original">
+<path d="M854.00000,928.00000 866.26250,913.28480 877.16250,898.96400 888.06250,884.14680 899.87083,867.57520 911.67917,850.30320 922.12500,833.15360 933.93333,816.40520 945.74167,799.16040 957.55000,783.61560 967.99583,770.15160 979.80417,757.27240 991.15833,745.48800 1003.42083,736.49840 1015.22917,729.97040 1026.58333,725.14240 1038.39167,722.16400 1049.29167,720.08320 1060.19167,718.53960 1072.00000,717.72360 1082.90000,716.95520 1094.70833,716.73760 1105.60833,716.88720 1116.05417,717.73040 1125.59167,719.53240 1136.49167,717.22040 1149.20833,714.37800 1161.92500,712.95000 1174.64167,712.56920 1187.35833,713.70480 1198.71250,716.04400 1208.70417,718.09080 1218.69583,719.33520 1229.14167,718.87280 1239.58750,718.31520 1250.94167,717.41760 1262.75000,717.05720 1274.55833,716.72400 1286.36667,716.60840 1297.72083,717.07760 1309.52917,718.19280 1318.15833,727.72640 1318.15833,747.75920 1309.07500,783.12600 1287.72917,844.98560 1264.11250,893.39480 1245.94583,917.61640 1233.22917,927.89120" fill="none" stroke="#5474a5" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g id="d-lower-Cold-stretched">
+<path d="M854.00000,928.00000 872.16667,880.53600 886.24583,834.16680 898.05417,794.89680 908.04583,762.04600 917.12917,729.56920 928.02917,690.16320 941.20000,642.54960 953.91667,611.71840 966.63333,606.62520 978.89583,626.19560 990.70417,645.22880 1001.15000,658.68600 1012.05000,669.18520 1022.49583,690.60520" fill="none" stroke="#000000" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g id="Key">
+<line x1="411" y1="1082" x2="501" y2="1082" fill="none" stroke="#5474a5" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="521" y="1092" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="33" fill="#13191e" text-anchor="start">Original</text>
+<line x1="716" y1="1082" x2="806" y2="1082" fill="none" stroke="#000000" stroke-width="3.9" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="826" y="1092" font-family="Times New Roman, Liberation Serif, Times, serif" font-weight="400" font-style="normal" font-size="33" fill="#13191e" text-anchor="start">Cold-stretched</text>
+</g>
+</svg>

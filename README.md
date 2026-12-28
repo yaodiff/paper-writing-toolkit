@@ -20,6 +20,7 @@
 | 理清贡献和章节 | [`sections/`](sections/) | 标题、摘要、引言、相关工作、方法、实验、局限的写法和虚构例子 |
 | 画开题技术路线图 | [`roadmap-template/`](roadmap-template/) | 两套可编辑 PPT 骨架，中英文各一份 |
 | 画方法图、架构图 | [`architecture-figure/`](architecture-figure/) | 可编辑 SVG / PPTX / PNG、Skill 和六个方向的示例 |
+| 对照论文图、取零件 | [`figure-gallery/`](figure-gallery/) | 六个学科的 18 组改前改后、可编辑图稿和 30 件自绘零件 |
 | 做图形摘要 | [`graphical-abstract/`](graphical-abstract/) | 先选结论再画的步骤、五个专业的改前改后 |
 | 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比和多方法颜色示例 |
 | 整理表格和图注 | [`tables/`](tables/) | LaTeX 模板、数值标记、提升量写法和图注好坏对照 |
@@ -140,7 +141,7 @@ Markdown 文件可直接复制到论文目录；`sections/` 按章节顺序阅�
 - [`research/rebuttal/`](research/rebuttal/)：审稿回复研究的汇总和统计脚本。
 - [`research/why-rejected/`](research/why-rejected/)：主席理由、拒稿及低分录用的汇总和盲读一致率。
 
-所有逐条编码、审稿原文、回复原文、句子级位置表和可反查到具体论文的样本明细都不放进公开仓库；公开目录只保留汇总、官方论文出处和部分全量统计脚本；逐篇编码与原文不公开。论文 PDF、原图和内部工作文件也不进入仓库。
+所有逐条编码、审稿原文、回复原文、句子级位置表和可反查到具体论文的样本明细都不放进公开仓库；公开目录只保留汇总、官方论文出处和部分全量统计脚本；逐篇编码与原文不公开。上述研究样本的论文 PDF、原图和工作文件也不进入仓库。
 
 各会议、期刊和学校的模板、AI 披露与数据政策不同，投稿前以官方要求为准。
 
@@ -150,4 +151,4 @@ Markdown 文件可直接复制到论文目录；`sections/` 按章节顺序阅�
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE)。[论文图改绘对照](figure-gallery/README.md#使用许可)中的论文图和自绘零件另按各自标注的 CC BY 许可使用。

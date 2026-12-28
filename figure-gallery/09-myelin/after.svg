@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1370 952" width="1370" height="952"><title>Dual role of the PI3K-Akt-mTORC1 axis in Schwann cell myelination</title>
+<defs><marker id="flow" viewBox="0 0 6 6" refX="5.85" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#111619"/></marker></defs>
+<g id="Activity-schematic-1" transform="translate(0 0) rotate(0) scale(1 1)">
+<path fill="#FCE1CF" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M42 77 H310 C469 77 523 166 613 320 C706 481 797 537 982 537 H1330 V812 H42Z"/>
+<path fill="#F8EACE" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M435.004 103.554 C507.246 140.616 551.8 215.28 613 320 C706 481 797 537 982 537 H1330 V812 H481 C557 578 562 332 435.004 103.554Z"/>
+<path fill="#DBEDD1" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M777.027 496.682 C831.69 525.15 896.9 537.0 982 537 H1330 V812 H700 Q801 647 777.027 496.682Z"/>
+<path fill="none" stroke="#634B91" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round" d="M42 77 H310 C469 77 523 166 613 320 C706 481 797 537 982 537 H1330"/>
+<g id="Direction-2" transform="translate(0 0) rotate(0) scale(1 1)">
+<path fill="none" stroke="#111619" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" d="M42 812 L42.0 30.6"/>
+<polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="42.0,23.0 50.816,43.71 33.184,43.71"/>
+</g>
+<text x="66" y="55" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="37" text-anchor="start" font-weight="normal" font-style="normal" fill="#634B91">mTORC1 activity</text>
+</g>
+<g id="Akt-3" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="529" y="73" width="178" height="102" rx="0"/>
+<ellipse fill="#92D5E7" stroke="#192736" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" cx="618" cy="124" rx="76" ry="40"/>
+<g id="Rim-4" transform="translate(618 124) rotate(0) scale(1 1)">
+<path fill="#67B4CC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-69 8 Q-39 52 55 17 Q66 13 73 1 Q64 36 1 38 Q-50 39 -69 8Z"/>
+<path fill="none" stroke="#D9F5F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-58 -14 Q-40 -34 -1 -32 M-62 -7 L-60 -10"/>
+</g>
+<text x="618" y="136" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="36" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Akt</text>
+</g>
+<g id="S6K-5" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="296" y="412" width="178" height="102" rx="0"/>
+<ellipse fill="#92D5E7" stroke="#192736" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" cx="385" cy="463" rx="76" ry="40"/>
+<g id="Rim-6" transform="translate(385 463) rotate(0) scale(1 1)">
+<path fill="#67B4CC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-69 8 Q-39 52 55 17 Q66 13 73 1 Q64 36 1 38 Q-50 39 -69 8Z"/>
+<path fill="none" stroke="#D9F5F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-58 -14 Q-40 -34 -1 -32 M-62 -7 L-60 -10"/>
+</g>
+<text x="385" y="475" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="36" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">S6K</text>
+</g>
+<g id="Protein-complex-7" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="493" y="238" width="250" height="162" rx="0"/>
+<g id="mTORC1 complex-8" transform="translate(618 319) rotate(0) scale(1 1)">
+<path fill="#9186BE" stroke="#392B54" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round" d="M-102 6 C-87 -29 -12 -45 52 -30 C103 -18 125 30 69 50 Q21 69 -31 59 C-81 50 -113 32 -102 6Z"/>
+<path fill="#746BA6" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-100 14 C-71 52 60 68 98 14 C98 60 18 64 -26 56 Q-98 48 -100 14Z"/>
+<path fill="none" stroke="#DCCFEF" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" d="M64 -18 Q79 -14 88 -3 M-91 3 L-75 -5"/>
+<ellipse fill="#969EDA" stroke="#382F51" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" cx="-45" cy="-36" rx="38" ry="24"/>
+<ellipse fill="#ECE8F5" stroke="none" stroke-width="-7" stroke-linecap="round" stroke-linejoin="round" cx="-51.46" cy="-43.68" rx="15.96" ry="5.28"/>
+<ellipse fill="#CC98C2" stroke="#382F51" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" cx="-3" cy="-39" rx="18" ry="13"/>
+<ellipse fill="#ECE8F5" stroke="none" stroke-width="-7" stroke-linecap="round" stroke-linejoin="round" cx="-6.06" cy="-43.16" rx="7.56" ry="2.86"/>
+<ellipse fill="#B495D3" stroke="#382F51" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" cx="33" cy="-29" rx="35" ry="13"/>
+<ellipse fill="#ECE8F5" stroke="none" stroke-width="-7" stroke-linecap="round" stroke-linejoin="round" cx="27.05" cy="-33.16" rx="14.7" ry="2.86"/>
+<ellipse fill="#98B4CD" stroke="#382F51" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" cx="-70" cy="-13" rx="35" ry="14.5"/>
+<ellipse fill="#ECE8F5" stroke="none" stroke-width="-7" stroke-linecap="round" stroke-linejoin="round" cx="-75.95" cy="-17.64" rx="14.7" ry="3.19"/>
+<ellipse fill="#C490C5" stroke="#382F51" stroke-width="2.22" stroke-linecap="round" stroke-linejoin="round" cx="-3" cy="-23" rx="17" ry="14"/>
+<ellipse fill="#ECE8F5" stroke="none" stroke-width="-7" stroke-linecap="round" stroke-linejoin="round" cx="-5.89" cy="-27.48" rx="7.14" ry="3.08"/>
+</g>
+<text x="618" y="348" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="35" text-anchor="middle" font-weight="normal" font-style="normal" fill="#191532">mTORC1</text>
+</g>
+<g id="Transcription-9" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="192" y="584" width="386" height="107" rx="0"/>
+<path fill="none" stroke="#111619" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" d="M368 584 H402"/>
+<text x="385" y="637" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="35" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Krox20</text>
+<g id="Direction-10" transform="translate(0 0) rotate(0) scale(1 1)">
+<path fill="none" stroke="#111619" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M243 663 L243 627 L291.6 627.0"/>
+<polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="298.0,627.0 280.56,634.424 280.56,619.576"/>
+</g>
+<g id="DNA-ribbon-11" transform="translate(217 667) rotate(0) scale(1 1)">
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M0.0 9 C5.0 9 7.0 -9 12.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M12.4 9 C17.4 9 19.4 -9 24.8 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M24.8 9 C29.8 9 31.8 -9 37.2 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M37.2 9 C42.2 9 44.2 -9 49.6 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M49.6 9 C54.6 9 56.6 -9 62.0 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M62.0 9 C67.0 9 69.0 -9 74.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M74.4 9 C79.4 9 81.4 -9 86.80000000000001 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M86.8 9 C91.8 9 93.8 -9 99.2 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M99.2 9 C104.2 9 106.2 -9 111.60000000000001 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M111.60000000000001 9 C116.60000000000001 9 118.60000000000001 -9 124.00000000000001 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M124.0 9 C129.0 9 131.0 -9 136.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M136.4 9 C141.4 9 143.4 -9 148.8 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M148.8 9 C153.8 9 155.8 -9 161.20000000000002 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M161.20000000000002 9 C166.20000000000002 9 168.20000000000002 -9 173.60000000000002 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M173.6 9 C178.6 9 180.6 -9 186.0 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M186.0 9 C191.0 9 193.0 -9 198.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M198.4 9 C203.4 9 205.4 -9 210.8 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M210.8 9 C215.8 9 217.8 -9 223.20000000000002 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M223.20000000000002 9 C228.20000000000002 9 230.20000000000002 -9 235.60000000000002 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M235.6 9 C240.6 9 242.6 -9 248.0 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M248.0 9 C253.0 9 255.0 -9 260.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M260.40000000000003 9 C265.40000000000003 9 267.40000000000003 -9 272.8 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M272.8 9 C277.8 9 279.8 -9 285.2 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M285.2 9 C290.2 9 292.2 -9 297.59999999999997 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M297.6 9 C302.6 9 304.6 -9 310.0 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M310.0 9 C315.0 9 317.0 -9 322.4 -9"/>
+<path fill="none" stroke="#167AA6" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M322.40000000000003 9 C327.40000000000003 9 329.40000000000003 -9 334.8 -9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M0.0 -9 C4.8 -9 7.6 9 12.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M12.4 -9 C17.2 -9 20.0 9 24.8 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M24.8 -9 C29.6 -9 32.4 9 37.2 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M37.2 -9 C42.0 -9 44.800000000000004 9 49.6 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M49.6 -9 C54.4 -9 57.2 9 62.0 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M62.0 -9 C66.8 -9 69.6 9 74.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M74.4 -9 C79.2 -9 82.0 9 86.80000000000001 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M86.8 -9 C91.6 -9 94.39999999999999 9 99.2 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M99.2 -9 C104.0 -9 106.8 9 111.60000000000001 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M111.60000000000001 -9 C116.4 -9 119.2 9 124.00000000000001 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M124.0 -9 C128.8 -9 131.6 9 136.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M136.4 -9 C141.20000000000002 -9 144.0 9 148.8 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M148.8 -9 C153.60000000000002 -9 156.4 9 161.20000000000002 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M161.20000000000002 -9 C166.00000000000003 -9 168.8 9 173.60000000000002 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M173.6 -9 C178.4 -9 181.2 9 186.0 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M186.0 -9 C190.8 -9 193.6 9 198.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M198.4 -9 C203.20000000000002 -9 206.0 9 210.8 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M210.8 -9 C215.60000000000002 -9 218.4 9 223.20000000000002 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M223.20000000000002 -9 C228.00000000000003 -9 230.8 9 235.60000000000002 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M235.6 -9 C240.4 -9 243.2 9 248.0 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M248.0 -9 C252.8 -9 255.6 9 260.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M260.40000000000003 -9 C265.20000000000005 -9 268.00000000000006 9 272.8 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M272.8 -9 C277.6 -9 280.40000000000003 9 285.2 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M285.2 -9 C290.0 -9 292.8 9 297.59999999999997 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M297.6 -9 C302.40000000000003 -9 305.20000000000005 9 310.0 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M310.0 -9 C314.8 -9 317.6 9 322.4 9"/>
+<path fill="none" stroke="#153B53" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round" d="M322.40000000000003 -9 C327.20000000000005 -9 330.00000000000006 9 334.8 9"/>
+</g>
+</g>
+<g id="Synthesis-12" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="770" y="561" width="250" height="126" rx="0"/>
+<text x="895" y="597" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="33" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Myelin</text>
+<text x="895" y="634" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="33" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">lipids and</text>
+<text x="895" y="671" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="33" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">proteins</text>
+</g>
+<g id="Wrapping-13" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1037" y="579" width="250" height="92" rx="0"/>
+<text x="1162" y="615" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="33" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Membrane</text>
+<text x="1162" y="652" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="33" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">wrapping</text>
+</g>
+<g id="Bundle-14" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="63" y="704" width="242" height="216" rx="0"/>
+<g id="Axon bundle-15" transform="translate(184 812) rotate(0) scale(0.97 0.97)">
+<path fill="#F8E4B9" stroke="#5F4439" stroke-width="2.45" stroke-linecap="round" stroke-linejoin="round" d="M-9 -99 C-32 -96 -41 -79 -55 -80 Q-108 -89 -112 -53 Q-115 -32 -111 -22 Q-127 38 -93 56 Q-81 61 -68 84 L-60 87 L-44 93 L-19 96 Q40 108 56 50 Q116 39 109 -12 C108 -48 69 -71 38 -73 Q22 -99 -9 -99Z"/>
+<path fill="#D6A470" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-111 -42 Q-101 -82 -67 -75 Q-12 -83 -15 -94 Q-51 -78 -66 -79 Q-109 -85 -111 -42Z M-57 87 C36 111 23 47 59 40 Q97 32 106 1 C98 34 77 39 54 47 Q36 105 -8 95Z"/>
+<path fill="none" stroke="#5F4439" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-78 56 Q-45 51 -31 71 L-27 78 Q-41 69 -54 84 M-13 -96 Q-40 -70 -26 -49 M7 -40 Q42 -66 43 -72 M-4 -52 Q33 -59 40 -70 M-63 83 Q-35 78 -42 53"/>
+<g id="Axon-profile-16" transform="translate(-11 -61) rotate(0) scale(0.56 0.56)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="3.143" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+<g id="Axon-profile-17" transform="translate(-52 -42) rotate(0) scale(0.32 0.32)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-18" transform="translate(-79 -21) rotate(0) scale(0.288 0.288)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="6.111" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-19" transform="translate(-56 -15) rotate(0) scale(0.14 0.14)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="12.571" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-20" transform="translate(-30 -12) rotate(0) scale(0.364 0.364)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="4.835" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-21" transform="translate(-12 18) rotate(0) scale(0.274 0.274)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="6.423" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-22" transform="translate(-66 23) rotate(0) scale(0.666 0.666)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="2.643" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+<g id="Axon-profile-23" transform="translate(-53 67) rotate(0) scale(0.226 0.226)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="7.788" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+</g>
+<g id="Axon-profile-24" transform="translate(-11 59) rotate(0) scale(0.582 0.582)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="3.024" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+<g id="Axon-profile-25" transform="translate(46 -8) rotate(0) scale(0.75 0.75)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="2.347" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+<g id="Schwann-nucleus-26" transform="translate(-88 -58) rotate(139) scale(1.02 0.86)">
+<path fill="#74BCCE" stroke="#2D4355" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-29 -6 C-19 -20 -6 -3 13 -6 Q21 -7 27 -12 C36 -7 22 17 -9 15 Q-22 15 -29 -6Z"/>
+<path fill="none" stroke="#BCE5EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-22 -6 Q-6 5 19 -4 M-9 7 Q-2 10 10 5"/>
+</g>
+<g id="Schwann-nucleus-27" transform="translate(55 34) rotate(-19) scale(0.81 0.61)">
+<path fill="#74BCCE" stroke="#2D4355" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-29 -6 C-19 -20 -6 -3 13 -6 Q21 -7 27 -12 C36 -7 22 17 -9 15 Q-22 15 -29 -6Z"/>
+<path fill="none" stroke="#BCE5EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-22 -6 Q-6 5 19 -4 M-9 7 Q-2 10 10 5"/>
+</g>
+</g>
+</g>
+<g id="Sorted-28" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="415" y="704" width="166" height="216" rx="0"/>
+<g id="Ensheathed axon-29" transform="translate(498 812) rotate(0) scale(1 1)">
+<path fill="#F8E4B9" stroke="#5F4439" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M-43 -53 Q-3 -88 39 -52 C64 -31 82 8 72 38 C60 79 10 81 -28 56 Q-78 23 -62 -26 Q-57 -42 -43 -53Z"/>
+<path fill="#D6A470" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-47 36 C-3 71 42 72 67 28 Q56 79 4 66 Q-27 58 -47 36Z"/>
+<path fill="none" stroke="#FFF6D2" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M-26 -61 Q-10 -67 8 -63 M32 59 Q51 57 65 28"/>
+<g id="Schwann-nucleus-30" transform="translate(46 41) rotate(-41) scale(0.9 0.69)">
+<path fill="#74BCCE" stroke="#2D4355" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-29 -6 C-19 -20 -6 -3 13 -6 Q21 -7 27 -12 C36 -7 22 17 -9 15 Q-22 15 -29 -6Z"/>
+<path fill="none" stroke="#BCE5EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-22 -6 Q-6 5 19 -4 M-9 7 Q-2 10 10 5"/>
+</g>
+<path fill="none" stroke="#5F4439" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" d="M-55 -35 C-46 -47 -33 -55 -19 -59 M-27 44 Q-7 53 17 44"/>
+<g id="Axon-profile-31" transform="translate(-9 -8) rotate(0) scale(1.04 1.04)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="1.692" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+</g>
+</g>
+<g id="Initiated-32" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="726" y="704" width="166" height="216" rx="0"/>
+<g id="Myelinated axon-33" transform="translate(809 812) rotate(0) scale(1 1)">
+<path fill="#F8E4B9" stroke="#5F4439" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M-43 -53 Q-3 -88 39 -52 C64 -31 82 8 72 38 C60 79 10 81 -28 56 Q-78 23 -62 -26 Q-57 -42 -43 -53Z"/>
+<path fill="#D6A470" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-47 36 C-3 71 42 72 67 28 Q56 79 4 66 Q-27 58 -47 36Z"/>
+<path fill="none" stroke="#FFF6D2" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M-26 -61 Q-10 -67 8 -63 M32 59 Q51 57 65 28"/>
+<g id="Schwann-nucleus-34" transform="translate(46 41) rotate(-41) scale(0.9 0.69)">
+<path fill="#74BCCE" stroke="#2D4355" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-29 -6 C-19 -20 -6 -3 13 -6 Q21 -7 27 -12 C36 -7 22 17 -9 15 Q-22 15 -29 -6Z"/>
+<path fill="none" stroke="#BCE5EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-22 -6 Q-6 5 19 -4 M-9 7 Q-2 10 10 5"/>
+</g>
+<g id="Myelin-sheath-35" transform="translate(-9 -8) rotate(0) scale(1 1)">
+<circle fill="#152738" stroke="#111619" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="57"/>
+<circle fill="none" stroke="#496475" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="54"/>
+<path fill="none" stroke="#90A7B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-4 -54 C-36 -53 -55 -31 -54 -8"/>
+</g>
+<g id="Axon-profile-36" transform="translate(-9 -8) rotate(0) scale(1.04 1.04)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="1.692" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+</g>
+</g>
+<g id="Mature-37" transform="translate(0 0) rotate(0) scale(1 1)">
+<rect fill="none" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" x="1145" y="704" width="170" height="216" rx="0"/>
+<g id="Myelinated axon-38" transform="translate(1230 812) rotate(0) scale(1 1)">
+<path fill="#F8E4B9" stroke="#5F4439" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" d="M-43 -53 Q-3 -88 39 -52 C64 -31 82 8 72 38 C60 79 10 81 -28 56 Q-78 23 -62 -26 Q-57 -42 -43 -53Z"/>
+<path fill="#D6A470" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-47 36 C-3 71 42 72 67 28 Q56 79 4 66 Q-27 58 -47 36Z"/>
+<path fill="none" stroke="#FFF6D2" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M-26 -61 Q-10 -67 8 -63 M32 59 Q51 57 65 28"/>
+<g id="Schwann-nucleus-39" transform="translate(46 41) rotate(-41) scale(0.9 0.69)">
+<path fill="#74BCCE" stroke="#2D4355" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-29 -6 C-19 -20 -6 -3 13 -6 Q21 -7 27 -12 C36 -7 22 17 -9 15 Q-22 15 -29 -6Z"/>
+<path fill="none" stroke="#BCE5EC" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M-22 -6 Q-6 5 19 -4 M-9 7 Q-2 10 10 5"/>
+</g>
+<g id="Myelin-sheath-40" transform="translate(-9 -8) rotate(0) scale(1 1)">
+<circle fill="#152738" stroke="#111619" stroke-width="2.15" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="64"/>
+<circle fill="none" stroke="#496475" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="61"/>
+<circle fill="none" stroke="#496475" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="57"/>
+<circle fill="none" stroke="#496475" stroke-width="1.38" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="53"/>
+<path fill="none" stroke="#90A7B7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M-4 -54 C-36 -53 -55 -31 -54 -8"/>
+</g>
+<g id="Axon-profile-41" transform="translate(-9 -8) rotate(0) scale(1.04 1.04)">
+<circle fill="#D1E3F2" stroke="#2D4355" stroke-width="1.692" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="50"/>
+<path fill="#F3F9FC" stroke="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M-44 -2 C-45 -32 -20 -44 0 -44 Q38 -43 42 -14 C54 40 -33 64 -44 -2Z"/>
+<path fill="none" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" d="M-29 19 C-49 -14 -15 -45 19 -30 M-21 -12 Q-12 -23 8 -23"/>
+<path fill="none" stroke="#ABC7DB" stroke-width="2.55" stroke-linecap="round" stroke-linejoin="round" d="M-20 28 Q12 46 36 12 M34 -12 Q31 -28 18 -34"/>
+</g>
+</g>
+</g>
+<text x="353" y="867" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Radial</text>
+<text x="353" y="905" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">sorting</text>
+<text x="650" y="867" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Onset of</text>
+<text x="650" y="905" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">myelination</text>
+<text x="1018" y="867" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Myelin</text>
+<text x="1018" y="905" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="32" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">growth</text>
+<line fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" x1="618" y1="175" x2="618" y2="238" marker-end="url(#flow)"/>
+<path data-curve-connector="1" fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" d="M493 319 C439.0 319 385 365.5 385 412" marker-end="url(#flow)"/>
+<line fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="round" stroke-linejoin="round" x1="385" y1="514" x2="385" y2="584" stroke-dasharray="8 8"/>
+<path data-curve-connector="1" fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" d="M743 319 C819.0 319 895 440.0 895 561" marker-end="url(#flow)"/>
+<path data-curve-connector="1" fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" d="M707 124 C934.5 124 1162 351.5 1162 579" marker-end="url(#flow)"/>
+<line fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" x1="305" y1="812" x2="415" y2="812" marker-end="url(#flow)"/>
+<line fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" x1="581" y1="812" x2="726" y2="812" marker-end="url(#flow)"/>
+<line fill="none" stroke="#111619" stroke-width="3.65" stroke-linecap="butt" stroke-linejoin="round" x1="892" y1="812" x2="1145" y2="812" marker-end="url(#flow)"/></svg>

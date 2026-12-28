@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 146" width="164" height="146"><title>Nucleus</title>
+<defs><marker id="flow" viewBox="0 0 6 6" refX="5.85" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L6 3 L0 6 Z" fill="#111619"/></marker></defs>
+<g id="Nucleus-1" transform="translate(82.0 73.0) rotate(0) scale(1 1)">
+<ellipse fill="#CECEE9" stroke="#192832" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" rx="74" ry="64"/>
+<ellipse fill="#ECE6F3" stroke="#705F8A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" rx="68" ry="58"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="71.0" cy="0.0" rx="3.6" ry="5.5"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="61.488" cy="30.5" rx="3.6" ry="5.5" transform="rotate(30 61.488 30.5)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="35.5" cy="52.828" rx="3.6" ry="5.5" transform="rotate(60 35.5 52.828)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="0.0" cy="61.0" rx="3.6" ry="5.5" transform="rotate(90 0.0 61.0)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-35.5" cy="52.828" rx="3.6" ry="5.5" transform="rotate(120 -35.5 52.828)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-61.488" cy="30.5" rx="3.6" ry="5.5" transform="rotate(150 -61.488 30.5)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-71.0" cy="0.0" rx="3.6" ry="5.5" transform="rotate(180 -71.0 0.0)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-61.488" cy="-30.5" rx="3.6" ry="5.5" transform="rotate(210 -61.488 -30.5)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-35.5" cy="-52.828" rx="3.6" ry="5.5" transform="rotate(240 -35.5 -52.828)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="-0.0" cy="-61.0" rx="3.6" ry="5.5" transform="rotate(270 -0.0 -61.0)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="35.5" cy="-52.828" rx="3.6" ry="5.5" transform="rotate(300 35.5 -52.828)"/>
+<ellipse fill="#8A81B0" stroke="#192832" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" cx="61.488" cy="-30.5" rx="3.6" ry="5.5" transform="rotate(330 61.488 -30.5)"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<path fill="none" stroke="#ABA0C9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-13 -46 C-11 -18 23 -39 10 -45 C2 -50 -4 -28 17 -30"/>
+</g>
+<ellipse fill="#8973B1" stroke="#534878" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="-10" cy="3" rx="22" ry="20"/>
+<path fill="none" stroke="#BAA8D7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M-21 4 Q-19 -9 -4 -7"/>
+</g></svg>
