@@ -33,7 +33,7 @@ Peng Chen、Tian-Tian Li、Yuan-Bo Yang、Guo-Ran Li、Xue-Ping Gao。© The Aut
 |:---:|:---:|
 | [<img src="02-flow-reactor/before.png" alt="连续流电解槽的进料与装配原图" width="440">](02-flow-reactor/before.png) | [<img src="02-flow-reactor/after.png" alt="连续流电解槽的进料与装配改绘" width="440">](02-flow-reactor/after.png) |
 
-把进料回路和九件拆解图分开，零件名从斜排改为上下交错的横排。顺着进出口读，能同时对上两块电极的位置。
+把进料回路和九件拆解图分开，零件名从斜排改为上下交错的横排。沿两端板的进出料孔看流向，带极耳和条状流道的集流板与开窗垫片分别绘出。
 
 [改绘版 PPTX](02-flow-reactor/after.pptx) · [改绘版 SVG](02-flow-reactor/after.svg) · 图 3b · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
@@ -52,7 +52,7 @@ Hua Zhou、Yue Ren、Bingxin Yao、Zhenhua Li、Ming Xu、Lina Ma、Xianggui Kon
 |:---:|:---:|
 | [<img src="03-hybrid-layers/before.png" alt="层状钙钛矿的两种晶体结构原图" width="440">](03-hybrid-layers/before.png) | [<img src="03-hybrid-layers/after.png" alt="层状钙钛矿的两种晶体结构改绘" width="440">](03-hybrid-layers/after.png) |
 
-按论文的晶体学附件重画投影，把 318 K 和 343 K 放在对应结构上方。旋转箭头分前后穿过球棍模型，方便比较两种温度下的无序占位。
+按论文的晶体学附件重画投影，把 318 K 和 343 K 放在对应结构上方。旋转箭头分前后穿过球棍模型，方便比较两种温度下的无序占位。左下角的圈中点分别标出垂直纸面的 a 轴和 c 轴。
 
 [改绘版 PPTX](03-hybrid-layers/after.pptx) · [改绘版 SVG](03-hybrid-layers/after.svg) · 图 1b–c · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
@@ -127,7 +127,7 @@ Yoon Chang Jeong、Seung Chul Han、Cheng Han Wu、Kiju Kang。© The Author(s) 
 |:---:|:---:|
 | [<img src="07-fission/before.png" alt="酵母线粒体分裂原图" width="440">](07-fission/before.png) | [<img src="07-fission/after.png" alt="酵母线粒体分裂改绘" width="440">](07-fission/after.png) |
 
-用箭头串起接触、收缩和分裂，在下排并列野生型和突变型。对照粉色连接复合物，就能看出分裂后有几个子体仍连着内质网。
+用箭头串起接触、收缩和分裂，在下排并列野生型和突变型。A 图引线落在复制中的类核内，A、B 图的内质网从背后绕到线粒体前方。沿连通的分叉对照粉色连接复合物，就能看出分裂后有几个子体仍连着内质网。
 
 [改绘版 PPTX](07-fission/after.pptx) · [改绘版 SVG](07-fission/after.svg) · 图 1 · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 

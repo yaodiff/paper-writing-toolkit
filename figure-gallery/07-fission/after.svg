@@ -7,13 +7,11 @@
 <text x="581" y="37" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="23" text-anchor="start" font-weight="normal" font-style="normal" fill="#192832">Constriction at the contact site</text>
 <line fill="none" stroke="#9BADB0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" x1="549" y1="52" x2="1005" y2="52"/>
 <g id="Contact-1" transform="translate(262 169) rotate(0) scale(1 1)">
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M-12 78 Q-35 36 -22 -32 Q-11 -59 16 -50"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M-12 78 Q-35 36 -22 -32 Q-11 -59 16 -50"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M-12 78 Q-35 36 -22 -32 Q-11 -59 16 -50"/>
-<g id="Mitochondrion-2" transform="translate(0 0) rotate(0) scale(1.68 1.02)">
+<g id="ER-2" transform="translate(-19 0) rotate(0) scale(1 1)">
+<path fill="#82C6AC" stroke="#192832" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-179 70 C-145 51 -91 76 -42 70 Q-12 68 -15 49 C-22 6 -25 -63 21 -61 L21 -39 C-1 -37 3 23 9 49 Q11 67 38 63 C94 54 130 85 207 57 C221 50 230 70 218 78 C130 107 99 79 40 86 C-58 103 -115 72 -175 93 C-190 98 -198 76 -179 70Z"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-179 82 C-135 62 -84 96 36 75 C105 65 123 96 213 67"/>
+</g>
+<g id="Mitochondrion-3" transform="translate(0 0) rotate(0) scale(1.68 1.02)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-111 -2 C-115 -38 -78 -61 -30 -49 C2 -41 21 -47 51 -50 C106 -55 131 -4 99 36 C70 68 25 48 -6 41 C-37 34 -55 65 -94 37 Q-111 22 -111 -2Z"/>
 <path fill="#FFF1D3" stroke="#983E27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-101 -3 C-104 -18 -88 -37 -73 -37 C-63 -34 -79 -9 -68 1 C-56 9 -59 -39 -48 -40 Q-33 -41 -23 -36 C-12 -32 -29 -1 -18 4 C-5 10 -10 -28 -1 -31 Q10 -35 23 -36 C34 -38 14 -2 26 3 C40 9 41 -38 50 -39 Q66 -43 76 -36 C85 -30 61 -5 75 2 Q81 4 90 -21 C108 -12 101 20 78 34 Q62 44 58 36 C55 31 67 -6 56 -9 C45 -12 48 36 36 37 L17 33 C6 30 24 -4 11 -8 C-2 -12 2 30 -11 30 L-34 32 C-45 29 -24 -12 -37 -16 C-50 -19 -48 34 -59 38 Q-83 38 -85 25 C-85 19 -76 -10 -85 -11 Q-94 -11 -95 12Z"/>
 <path fill="none" stroke="#FBD9AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-100 -25 Q-83 -48 -55 -45 M37 -44 Q88 -58 100 -16"/>
@@ -30,12 +28,15 @@
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="86" cy="15" r="2.3"/>
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="69" cy="27" r="2.3"/>
 </g>
-<g id="Nucleoid-3" transform="translate(18 6) rotate(0) scale(1.09 1.09)">
+<path fill="none" stroke="#192832" stroke-width="24.7" stroke-linecap="round" stroke-linejoin="round" d="M-17 -45 C-6 -63 29 -53 30 -32 Q30 -29 28 -26"/>
+<path fill="none" stroke="#82C6AC" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" d="M-17 -45 C-6 -63 29 -53 30 -32 Q30 -29 28 -26"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-17 -45 C-6 -63 29 -53 30 -32 Q30 -29 28 -26"/>
+<g id="Nucleoid-4" transform="translate(18 6) rotate(0) scale(1.09 1.09)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#168277" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 <path fill="none" stroke="#DA9B09" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-12 -2 C-4 -10 10 -11 10 -3 C10 7 -2 12 -6 7 Q-11 2 0 -2 Q5 -5 6 1"/>
 </g>
-<g id="ERMES-4" transform="translate(-9 -45) rotate(0) scale(1 1)">
+<g id="ERMES-5" transform="translate(-9 -45) rotate(0) scale(1 1)">
 <path fill="#B05D97" stroke="#192832" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-10 -7 Q-17 -14 -7 -15 L5 -13 Q18 -16 12 -6 L6 6 Q16 15 5 15 L-9 14 Q-17 8 -8 6Z"/>
 <path fill="none" stroke="#F7BFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-7 -10 L6 -9 M-5 10 L6 11"/>
 </g>
@@ -46,32 +47,33 @@
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M-10,-78 -10,-51"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="-10" cy="-51" r="2.7"/>
 <text x="136" y="-80" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#168277">Replicating Nucleoid</text>
-<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M67,-73 46,-73 21,-15"/>
-<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="21" cy="-15" r="2.7"/>
+<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M67,-73 86,-73 28,0"/>
+<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="28" cy="0" r="2.7"/>
 <text x="-211" y="37" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#168277">ER</text>
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M-211,43 -191,77"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="-191" cy="77" r="2.7"/>
 </g>
-<g id="Constriction-5" transform="translate(777 169) rotate(0) scale(1 1)">
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M17 76 C45 16 27 -57 1 -46"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M17 76 C45 16 27 -57 1 -46"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M17 76 C45 16 27 -57 1 -46"/>
-<g id="Mitochondrial-lobe-6" transform="translate(0 0) rotate(0) scale(-1 1)">
+<g id="Constriction-6" transform="translate(777 169) rotate(0) scale(1 1)">
+<g id="ER-7" transform="translate(-18 0) rotate(0) scale(1 1)">
+<path fill="#82C6AC" stroke="#192832" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-180 70 C-145 51 -91 76 -42 70 Q-12 68 -15 49 C-22 4 -26 -58 22 -57 L22 -35 C-3 -35 2 13 8 48 Q11 67 38 63 C94 54 130 85 206 57 C220 50 229 70 217 78 C130 107 99 79 40 86 C-58 103 -115 72 -176 93 C-191 98 -199 76 -180 70Z"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-180 82 C-135 62 -84 96 36 75 C105 65 123 96 212 67"/>
+</g>
+<g id="Mitochondrial-lobe-8" transform="translate(0 0) rotate(0) scale(-1 1)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-1 -29 C63 -20 131 -94 185 -38 C211 -9 188 59 136 56 Q108 55 80 44 Q38 27 -1 29"/>
 <path fill="#FFF1D3" stroke="#963B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-1 -19 Q23 -19 36 -23 C46 -22 34 6 47 0 C56 -7 51 -28 66 -30 C86 -37 67 -3 78 -1 C95 2 84 -43 102 -44 C124 -52 99 -8 114 -9 C128 -9 122 -47 140 -46 Q157 -44 163 -34 C169 -22 145 -9 156 -2 C168 6 170 -32 181 -17 Q193 18 159 40 C140 52 151 6 140 9 C124 10 146 55 117 44 C101 40 129 6 114 0 C98 -6 108 40 92 34 C78 31 91 10 81 9 Q73 8 66 29 L37 21 C27 19 45 -10 30 -6 Q24 -4 19 18 L-1 19"/>
 </g>
-<g id="Mitochondrial-lobe-7" transform="translate(0 0) rotate(0) scale(1 1)">
+<g id="Mitochondrial-lobe-9" transform="translate(0 0) rotate(0) scale(1 1)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-1 -29 C63 -20 131 -94 185 -38 C211 -9 188 59 136 56 Q108 55 80 44 Q38 27 -1 29"/>
 <path fill="#FFF1D3" stroke="#963B2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M-1 -19 Q23 -19 36 -23 C46 -22 34 6 47 0 C56 -7 51 -28 66 -30 C86 -37 67 -3 78 -1 C95 2 84 -43 102 -44 C124 -52 99 -8 114 -9 C128 -9 122 -47 140 -46 Q157 -44 163 -34 C169 -22 145 -9 156 -2 C168 6 170 -32 181 -17 Q193 18 159 40 C140 52 151 6 140 9 C124 10 146 55 117 44 C101 40 129 6 114 0 C98 -6 108 40 92 34 C78 31 91 10 81 9 Q73 8 66 29 L37 21 C27 19 45 -10 30 -6 Q24 -4 19 18 L-1 19"/>
 </g>
-<g id="ERMES-8" transform="translate(17 -34) rotate(0) scale(1 1)">
+<path fill="none" stroke="#192832" stroke-width="24.7" stroke-linecap="round" stroke-linejoin="round" d="M-15 -42 C7 -58 37 -44 22 4"/>
+<path fill="none" stroke="#82C6AC" stroke-width="21" stroke-linecap="round" stroke-linejoin="round" d="M-15 -42 C7 -58 37 -44 22 4"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-15 -42 C7 -58 37 -44 22 4"/>
+<g id="ERMES-10" transform="translate(9 -34) rotate(0) scale(1 1)">
 <path fill="#B05D97" stroke="#192832" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-10 -7 Q-17 -14 -7 -15 L5 -13 Q18 -16 12 -6 L6 6 Q16 15 5 15 L-9 14 Q-17 8 -8 6Z"/>
 <path fill="none" stroke="#F7BFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-7 -10 L6 -9 M-5 10 L6 11"/>
 </g>
-<g id="Nucleoid-9" transform="translate(41 6) rotate(0) scale(0.9 0.9)">
+<g id="Nucleoid-11" transform="translate(49 6) rotate(0) scale(0.9 0.9)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#168277" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 <path fill="none" stroke="#DA9B09" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" d="M-12 -2 C-4 -10 10 -11 10 -3 C10 7 -2 12 -6 7 Q-11 2 0 -2 Q5 -5 6 1"/>
@@ -86,15 +88,15 @@
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M-38,-70 -22,-50 -17,-27"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="-17" cy="-27" r="2.7"/>
 </g>
-<g id="Direction-10" transform="translate(0 0) rotate(0) scale(1 1)">
+<g id="Direction-12" transform="translate(0 0) rotate(0) scale(1 1)">
 <path fill="none" stroke="#111619" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M470 163 L554.2 163.0"/>
 <polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="559.0,163.0 545.92,168.568 545.92,157.432"/>
 </g>
-<g id="Direction-11" transform="translate(0 0) rotate(0) scale(1 1)">
+<g id="Direction-13" transform="translate(0 0) rotate(0) scale(1 1)">
 <path fill="none" stroke="#111619" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M782 299 L283 299 Q258 299 258 316 L258.0 325.6"/>
 <polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="258.0,331.0 251.736,316.285 264.264,316.285"/>
 </g>
-<g id="Direction-12" transform="translate(0 0) rotate(0) scale(1 1)">
+<g id="Direction-14" transform="translate(0 0) rotate(0) scale(1 1)">
 <path fill="none" stroke="#111619" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M782 272 L782.0 325.6"/>
 <polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="782.0,331.0 775.736,316.285 788.264,316.285"/>
 </g>
@@ -103,14 +105,8 @@
 <line fill="none" stroke="#9BADB0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" x1="34" y1="375" x2="490" y2="375"/>
 <text x="549" y="360" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="23" text-anchor="start" font-weight="normal" font-style="normal" fill="#192832">Gem1 mutant cells</text>
 <line fill="none" stroke="#9BADB0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" x1="549" y1="375" x2="1005" y2="375"/>
-<g id="Daughters-13" transform="translate(262 464) rotate(0) scale(1 1)">
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M12 78 C10 48 -2 -28 32 -33"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M12 78 C10 48 -2 -28 32 -33"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M12 78 C10 48 -2 -28 32 -33"/>
-<g id="Mitochondrion-14" transform="translate(-122 -16) rotate(12) scale(0.84 0.84)">
+<g id="Daughters-15" transform="translate(262 464) rotate(0) scale(1 1)">
+<g id="Mitochondrion-16" transform="translate(-122 -16) rotate(12) scale(0.84 0.84)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-111 -2 C-115 -38 -78 -61 -30 -49 C2 -41 21 -47 51 -50 C106 -55 131 -4 99 36 C70 68 25 48 -6 41 C-37 34 -55 65 -94 37 Q-111 22 -111 -2Z"/>
 <path fill="#FFF1D3" stroke="#983E27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-101 -3 C-104 -18 -88 -37 -73 -37 C-63 -34 -79 -9 -68 1 C-56 9 -59 -39 -48 -40 Q-33 -41 -23 -36 C-12 -32 -29 -1 -18 4 C-5 10 -10 -28 -1 -31 Q10 -35 23 -36 C34 -38 14 -2 26 3 C40 9 41 -38 50 -39 Q66 -43 76 -36 C85 -30 61 -5 75 2 Q81 4 90 -21 C108 -12 101 20 78 34 Q62 44 58 36 C55 31 67 -6 56 -9 C45 -12 48 36 36 37 L17 33 C6 30 24 -4 11 -8 C-2 -12 2 30 -11 30 L-34 32 C-45 29 -24 -12 -37 -16 C-50 -19 -48 34 -59 38 Q-83 38 -85 25 C-85 19 -76 -10 -85 -11 Q-94 -11 -95 12Z"/>
 <path fill="none" stroke="#FBD9AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-100 -25 Q-83 -48 -55 -45 M37 -44 Q88 -58 100 -16"/>
@@ -127,7 +123,7 @@
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="86" cy="15" r="2.3"/>
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="69" cy="27" r="2.3"/>
 </g>
-<g id="Mitochondrion-15" transform="translate(116 8) rotate(7) scale(0.85 0.85)">
+<g id="Mitochondrion-17" transform="translate(116 8) rotate(7) scale(0.85 0.85)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-111 -2 C-115 -38 -78 -61 -30 -49 C2 -41 21 -47 51 -50 C106 -55 131 -4 99 36 C70 68 25 48 -6 41 C-37 34 -55 65 -94 37 Q-111 22 -111 -2Z"/>
 <path fill="#FFF1D3" stroke="#983E27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-101 -3 C-104 -18 -88 -37 -73 -37 C-63 -34 -79 -9 -68 1 C-56 9 -59 -39 -48 -40 Q-33 -41 -23 -36 C-12 -32 -29 -1 -18 4 C-5 10 -10 -28 -1 -31 Q10 -35 23 -36 C34 -38 14 -2 26 3 C40 9 41 -38 50 -39 Q66 -43 76 -36 C85 -30 61 -5 75 2 Q81 4 90 -21 C108 -12 101 20 78 34 Q62 44 58 36 C55 31 67 -6 56 -9 C45 -12 48 36 36 37 L17 33 C6 30 24 -4 11 -8 C-2 -12 2 30 -11 30 L-34 32 C-45 29 -24 -12 -37 -16 C-50 -19 -48 34 -59 38 Q-83 38 -85 25 C-85 19 -76 -10 -85 -11 Q-94 -11 -95 12Z"/>
 <path fill="none" stroke="#FBD9AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-100 -25 Q-83 -48 -55 -45 M37 -44 Q88 -58 100 -16"/>
@@ -144,28 +140,26 @@
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="86" cy="15" r="2.3"/>
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="69" cy="27" r="2.3"/>
 </g>
-<g id="ERMES-16" transform="translate(37 -24) rotate(0) scale(1 1)">
+<g id="ER-18" transform="translate(13 0) rotate(0) scale(1 1)">
+<path fill="#82C6AC" stroke="#192832" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-211 70 C-145 51 -91 76 -42 70 Q-12 68 -15 49 C-21 -16 -4 -64 43 -44 Q57 -38 53 -23 Q48 -13 34 -22 C8 -34 3 4 9 49 Q11 67 38 63 C94 54 130 85 175 57 C189 50 198 70 186 78 C130 107 99 79 40 86 C-58 103 -115 72 -207 93 C-222 98 -230 76 -211 70Z"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-211 82 C-135 62 -84 96 36 75 C105 65 123 96 181 67"/>
+</g>
+<g id="ERMES-19" transform="translate(37 -24) rotate(0) scale(1 1)">
 <path fill="#B05D97" stroke="#192832" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-10 -7 Q-17 -14 -7 -15 L5 -13 Q18 -16 12 -6 L6 6 Q16 15 5 15 L-9 14 Q-17 8 -8 6Z"/>
 <path fill="none" stroke="#F7BFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-7 -10 L6 -9 M-5 10 L6 11"/>
 </g>
-<g id="Nucleoid-17" transform="translate(-66 -6) rotate(0) scale(0.83 0.83)">
+<g id="Nucleoid-20" transform="translate(-66 -6) rotate(0) scale(0.83 0.83)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#168277" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 </g>
-<g id="Nucleoid-18" transform="translate(64 2) rotate(0) scale(0.83 0.83)">
+<g id="Nucleoid-21" transform="translate(64 2) rotate(0) scale(0.83 0.83)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#D19107" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 </g>
 <text x="0" y="123" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="19" text-anchor="middle" font-weight="normal" font-style="normal" fill="#526D7A">One daughter remains tethered</text>
 </g>
-<g id="Daughters-19" transform="translate(777 464) rotate(0) scale(1 1)">
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M-198 82 C-123 54 -76 97 -10 79 Q59 62 107 76 T194 67"/>
-<path fill="none" stroke="#192832" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round" d="M10 81 Q-19 -20 23 -36 Q61 -51 58 -20"/>
-<path fill="none" stroke="#82C6AC" stroke-width="23" stroke-linecap="round" stroke-linejoin="round" d="M10 81 Q-19 -20 23 -36 Q61 -51 58 -20"/>
-<path fill="none" stroke="#CDECDD" stroke-width="8.97" stroke-linecap="round" stroke-linejoin="round" d="M10 81 Q-19 -20 23 -36 Q61 -51 58 -20"/>
-<g id="Daughter-L-20" transform="translate(-102 -11) rotate(14) scale(0.79 1.16)">
+<g id="Daughters-22" transform="translate(777 464) rotate(0) scale(1 1)">
+<g id="Daughter-L-23" transform="translate(-102 -11) rotate(14) scale(0.79 1.16)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-111 -2 C-115 -38 -78 -61 -30 -49 C2 -41 21 -47 51 -50 C106 -55 131 -4 99 36 C70 68 25 48 -6 41 C-37 34 -55 65 -94 37 Q-111 22 -111 -2Z"/>
 <path fill="#FFF1D3" stroke="#983E27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-101 -3 C-104 -18 -88 -37 -73 -37 C-63 -34 -79 -9 -68 1 C-56 9 -59 -39 -48 -40 Q-33 -41 -23 -36 C-12 -32 -29 -1 -18 4 C-5 10 -10 -28 -1 -31 Q10 -35 23 -36 C34 -38 14 -2 26 3 C40 9 41 -38 50 -39 Q66 -43 76 -36 C85 -30 61 -5 75 2 Q81 4 90 -21 C108 -12 101 20 78 34 Q62 44 58 36 C55 31 67 -6 56 -9 C45 -12 48 36 36 37 L17 33 C6 30 24 -4 11 -8 C-2 -12 2 30 -11 30 L-34 32 C-45 29 -24 -12 -37 -16 C-50 -19 -48 34 -59 38 Q-83 38 -85 25 C-85 19 -76 -10 -85 -11 Q-94 -11 -95 12Z"/>
 <path fill="none" stroke="#FBD9AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-100 -25 Q-83 -48 -55 -45 M37 -44 Q88 -58 100 -16"/>
@@ -182,7 +176,7 @@
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="86" cy="15" r="2.3"/>
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="69" cy="27" r="2.3"/>
 </g>
-<g id="Daughter-R-21" transform="translate(112 10) rotate(-7) scale(0.85 1.03)">
+<g id="Daughter-R-24" transform="translate(112 3) rotate(-7) scale(0.85 1.03)">
 <path fill="#F5AE71" stroke="#192832" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-111 -2 C-115 -38 -78 -61 -30 -49 C2 -41 21 -47 51 -50 C106 -55 131 -4 99 36 C70 68 25 48 -6 41 C-37 34 -55 65 -94 37 Q-111 22 -111 -2Z"/>
 <path fill="#FFF1D3" stroke="#983E27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M-101 -3 C-104 -18 -88 -37 -73 -37 C-63 -34 -79 -9 -68 1 C-56 9 -59 -39 -48 -40 Q-33 -41 -23 -36 C-12 -32 -29 -1 -18 4 C-5 10 -10 -28 -1 -31 Q10 -35 23 -36 C34 -38 14 -2 26 3 C40 9 41 -38 50 -39 Q66 -43 76 -36 C85 -30 61 -5 75 2 Q81 4 90 -21 C108 -12 101 20 78 34 Q62 44 58 36 C55 31 67 -6 56 -9 C45 -12 48 36 36 37 L17 33 C6 30 24 -4 11 -8 C-2 -12 2 30 -11 30 L-34 32 C-45 29 -24 -12 -37 -16 C-50 -19 -48 34 -59 38 Q-83 38 -85 25 C-85 19 -76 -10 -85 -11 Q-94 -11 -95 12Z"/>
 <path fill="none" stroke="#FBD9AB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M-100 -25 Q-83 -48 -55 -45 M37 -44 Q88 -58 100 -16"/>
@@ -199,19 +193,23 @@
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="86" cy="15" r="2.3"/>
 <circle fill="#D58A57" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="69" cy="27" r="2.3"/>
 </g>
-<g id="ERMES-22" transform="translate(-9 -1) rotate(0) scale(1 1)">
+<g id="ER-25" transform="translate(10 0) rotate(0) scale(1 1)">
+<path fill="#82C6AC" stroke="#192832" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M-208 70 C-145 51 -91 76 -42 70 Q-12 68 -15 49 C-30 -38 12 -60 49 -47 C75 -31 62 7 49 4 Q34 2 43 -16 Q50 -38 25 -26 Q-2 -14 9 49 Q11 67 38 63 C94 54 130 85 178 57 C192 50 201 70 189 78 C130 107 99 79 40 86 C-58 103 -115 72 -204 93 C-219 98 -227 76 -208 70Z"/>
+<path fill="none" stroke="#CDECDD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" d="M-208 82 C-135 62 -84 96 36 75 C105 65 123 96 184 67"/>
+</g>
+<g id="ERMES-26" transform="translate(-9 -1) rotate(0) scale(1 1)">
 <path fill="#B05D97" stroke="#192832" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-10 -7 Q-17 -14 -7 -15 L5 -13 Q18 -16 12 -6 L6 6 Q16 15 5 15 L-9 14 Q-17 8 -8 6Z"/>
 <path fill="none" stroke="#F7BFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-7 -10 L6 -9 M-5 10 L6 11"/>
 </g>
-<g id="ERMES-23" transform="translate(20 12) rotate(0) scale(1 1)">
+<g id="ERMES-27" transform="translate(20 12) rotate(0) scale(1 1)">
 <path fill="#B05D97" stroke="#192832" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M-10 -7 Q-17 -14 -7 -15 L5 -13 Q18 -16 12 -6 L6 6 Q16 15 5 15 L-9 14 Q-17 8 -8 6Z"/>
 <path fill="none" stroke="#F7BFDA" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M-7 -10 L6 -9 M-5 10 L6 11"/>
 </g>
-<g id="Nucleoid-24" transform="translate(-52 0) rotate(0) scale(0.85 0.85)">
+<g id="Nucleoid-28" transform="translate(-52 0) rotate(0) scale(0.85 0.85)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#168277" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 </g>
-<g id="Nucleoid-25" transform="translate(68 13) rotate(0) scale(0.85 0.85)">
+<g id="Nucleoid-29" transform="translate(68 13) rotate(0) scale(0.85 0.85)">
 <circle fill="#FFF8D4" stroke="#81563A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" cx="0" cy="0" r="17"/>
 <path fill="none" stroke="#D19107" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" d="M-10 5 C-19 -2 -3 -19 1 -5 C5 16 -18 3 -7 -7 C4 -17 14 0 7 8 C-1 20 -13 -1 -1 -6 C19 -14 10 14 -2 10 C-17 8 9 -12 8 -4 Q6 6 -10 5Z"/>
 </g>
