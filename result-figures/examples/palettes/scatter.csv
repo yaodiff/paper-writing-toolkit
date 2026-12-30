@@ -3,6 +3,7 @@
 # chart: scatter
 # x_label: Vehicle weight (kg)
 # y_label: Fuel efficiency (MPG)
+# y_band: 20,30
 name,weight_kg,mpg
 USA,1589.4,18.0
 USA,1675.1,15.0

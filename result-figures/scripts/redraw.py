@@ -49,6 +49,9 @@ OKABE_ITO = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00"]
 # A 套：粉彩器官芯片四主色 + 浅紫打底；发散色带 = 雾霾蓝 -> 白 -> 柔珊瑚杏
 PALETTE_A = ["#EFA895", "#A1C4DB", "#B099BD", "#4FAD93"]
 PALETTE_A_PALE = "#D8CCDE"
+# B 套对应的浅色底（冰川粉青），用于可选区间带
+PALETTE_B_PALE = "#C9E6E6"
+PALETTE_PALE = {"a": PALETTE_A_PALE, "b": PALETTE_B_PALE}
 # B 套：冰川青蓝 × 暖杏陶土五色
 PALETTE_B = ["#5D929F", "#73A1AC", "#C9E6E6", "#ECBA96", "#CD8F6A"]
 PALETTES = {"a": PALETTE_A, "b": PALETTE_B}
@@ -99,6 +102,13 @@ def _read_csv(path: Path) -> dict:
                         meta[key] = float(val.strip())
                     except ValueError:
                         pass
+                elif key == "y_band":
+                    parts = [p.strip() for p in val.split(",") if p.strip()]
+                    if len(parts) == 2:
+                        try:
+                            meta["y_band"] = [float(parts[0]), float(parts[1])]
+                        except ValueError:
+                            pass
             continue
         kept.append(ln)
     reader = csv.DictReader(kept)
@@ -375,6 +385,13 @@ def draw_line(ax, data: dict, style: str, palette: str | None = None) -> None:
     global_x = data.get("x")
     legend_mode = data.get("legend", "auto")  # auto | end | outside | none
 
+    # 可选区间浅底（如 A 套 #D8CCDE）：data["y_band"] = [lo, hi]，
+    # 需在数据里显式给出，脚本不自行决定“合理区间”。
+    y_band = data.get("y_band")
+    if style == "after" and palette in PALETTES and y_band:
+        ax.axhspan(float(y_band[0]), float(y_band[1]),
+                   color=PALETTE_PALE[palette], alpha=0.35, zorder=0)
+
     for i, s in enumerate(series):
         x = _series_x(s, global_x, len(s["values"]))
         y = np.asarray(s["values"], dtype=float)
@@ -599,6 +616,10 @@ def draw_scatter(ax, data: dict, style: str, palette: str | None = None) -> None
 
     colors = series_colors(series, style, data, palette)
     palette_mode = palette in PALETTES
+    y_band = data.get("y_band")
+    if style == "after" and palette in PALETTES and y_band:
+        ax.axhspan(float(y_band[0]), float(y_band[1]),
+                   color=PALETTE_PALE[palette], alpha=0.35, zorder=0)
     for i, s in enumerate(series):
         c = colors[i] if colors[i] is not None else None
         if style == "after":

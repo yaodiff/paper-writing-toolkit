@@ -126,6 +126,7 @@ JSON 用 `"chart": "scatter"` + `"points": [{"name": ..., "x": [...], "y": [...]
 - **A 套**：`#EFA895 #A1C4DB #B099BD #4FAD93` + 浅底 `#D8CCDE`；热图自动使用 `#A1C4DB → 白 → #EFA895` 发散色带，数据标 `"correlation": true` 时固定 `vmin=-1, vmax=1`，0 锁在白色。
 - **B 套**：`#5D929F #73A1AC #C9E6E6 #ECBA96 #CD8F6A`；相关性热图用 `#5D929F → 白 → #CD8F6A`。
 - 色板模式下多组线/点**默认同时换线型与点形**（实/虚/点划/点 + o/s/^/D/v），柱顶数值用本组颜色；这与默认模式的“单主角加粗+灰阶”不同，A/B 套各系列平等着色。
+- A 套浅底 `#D8CCDE`（B 套为 `#C9E6E6`）可作区间带：折线/散点数据里给 `"y_band": [lo, hi]`（CSV 元信息 `# y_band: 20,30`），仅色板模式绘制；区间含义必须在图注写明，脚本不自行决定合理区间。
 - **黑白限制必须照实写**：A 套四主色 CIE L\* 约 65–77，转灰度后明度接近、会混（实测 Rec.601 灰度约为 142/164/187/188）。线型/点形/末端标签只能部分缓解，**不得宣称黑白打印下可完全区分**；交付前跑 `--gray-check` 并逐张查看，必要时减少同图系列数或改用灰阶主角方案。B 套明度跨度更大，但最浅的 `#C9E6E6` 与白底对比弱，散点已加细深边。
 - 图内英文要求 Times 衬线时加 `--font-family serif`（Liberation Serif 度量兼容 Times New Roman）；该参数只影响 after，不影响 before 对照。
 - 真实数据最小示例（UCI Auto MPG、Forest Fires，四图）在 `examples/palettes/`，一键运行 `bash examples/palettes/run_examples.sh /tmp/palettes`；数据来源与许可见该目录 README。
