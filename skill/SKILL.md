@@ -13,7 +13,7 @@ description: 从文字、论文方法段、代码仓库或可选参考图生成�
 
 - CC BY 改绘可保留原版式、分带、面板顺序和有语义的底部图例。这条规则优先于下文删图例和添加数字演算区的要求。逐件重绘可编辑矢量，禁止嵌入原图、截图或裁片。
 - 图内或随图图注保留作者、作品名或图号、来源链接、许可及链接、原有署名和修改记录，明确列出本次改动。可用「改绘自 作者，年份，图号（DOI 链接），[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。改动包括……」。按实际版本替换许可。
-- 生物图优先从 [生物零件库](scripts/bio_primitives.py) 选形，按 [生物医药规范](references/05-biomedical.md) 调整尺寸和配色。仓库示例见 [器官芯片、零件总览与轴突运输](../examples/bio/README.md)。
+- 生物图优先从 [生物零件库](scripts/bio_primitives.py) 选形，按 [生物医药规范](references/05-biomedical.md) 调整尺寸和配色。仓库示例见 [器官芯片、零件总览与轴突运输](https://github.com/yaodiff/paper-writing-toolkit/tree/main/examples/bio)。
 
 ## 一、四条核心原则
 

@@ -22,14 +22,10 @@ SCRIPTS = Path(__file__).resolve().parents[2] / "skill" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import bio_primitives as bio
 from bio_primitives import (
-    COL_ABETA,
     COL_ASTRO_PINK,
     COL_ASTRO_PINK_ST,
     COL_COLLAGEN,
     COL_MATRIGEL,
-    COL_MICROGLIA,
-    COL_MICROGLIA_ST,
-    COL_MUSCLE,
     COL_NEURON_ORANGE,
     COL_NEURON_ORANGE_ST,
     COL_NEURON_PURPLE,
@@ -43,23 +39,14 @@ from bio_primitives import (
     STROKE_SOFT,
     TEXT_MAIN,
     curly_brace_h,
-    draw_amyloid_beta,
     draw_amyloid_plaque,
-    draw_astrocyte,
     draw_black_star_mark,
-    draw_endothelial_cells,
     draw_hv_bolt,
     draw_matrigel_hook,
-    draw_microglia,
-    draw_muscle_fiber,
-    draw_neuron,
-    draw_nft,
     draw_pentagon,
     draw_port,
-    draw_psyn,
     draw_spheroid,
     draw_triangle,
-    draw_yeast,
     gradient_wedge,
     line_el,
     rot_pt,
@@ -68,9 +55,26 @@ from bio_primitives import (
     text_el,
 )
 
+# Pin the published example's palette and compact geometry independently
+# of the defaults used for new diagrams.
+COL_ABETA = "#C6283B"
+COL_MICROGLIA, COL_MICROGLIA_ST = "#5AA862", "#36733D"
+COL_MUSCLE = "#EE7B54"
+draw_neuron = partial(bio.draw_neuron, fill="#3585D4", stroke="#1E5B9A", tapered=False)
+draw_microglia = partial(bio.draw_microglia, color=COL_MICROGLIA, stroke=COL_MICROGLIA_ST, tapered=False)
+draw_astrocyte = partial(bio.draw_astrocyte, color="#EB8A44", stroke="#B85F20", tapered=False)
+draw_amyloid_beta = partial(bio.draw_amyloid_beta, color=COL_ABETA)
+draw_nft = partial(bio.draw_nft, color="#B5523D")
+draw_psyn = partial(bio.draw_psyn, color="#1670B8")
+draw_yeast = partial(bio.draw_yeast, fill="#74B8B0", psyn_color="#1670B8")
+draw_endothelial_cells = partial(bio.draw_endothelial_cells, fill="#F4C78D", stroke="#A66A3E",
+                                 nuc="#BD5338", abeta_color=COL_ABETA)
+draw_muscle_fiber = partial(bio.draw_muscle_fiber, color=COL_MUSCLE, edge="#C45836",
+                            light="#F7B79D", shade="#D66441")
 draw_cell_trap = partial(bio.draw_cell_trap, fill="url(#grad_trap)")
 draw_osmotic_pump = partial(bio.draw_osmotic_pump, fill="url(#grad_bath)")
-draw_vesicle = partial(bio.draw_vesicle, fill="url(#grad_vesicle)")
+draw_vesicle = partial(bio.draw_vesicle, fill="url(#grad_vesicle)",
+                       stroke="#2F8E6E", cargo_fill="#E56E4C", centered=False)
 
 # ---------------------------------------------------------------------------
 # Canvas & Palette Constants
@@ -1655,10 +1659,10 @@ def build_legend_and_credit() -> str:
     p.append(f'<circle cx="1264" cy="{y2:.1f}" r="12.5" fill="url(#grad_vesicle)" stroke="#2F8E6E" stroke-width="0.85"/>')
     p.append(text_el(1288, y2, "HTT-mediated vesicles", size=fs, baseline="central"))
 
-    p.append(draw_pentagon(1568, y2, 13.0))
+    p.append(draw_pentagon(1568, y2, 13.0, fill="#E56E4C"))
     p.append(text_el(1594, y2, "PRMT6", size=fs, baseline="central"))
 
-    p.append(draw_triangle(1786, y2 + 2, 13.5))
+    p.append(draw_triangle(1786, y2 + 2, 13.5, fill="#E56E4C"))
     p.append(text_el(1816, y2, "BDNF", size=fs, baseline="central"))
 
     p.append("</g>")

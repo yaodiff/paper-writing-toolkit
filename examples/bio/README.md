@@ -21,7 +21,9 @@ python3 skill/scripts/inspect_pptx.py examples/bio/redraw.pptx
 
 ![沿轴突向末梢运输含 BDNF 的囊泡](transport.png)
 
-[可编辑小图](transport.svg) 用全新的单轴突布局说明顺向运输。上方从左侧胞体追踪到右侧轴突末梢，下方放大虚线框中的轴突。三枚绿色囊泡各含一个橙色三角，表示脑源性神经营养因子（BDNF）。两支箭头标出运输方向。数量、间距和大小仅为示意，不代表测量值或运输速度。
+[可编辑小图](transport.svg) 用全新的单轴突布局说明顺向运输。上方从左侧胞体追踪到右侧轴突末梢，下方放大虚线框中的轴突。三枚绿色囊泡各含一个橙色三角，表示脑源性神经营养因子（BDNF）。紫色驱动蛋白（kinesin）的尾部连接囊泡，两个运动头沿下方微管向正端（+）移动，方向从胞体一侧的负端（−）指向轴突末梢。图中省略了连接货物的适配蛋白，微管只画出侧面可见的部分原丝。运输方向与运动蛋白结构参考 [Guillaud 等，图 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7531239/)。数量、间距和大小仅为示意，不代表测量值或运输速度。
+
+新图默认使用低饱和色和渐细分枝。复现器官芯片旧图时，[draw.py](draw.py) 单独指定原色，并用 `tapered=False` 保留旧轮廓、`centered=False` 保留原图载荷位置。
 
 在 [mini.py](mini.py) 中修改 `transport()` 即可试画。所有参数以 SVG 画布单位计，原点在左上角。下表函数除 `gradient_wedge` 外均带 `draw_` 前缀。
 

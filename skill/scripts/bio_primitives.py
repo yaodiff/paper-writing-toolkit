@@ -16,31 +16,31 @@ STROKE_DIV = "#94A3B8"
 TEXT_MAIN = "#000000"
 
 # Biological entity colors (restrained Nature palette)
-COL_NEURON_BLUE = "#3585D4"
-COL_NEURON_BLUE_ST = "#1E5B9A"
+COL_NEURON_BLUE = "#799CB4"
+COL_NEURON_BLUE_ST = "#445F79"
 COL_NEURON_PURPLE = "#8E6BA5"
 COL_NEURON_PURPLE_ST = "#624378"
 COL_NEURON_ORANGE = "#E58742"
 COL_NEURON_ORANGE_ST = "#B35B20"
 COL_NEURON_TEAL = "#54B197"
 COL_NEURON_TEAL_ST = "#33806B"
-COL_MICROGLIA = "#5AA862"
-COL_MICROGLIA_ST = "#36733D"
+COL_MICROGLIA = "#70A393"
+COL_MICROGLIA_ST = "#416E64"
 COL_ASTRO_PINK = "#E584A4"
 COL_ASTRO_PINK_ST = "#B55476"
-COL_ABETA = "#C6283B"
-COL_NFT = "#B5523D"
-COL_PSYN = "#1670B8"
+COL_ABETA = "#A45260"
+COL_NFT = "#93574A"
+COL_PSYN = "#506C92"
 COL_MATRIGEL = "#E99894"
 COL_COLLAGEN = "#F2CFE0"
-COL_MUSCLE = "#EE7B54"
-COL_MUSCLE_INNER = "#F7B79D"
+COL_MUSCLE = "#DE9989"
+COL_MUSCLE_INNER = "#F2C6BA"
 COL_VALVE = "#E3D93B"
 COL_PORT_BLUE = "#378BC6"
 COL_PORT_LIGHT = "#EAF0F7"
-COL_YEAST = "#74B8B0"
-COL_PRMT6 = "#E56E4C"
-COL_BDNF = "#E56E4C"
+COL_YEAST = "#93BDB6"
+COL_PRMT6 = "#CA7962"
+COL_BDNF = "#CA7962"
 
 
 # ---------------------------------------------------------------------------
@@ -193,7 +193,7 @@ def curly_brace_h(x1, x2, y, h=15, stroke="#7B8794", sw=1.85) -> str:
     return f'<path d="{d}" fill="none" stroke="{stroke}" stroke-width="{sw:.2f}" stroke-linecap="round"/>'
 
 
-def gradient_wedge(x, y, w, h, grad_id=None, high_left=True, stroke=STROKE_DARK, sw=1.15, color="#D89180") -> str:
+def gradient_wedge(x, y, w, h, grad_id=None, high_left=True, stroke=STROKE_DARK, sw=1.15, color="#D99F91") -> str:
     """Fade from the tall end, or reuse a gradient already defined by the caller."""
     defs = ""
     if not grad_id:
@@ -218,11 +218,13 @@ def draw_matrigel_hook(cx, cy, scale=1.0, angle=0.0, sw=1.55) -> str:
     return smooth_path(rpts, stroke="#FFFFFF", sw=sw * scale, tension=0.32)
 
 
-def draw_amyloid_plaque(cx, cy, r=7.5, tint="orange", color=None) -> str:
+def draw_amyloid_plaque(cx, cy, r=7.5, tint="coral", color=None) -> str:
     """Spiky, irregular spotted orange-red amyloid plaque cluster (distinct from smooth Dopamine spheres)."""
     out = []
     core_col = "#EC8E3B" if tint == "orange" else "#E26745"
-    edge_col = "#C84B28"
+    if tint == "coral":
+        core_col = "#D78670"
+    edge_col = "#A45748" if tint == "coral" else "#C84B28"
     # Irregular spiky silhouette (14 alternating radii)
     pts = []
     radii_mult = [1.28, 0.72, 1.15, 0.78, 1.32, 0.68, 1.18, 0.75, 1.25, 0.70, 1.16, 0.76, 1.22, 0.74]
@@ -255,6 +257,83 @@ def draw_black_star_mark(cx, cy, r=5.2) -> str:
 # ---------------------------------------------------------------------------
 # Organic Biological Entity Primitives (100% Native Editable Vector Paths)
 # ---------------------------------------------------------------------------
+def _tapered_branch(start, end, width, bend, fill, tip=0):
+    """A filled, curved branch with independent basal and distal widths."""
+    x, y = start
+    dx, dy = end[0] - x, end[1] - y
+    length = math.hypot(dx, dy)
+    if not length:
+        return ""
+
+    def pt(t, offset):
+        return f"{x + dx*t - dy*offset/length:.2f},{y + dy*t + dx*offset/length:.2f}"
+
+    a, b = width / 2, tip / 2
+    near, far = .69*a + .31*b, .28*a + .72*b
+    d = (f"M{pt(0, a)} C{pt(.32, bend+near)} {pt(.65, -bend*.45+far)} {pt(1, b)} "
+         f"L{pt(1, -b)} C{pt(.65, -bend*.45-far)} {pt(.32, bend-near)} {pt(0, -a)} Z")
+    return f'<path d="{d}" fill="{fill}"/>'
+
+
+def _branched_neuron(cx, cy, scale, fill, stroke, angle, axon_len, axon_curve,
+                     dendrite_style, axon_pts, seed, core_dot_color):
+    """Build a dendritic fan with a clear sector at the axon hillock."""
+    out = []
+    direction = math.radians(angle + 90)
+
+    def offset(origin, theta, distance):
+        return (origin[0] + distance * math.cos(theta), origin[1] + distance * math.sin(theta))
+
+    center = (cx, cy)
+    s = scale
+    if dendrite_style == "compact":
+        s *= .77
+    branches = [62, 115, 162, 205, 250, 305]
+    if dendrite_style == "bushy":
+        branches = [54, 91, 127, 165, 202, 238, 275, 311]
+    for i, degrees in enumerate(branches):
+        theta = direction + math.radians(degrees + (seed + i * 3) % 7 - 3)
+        sign = 1 if i % 2 else -1
+        fork = offset(center, theta, (10 + (seed + 2*i) % 4) * s)
+        out.append(_tapered_branch(center, fork, 4*s, sign*1.7*s, fill, 1.25*s))
+        out.append(f'<circle cx="{fork[0]:.2f}" cy="{fork[1]:.2f}" r="{.74*s:.2f}" fill="{fill}"/>')
+        # Keep sister tips in distinct angular sectors, with one longer continuation.
+        for side, reach in ((1, 10 + i % 3), (-1, 6.7 + i % 4)):
+            branch_angle = theta + sign * side * (.28 if side == 1 else .64)
+            tip = offset(fork, branch_angle, reach*s)
+            out.append(_tapered_branch(fork, tip, 1.55*s, sign*side*1.45*s, fill))
+        if dendrite_style != "compact" and i % 2 == 0:
+            twig = offset(center, theta, 7*s)
+            out.append(_tapered_branch(twig, offset(twig, theta - sign*.81, 6.6*s),
+                                       1.12*s, -.75*sign*s, fill))
+
+    if axon_pts is None and axon_len > 0:
+        axon_pts = [offset(offset(center, direction, t*axon_len), direction + math.pi/2,
+                           curve * min(axon_curve * scale, axon_len * .12))
+                    for t, curve in [(0, 0), (.24, .48), (.53, -.31), (.8, .23), (1, 0)]]
+    if axon_pts and len(axon_pts) >= 2:
+        # A wider hillock narrows into the gently curved axon shaft.
+        out.append(_tapered_branch(center, axon_pts[1], 4.2*scale, 0, fill, 1.1*scale))
+        out.append(smooth_path(axon_pts, stroke=fill, sw=1.18*scale, tension=.19))
+        end = axon_pts[-1]
+        tangent = math.atan2(end[1]-axon_pts[-2][1], end[0]-axon_pts[-2][0])
+        for side in (-1, 1):
+            joint = offset(end, tangent+side*.58, (6+side)*scale)
+            out.append(_tapered_branch(end, joint, 1.32*scale, -side*scale, fill, .84*scale))
+            for turn in (.15, 1.0):
+                tip = offset(joint, tangent+side*turn, (7-turn)*scale)
+                out.append(_tapered_branch(joint, tip, .96*scale, side*scale, fill, .46*scale))
+                out.append(f'<ellipse cx="{tip[0]:.2f}" cy="{tip[1]:.2f}" '
+                           f'rx="{1.25*scale:.2f}" ry="{.95*scale:.2f}" fill="{fill}"/>')
+
+    out.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{4.9*s:.2f}" ry="{4.55*s:.2f}" fill="{fill}"/>')
+    out.append(f'<circle cx="{cx}" cy="{cy}" r="{2.75*s:.2f}" fill="{core_dot_color or "#E4EFF5"}" '
+               f'stroke="{stroke}" stroke-width="{min(.36*s, 1.3):.2f}"/>')
+    if not core_dot_color:
+        out.append(f'<circle cx="{cx+.42*s:.2f}" cy="{cy-.3*s:.2f}" r="{1.05*s:.2f}" fill="{stroke}"/>')
+    return "\n".join(out)
+
+
 def draw_neuron(
     cx, cy,
     scale=1.0,
@@ -267,9 +346,12 @@ def draw_neuron(
     axon_pts=None,
     seed=0,
     core_dot_color="",
+    tapered=True,
 ) -> str:
-    """Organic asymmetric multipolar neuron with concave pyramidal soma, nucleus,
-    curved branching dendrites, and sinuous axon with arborized terminals."""
+    """Use tapered dendrites by default. Set tapered=False for the compact Fig. 2 artwork."""
+    if tapered:
+        return _branched_neuron(cx, cy, scale, fill, stroke, angle, axon_len, axon_curve,
+                                dendrite_style, axon_pts, seed, core_dot_color)
     out = []
     soma_r = 6.0 * scale
 
@@ -354,7 +436,7 @@ def draw_neuron(
     return "\n".join(out)
 
 
-def draw_microglia(cx, cy, scale=1.0, color=COL_MICROGLIA, stroke=COL_MICROGLIA_ST, angle=0.0) -> str:
+def draw_microglia(cx, cy, scale=1.0, color=COL_MICROGLIA, stroke=COL_MICROGLIA_ST, angle=0.0, tapered=True) -> str:
     """Organic ramified green microglia with plump soma and tapering curved processes."""
     out = []
     arm_specs = [
@@ -364,6 +446,13 @@ def draw_microglia(cx, cy, scale=1.0, color=COL_MICROGLIA, stroke=COL_MICROGLIA_
     for da, base_L, bend in arm_specs:
         ang = math.radians(da + angle)
         L = base_L * scale
+        if tapered:
+            joint = (cx + math.cos(ang)*L*.56, cy + math.sin(ang)*L*.56)
+            out.append(_tapered_branch((cx, cy), joint, 2.7*scale, bend*L*.55, color, 1.15*scale))
+            for turn, reach in ((-.63, .43), (.07, .59), (.68, .36)):
+                tip = (joint[0] + math.cos(ang+turn)*L*reach, joint[1] + math.sin(ang+turn)*L*reach)
+                out.append(_tapered_branch(joint, tip, 1.45*scale, turn*scale, color))
+            continue
         xm = cx + math.cos(ang + bend) * L * 0.56
         ym = cy + math.sin(ang + bend) * L * 0.56
         xe = cx + math.cos(ang - bend * 0.5) * L
@@ -378,13 +467,20 @@ def draw_microglia(cx, cy, scale=1.0, color=COL_MICROGLIA, stroke=COL_MICROGLIA_
     return "\n".join(out)
 
 
-def draw_astrocyte(cx, cy, scale=1.0, color="#EB8A44", stroke="#B85F20", angle=0.0) -> str:
+def draw_astrocyte(cx, cy, scale=1.0, color="#CF9080", stroke="#88574E", angle=0.0, tapered=True) -> str:
     """Organic star-shaped astrocyte with irregular radiating branches."""
     out = []
     specs = [(0, 16), (48, 13), (92, 17), (144, 14), (195, 16), (242, 13), (294, 15), (332, 12)]
     for da, base_L in specs:
         ang = math.radians(da + angle)
         L = base_L * scale
+        if tapered:
+            tip = (cx + math.cos(ang)*L, cy + math.sin(ang)*L)
+            out.append(_tapered_branch((cx, cy), tip, 4.6*scale, 1.8*scale, color))
+            joint = (cx + math.cos(ang)*L*.52, cy + math.sin(ang)*L*.52)
+            bud = (joint[0] + math.cos(ang+.63)*L*.4, joint[1] + math.sin(ang+.63)*L*.4)
+            out.append(_tapered_branch(joint, bud, 1.5*scale, .9*scale, color))
+            continue
         xm = cx + math.cos(ang + 0.14) * L * 0.55
         ym = cy + math.sin(ang + 0.14) * L * 0.55
         xe = cx + math.cos(ang - 0.06) * L
@@ -449,10 +545,13 @@ def draw_psyn(cx, cy, scale=1.0, angle=0.0, color=COL_PSYN) -> str:
     return "\n".join(out)
 
 
-def draw_spheroid(cx, cy, r=14.0, mode="purple", color=None) -> str:
+def draw_spheroid(cx, cy, r=14.0, mode="lavender", color=None) -> str:
     """Organic lobulated 3D multicellular spheroid (irregular bumpy perimeter, dark nuclear dots)."""
     out = []
-    if mode == "purple":
+    if mode == "lavender":
+        pal = ["#B099BD", "#BCAAC7", "#9D89AC", "#D8CCDE", "#AC9BB9"]
+        st, nuc = "#756582", "#524264"
+    elif mode == "purple":
         pal = ["#7D5B91", "#9371A8", "#6C4C7E", "#A181B5", "#866399"]
         st = "#4E335E"
         nuc = "#422752"
@@ -482,7 +581,7 @@ def draw_spheroid(cx, cy, r=14.0, mode="purple", color=None) -> str:
     return "\n".join(out)
 
 
-def draw_yeast(cx, cy, scale=1.0, angle=0.0, with_psyn=False, fill=COL_YEAST) -> str:
+def draw_yeast(cx, cy, scale=1.0, angle=0.0, with_psyn=False, fill=COL_YEAST, psyn_color=COL_PSYN) -> str:
     """Budding teal-green yeast cell (mother + smaller daughter bud), optionally containing intracellular p-alpha-syn."""
     tr = f' transform="rotate({angle:.1f} {cx:.1f} {cy:.1f})"' if abs(angle) > 0.1 else ""
     out = [
@@ -493,7 +592,7 @@ def draw_yeast(cx, cy, scale=1.0, angle=0.0, with_psyn=False, fill=COL_YEAST) ->
     ]
     if with_psyn:
         # Intracellular blue alpha-synuclein fibril aggregate inside mother yeast cell
-        out.append(draw_psyn(cx - 2.6 * scale, cy + 0.2 * scale, scale=0.48 * scale, angle=15))
+        out.append(draw_psyn(cx - 2.6 * scale, cy + 0.2 * scale, scale=0.48 * scale, angle=15, color=psyn_color))
     out.append('</g>')
     return "\n".join(out)
 
@@ -517,7 +616,7 @@ def draw_cell_trap(cx, cy, scale=1.0, fill="#B8CBDD") -> str:
     )
 
 
-def draw_muscle_fiber(pts, sw=9.0, color=COL_MUSCLE, edge="#C45836", light=COL_MUSCLE_INNER, shade="#D66441") -> str:
+def draw_muscle_fiber(pts, sw=9.0, color=COL_MUSCLE, edge="#995F55", light=COL_MUSCLE_INNER, shade="#BC796C") -> str:
     """Plump wavy striated coral-orange muscle fiber bundle with internal myofibril striations."""
     outer = smooth_path(pts, stroke=edge, sw=sw + 1.5, fill="none")
     mid = smooth_path(pts, stroke=color, sw=sw, fill="none")
@@ -526,7 +625,7 @@ def draw_muscle_fiber(pts, sw=9.0, color=COL_MUSCLE, edge="#C45836", light=COL_M
     return "\n".join([outer, mid, hi1, hi2])
 
 
-def draw_endothelial_cells(x, y, count, cw, ch, horizontal=True, fill="#F4C78D", stroke="#A66A3E", nuc="#BD5338", damaged_indices=None) -> str:
+def draw_endothelial_cells(x, y, count, cw, ch, horizontal=True, fill="#EAC7AB", stroke="#956955", nuc="#A06152", damaged_indices=None, abeta_color=COL_ABETA) -> str:
     """Tightly packed cobblestone endothelial cells with oval nuclei (BBB wall), optional red A-beta leakage staining."""
     damaged = set(damaged_indices or [])
     out = []
@@ -554,11 +653,11 @@ def draw_endothelial_cells(x, y, count, cw, ch, horizontal=True, fill="#F4C78D",
         if k in damaged:
             # Red A-beta infiltration/damage stain on left BBB endothelial cell (indices 0, 3, 4 in panel c)
             out.append(f'<ellipse cx="{cx-1.2:.1f}" cy="{cy:.1f}" rx="{cw*0.36:.1f}" ry="{ch*0.34:.1f}" fill="#D62839" fill-opacity="0.72" stroke="none"/>')
-            out.append(draw_amyloid_beta(cx, cy, scale=0.32, angle=k * 35))
+            out.append(draw_amyloid_beta(cx, cy, scale=0.32, angle=k * 35, color=abeta_color))
     return "\n".join(out)
 
 
-def draw_osmotic_pump(cx, cy, scale=1.0, fill="#A4DADB") -> str:
+def draw_osmotic_pump(cx, cy, scale=1.0, fill="#BADADD") -> str:
     """Translucent teal-cyan 3D water bath cylinder with submerged osmotic pump capsule."""
     s = scale
     rx, ry = 54 * s, 19 * s
@@ -606,23 +705,26 @@ def draw_triangle(cx, cy, r, fill=COL_BDNF, stroke="#B24A2D") -> str:
     return f'<polygon points="{" ".join(pts)}" fill="{fill}" stroke="{stroke}" stroke-width="0.5"/>'
 
 
-def draw_vesicle(cx, cy, r=8.2, cargo="none", cargo_count=1, fill="#8DD0B3") -> str:
-    out = [f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{fill}" stroke="#2F8E6E" stroke-width="0.65"/>']
+def draw_vesicle(cx, cy, r=8.2, cargo="none", cargo_count=1, fill="#B7D9CD",
+                 stroke="#427B70", cargo_fill=COL_BDNF, centered=True) -> str:
+    out = [f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="{fill}" stroke="{stroke}" stroke-width="0.65"/>']
     if cargo not in ("none", "bdnf", "prmt6") or (cargo == "prmt6" and cargo_count not in (1, 2, 3)):
         raise ValueError("Expected none, bdnf or prmt6 (1–3 markers)")
     if cargo == "bdnf":
-        out.append(draw_triangle(cx + r * 0.08, cy - r * 0.04, r * 0.58))
+        # The triangle vertices are at y offsets -1, +0.75, +0.75 radii.
+        dx, dy = (0, -0.58 / 6) if centered else (0.08, -0.04)
+        out.append(draw_triangle(cx + r * dx, cy + r * dy, r * 0.58, fill=cargo_fill))
     elif cargo == "prmt6":
         if cargo_count == 1:
-            out.append(draw_pentagon(cx + r * 0.15, cy + r * 0.62, r * 0.44))
+            out.append(draw_pentagon(cx + r * 0.15, cy + r * 0.62, r * 0.44, fill=cargo_fill))
         elif cargo_count == 2:
             for ang in (-110, 48):
                 rad = math.radians(ang)
-                out.append(draw_pentagon(cx + math.cos(rad) * r * 0.78, cy + math.sin(rad) * r * 0.78, r * 0.40))
+                out.append(draw_pentagon(cx + math.cos(rad) * r * 0.78, cy + math.sin(rad) * r * 0.78, r * 0.40, fill=cargo_fill))
         else:  # 3 pentagons
             for ang in (-80, 45, 165):
                 rad = math.radians(ang)
-                out.append(draw_pentagon(cx + math.cos(rad) * r * 0.78, cy + math.sin(rad) * r * 0.78, r * 0.40))
+                out.append(draw_pentagon(cx + math.cos(rad) * r * 0.78, cy + math.sin(rad) * r * 0.78, r * 0.40, fill=cargo_fill))
     return "\n".join(out)
 
 

@@ -20,6 +20,7 @@
 | 理清贡献和章节 | [`sections/`](sections/) | 标题、摘要、引言、相关工作、方法、实验、局限的写法和虚构例子 |
 | 画开题技术路线图 | [`roadmap-template/`](roadmap-template/) | 两套可编辑 PPT 骨架，中英文各一份 |
 | 画方法图、架构图 | [`architecture-figure/`](architecture-figure/) | 可编辑 SVG / PPTX / PNG、Skill 和六个方向的示例 |
+| 画生物机制图 | [生物零件与示例](examples/bio/) | 用可调色、可缩放的细胞、蛋白和微流控零件绘制轴突运输与器官芯片图 |
 | 对照论文图、取零件 | [`figure-gallery/`](figure-gallery/) | 六个学科的 18 组改前改后、可编辑图稿和 30 件自绘零件 |
 | 做图形摘要 | [`graphical-abstract/`](graphical-abstract/) | 先选结论再画的步骤、五个专业的改前改后 |
 | 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比、多方法颜色示例，以及两套 CC BY 4.0 低饱和自然色板（含 UCI 真数据四图） |
