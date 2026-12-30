@@ -79,7 +79,7 @@ python scripts/redraw.py --data examples/heatmap/data.json --chart heatmap \
 想直接抄《顶刊这套低饱和配色》的色号时，加 `--palette a` 或 `--palette b`；不传该参数时本模块仍输出原来的 Okabe-Ito/灰阶图，行为不变。
 
 - **A 套（粉彩器官芯片）**：`#EFA895 #A1C4DB #B099BD #4FAD93`，浅底 `#D8CCDE`；热图自动用蓝→白→杏发散色带，相关性矩阵固定 `vmin=-1, vmax=1`。
-- **B 套（冰川青蓝×暖杏陶土）**：色号 `#5D929F #73A1AC #C9E6E6 #ECBA96 #CD8F6A`；分类时按冷暖交替取 `#5D929F #ECBA96 #73A1AC #CD8F6A #C9E6E6`，浅青 `#C9E6E6` 放最后，避免前几组都是相近青色。
+- **B 套（冰川青蓝×暖杏陶土）**：色号 `#5D929F #73A1AC #C9E6E6 #ECBA96 #CD8F6A`；分类时按冷暖交替取 `#5D929F #ECBA96 #73A1AC #CD8F6A #C9E6E6`，浅青 `#C9E6E6` 放最后，避免前几组都是相近青色。适合两组冷暖对比；两个青色很接近，三组以上建议用 A 套。
 - 多组线/点会**同时换线型和点形**，避免只靠颜色；但 A 套四主色明度接近（CIE L\* 约 65–77），**黑白打印下仍会混，不能宣称灰度可分**，请务必看 `--gray-check`。
 - 图内英文要 Times 衬线时加 `--font-family serif`。
 - 色号取自两篇 Nature Communications (2024) 论文图（CC BY 4.0），出处、DOI 与公开真数据（UCI Auto MPG、Forest Fires）示例见 [`examples/palettes/`](examples/palettes/README.md)；该目录还有一键脚本，生成散点、柱状、热图、折线四图：
