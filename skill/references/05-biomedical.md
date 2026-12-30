@@ -21,3 +21,19 @@
 | 核酸（mRNA / sgRNA） | `#D96B27` | `#FEF5E7` / `#FDE68A` | 波浪状核酸链、酸化内体 |
 | 活性蛋白 / 编辑位点 | `#00A651` | `#F2FAF5` / `#AEBB4D` | Cap、ORF、肽链与折叠蛋白 |
 | 质子 / 酸化破裂强调 | `#DC2626` | `#FEF2F2` | `H⁺` 渐变球、膜破裂弧 |
+
+## 生物零件与小图可读性
+
+在脚本中导入 [bio_primitives.py](../scripts/bio_primitives.py)，把各函数返回的 SVG 片段放入语义分组。以下示例假定已将 Skill 的 scripts 目录加入模块搜索路径。
+
+```python
+import bio_primitives as b
+
+cell = b.draw_neuron(65, 60, scale=1.4, angle=-90, axon_len=90, fill="#598BB6")
+wall = b.draw_endothelial_cells(20, 110, count=6, cw=28, ch=16)
+cargo = b.draw_vesicle(215, 60, r=15, cargo="bdnf", fill="#ACDCCB")
+```
+
+- 以白底为主，分带可从白色过渡到低饱和珊瑚色 `#EFA895`、雾蓝 `#A1C4DB`、淡紫 `#D8CCDE` 或薄荷绿 `#93C8B8`。大面柔和，轮廓用同色系深色，主轮廓在目标画布上约 0.9–1.4 px。高对比色留给小面积载荷和病理标记。
+- 小图先保留分枝、出芽轮廓和载荷形状，再简化纹理。分枝细胞建议至少约 30 px 宽，单载荷囊泡直径至少 16 px，多载荷按数量放大。按实际版宽目检，分不清时放大局部。斑块用毛刺和斑点，避免与光滑分子圆点混淆。
+- `small_arrow(x1, y1, x2, y2, head=5)` 用独立线段和三角形固定尖端大小，极短线自动限制头长。导出后两者可分别编辑，移动时一起选中。通用转换器对 SVG marker 仍用中号箭头，短线请直接用这个函数。结构检查无法确认桌面演示软件中的视觉效果。
