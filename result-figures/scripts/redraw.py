@@ -45,15 +45,17 @@ GRAYS = ["#C9CED6", "#B3BAC4", "#98A1AD", "#7E8896", "#66707C"]
 OKABE_ITO = ["#0072B2", "#E69F00", "#009E73", "#CC79A7", "#56B4E9", "#D55E00"]
 
 # ---- 低饱和自然色板（取自两篇 Nature Communications 2024 CC BY 4.0 论文图，
-# 完整出处与许可见 examples/palettes/README.md 与 SKILL.md「2.9 低饱和自然色板」） ----
+# 完整出处与许可见 examples/palettes/README.md 与 SKILL.md「2.1b 低饱和自然色板」） ----
 # A 套：粉彩器官芯片四主色 + 浅紫打底；发散色带 = 雾霾蓝 -> 白 -> 柔珊瑚杏
 PALETTE_A = ["#EFA895", "#A1C4DB", "#B099BD", "#4FAD93"]
 PALETTE_A_PALE = "#D8CCDE"
 # B 套对应的浅色底（冰川粉青），用于可选区间带
 PALETTE_B_PALE = "#C9E6E6"
 PALETTE_PALE = {"a": PALETTE_A_PALE, "b": PALETTE_B_PALE}
-# B 套：冰川青蓝 × 暖杏陶土五色
-PALETTE_B = ["#5D929F", "#73A1AC", "#C9E6E6", "#ECBA96", "#CD8F6A"]
+# B 套：冰川青蓝 × 暖杏陶土五色。
+# 分类循环顺序按冷暖交替排列（深青-杏-岩青-陶土-浅青），最浅的 #C9E6E6
+# 放最后，避免前几组都是相近青色；色号集合与取色不变。
+PALETTE_B = ["#5D929F", "#ECBA96", "#73A1AC", "#CD8F6A", "#C9E6E6"]
 PALETTES = {"a": PALETTE_A, "b": PALETTE_B}
 # A 套发散色带严格由雾霾蓝、白、柔珊瑚杏构成（蓝负、白零、杏正）。
 CMAP_A_DIV = LinearSegmentedColormap.from_list(
@@ -156,12 +158,12 @@ def _read_csv(path: Path) -> dict:
             for g, v in groups.items()
         ]
         return out
-    # 首列若全部可解析为数值（如 epoch），同时作为折线图 x 轴；
-    # 否则按分类横轴处理：位置 0..n-1，刻度标签保留原始字符串（如 1970-71）。
+    # 首列若全部可解析为数值（如 epoch），作为折线图 x 轴；
+    # 首列为文字时（如 dataset 名）不写 x，infer_chart 才会按柱状图处理。
+    # 文字首列若显式指定 chart: line，则在 draw_line 里用位置轴 + 分类刻度。
     try:
         out["x"] = np.array([float(v) for v in labels], dtype=float)
     except ValueError:
-        out["x"] = np.arange(len(labels), dtype=float)
         out["xtick_labels"] = labels
     return out
 
@@ -482,7 +484,9 @@ def draw_line(ax, data: dict, style: str, palette: str | None = None) -> None:
             for s in series:
                 x = _series_x(s, global_x, len(s["values"]))
                 y = np.asarray(s["values"], dtype=float)
-                ends.append((x[-1], float(np.mean(y[-3:]))))
+                # 标签锚点必须是真实末点；旧实现取末三点均值，末段急升/急降时
+                # 标签会明显偏离终点（如末点 28.2、标签落在 ~24）。
+                ends.append((x[-1], float(y[-1])))
             ys = np.array([e[1] for e in ends])
             adj = _end_label_positions(xmax, ys, ylo2, yhi2)
             for (xe, _), yt, s, c in zip(ends, adj, series, colors):
@@ -652,6 +656,14 @@ def draw_scatter(ax, data: dict, style: str, palette: str | None = None) -> None
             ylo = data["y_min"]
         if data.get("y_max") is not None:
             yhi = data["y_max"]
+        # 自动范围时四周留 5% 数据余量，避免最边缘点的 marker 被坐标轴切掉一半；
+        # 显式给定 x_min/x_max/y_min/y_max 时尊重用户范围，不再外扩。
+        if data.get("x_min") is None and data.get("x_max") is None:
+            xpad = (xhi - xlo) * 0.05 or 1.0
+            xlo, xhi = xlo - xpad, xhi + xpad
+        if data.get("y_min") is None and data.get("y_max") is None:
+            ypad = (yhi - ylo) * 0.05 or 1.0
+            ylo, yhi = ylo - ypad, yhi + ypad
         ax.set_xlim(xlo, xhi)
         ax.set_ylim(ylo, yhi)
         if data.get("legend", "outside") != "none" and len(series) > 1:
