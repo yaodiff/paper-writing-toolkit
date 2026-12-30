@@ -2,7 +2,7 @@
 
 把一份 CSV/JSON 实验数据重绘成可直接放进论文的结果图（柱状图、折线图、热力图），默认输出 **before/after 前后对照**、300 dpi PNG 与矢量 PDF，并附灰度自检图。面向计算机、生物、材料等方向的研究生；不生成架构示意图，不引用任何论文原图。
 
-> **示例数据全部为虚构（FICTIONAL EXAMPLE DATA）**，仅用于演示绘图规范，不代表任何真实实验结果。真实使用时请替换为自己的数据。本次 67 篇样本的结论是：仅 1/44 篇严格采用“自己彩色、其他全灰”，22/44 篇把自己与基线同等对待；10/59 篇画了误差，其中 5 篇未解释误差含义；27/50 篇未在主文与附录找到重复次数；6/65 篇图注首句直接给结论；4/22 篇柱状基线非 0 且无断轴标记，16/22 篇柱顶未标数值。这些是样本观察，不是“效果最好”的证明。作者自己的实验数值、样本量、误差口径等统一写成 `[填：……]`，脚本不会编造统计。
+> **默认示例（`examples/bar|line|heatmap`）数据全部为虚构（FICTIONAL EXAMPLE DATA）**，仅用于演示绘图规范，不代表任何真实实验结果；`examples/palettes/` 例外，使用注明出处的 UCI 公开真实数据（CC BY 4.0）。真实使用时请替换为自己的数据。本次 67 篇样本的结论是：仅 1/44 篇严格采用“自己彩色、其他全灰”，22/44 篇把自己与基线同等对待；10/59 篇画了误差，其中 5 篇未解释误差含义；27/50 篇未在主文与附录找到重复次数；6/65 篇图注首句直接给结论；4/22 篇柱状基线非 0 且无断轴标记，16/22 篇柱顶未标数值。这些是样本观察，不是“效果最好”的证明。作者自己的实验数值、样本量、误差口径等统一写成 `[填：……]`，脚本不会编造统计。
 
 ## 目录结构
 
@@ -18,7 +18,8 @@ result-figures/
 └── examples/
     ├── bar/                  # 柱状图：data.json + before/after 各 png/pdf/gray
     ├── line/                 # 折线图：data.csv + before/after 各 png/pdf/gray
-    └── heatmap/              # 热力图：data.json + before/after 各 png/pdf/gray
+    ├── heatmap/              # 热力图：data.json + before/after 各 png/pdf/gray
+    └── palettes/             # 低饱和 A/B 色板：UCI 真数据四图 + 一键脚本与出处
 ```
 
 每组示例目录还含 `commands.txt`，记录该组的实际生成命令。
@@ -61,8 +62,10 @@ python scripts/redraw.py --data examples/heatmap/data.json --chart heatmap \
 | 参数 | 说明 |
 |---|---|
 | `--data` | 输入 `.csv` / `.json`，格式见 `SKILL.md` 第 1 节 |
-| `--chart` | `auto` / `bar` / `line` / `heatmap` |
+| `--chart` | `auto` / `bar` / `line` / `heatmap` / `scatter` |
 | `--style` | `after`（默认，规范样式）/ `before`（matplotlib 默认风格对照） |
+| `--palette` | `a` / `b`：低饱和自然色板（见下节）；不传则用默认 Okabe-Ito/灰阶，输出与旧版一致 |
+| `--font-family` | `sans`（默认）/ `serif`（Times 系，Liberation Serif） |
 | `--both` | 同时输出 `*_before.*` 与 `*_after.*` |
 | `--name` | 输出文件名前缀（默认数据文件名） |
 | `--out-dir` | 输出目录（默认与数据同目录） |
@@ -70,6 +73,20 @@ python scripts/redraw.py --data examples/heatmap/data.json --chart heatmap \
 | `--dpi` | PNG 分辨率，默认 300 |
 | `--gray-check` | 额外输出 `*.gray.png` 灰度自检图 |
 | `--panel` | 面板标签，如 `(a)` |
+
+## 低饱和自然色板 A/B（可选）
+
+想直接抄《顶刊这套低饱和配色》的色号时，加 `--palette a` 或 `--palette b`；不传该参数时本模块仍输出原来的 Okabe-Ito/灰阶图，行为不变。
+
+- **A 套（粉彩器官芯片）**：`#EFA895 #A1C4DB #B099BD #4FAD93`，浅底 `#D8CCDE`；热图自动用蓝→白→杏发散色带，相关性矩阵固定 `vmin=-1, vmax=1`。
+- **B 套（冰川青蓝×暖杏陶土）**：`#5D929F #73A1AC #C9E6E6 #ECBA96 #CD8F6A`。
+- 多组线/点会**同时换线型和点形**，避免只靠颜色；但 A 套四主色明度接近（CIE L\* 约 65–77），**黑白打印下仍会混，不能宣称灰度可分**，请务必看 `--gray-check`。
+- 图内英文要 Times 衬线时加 `--font-family serif`。
+- 色号取自两篇 Nature Communications (2024) 论文图（CC BY 4.0），出处、DOI 与公开真数据（UCI Auto MPG、Forest Fires）示例见 [`examples/palettes/`](examples/palettes/README.md)；该目录还有一键脚本，生成散点、柱状、热图、折线四图：
+
+```bash
+bash examples/palettes/run_examples.sh /tmp/palettes
+```
 
 ## 输出
 
@@ -95,7 +112,8 @@ python scripts/redraw.py --data examples/heatmap/data.json --chart heatmap \
 
 ## 数据与统计声明
 
-- `examples/` 下所有数值均为**虚构示例**，由脚本/数据文件人工构造，不对应任何真实实验、论文或数据集。
+- `examples/bar`、`examples/line`、`examples/heatmap` 下的数值均为**虚构示例**，由脚本/数据文件人工构造，不对应任何真实实验、论文或数据集。
+- `examples/palettes/` 是例外：使用 UCI Auto MPG 与 Forest Fires 的**公开真实数据**汇总表（CC BY 4.0，来源与 DOI 见该目录 README），仅用于演示色板，不代表任何实验结论。
 - 脚本只做可视化，不做统计检验；显著性、p 值、置信区间、样本量等必须由作者用真实数据计算后填入图注。
 - 真实数据请直接替换数据文件，不要修改示例文件；CSV 首列可作为横轴，`列名_err` 为误差，`# highlight: 名称` 指定主角。
 

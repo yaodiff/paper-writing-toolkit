@@ -1,0 +1,14 @@
+{
+  "_comment": "真实数据：UCI Auto MPG（DOI 10.24432/C5859H，CC BY 4.0）。柱高为各 origin×年份窗口的 MPG 均值，误差棒为均值标准误（SE）；由 398 条记录计算，model_year 为两位年份，按 1900+ 还原。",
+  "chart": "bar",
+  "categories": ["1970-73", "1974-77", "1978-82"],
+  "x_label": "Model year window",
+  "y_label": "Mean fuel efficiency (MPG)",
+  "y_min": 0,
+  "annotate_values": true,
+  "series": [
+    {"name": "USA", "values": [16.0, 19.0, 25.3], "errors": [0.44, 0.55, 0.66]},
+    {"name": "Europe", "values": [24.7, 25.8, 32.5], "errors": [0.73, 0.89, 1.64]},
+    {"name": "Japan", "values": [24.7, 28.1, 33.5], "errors": [1.21, 1.00, 0.79]}
+  ]
+}

@@ -22,7 +22,7 @@
 | 画方法图、架构图 | [`architecture-figure/`](architecture-figure/) | 可编辑 SVG / PPTX / PNG、Skill 和六个方向的示例 |
 | 对照论文图、取零件 | [`figure-gallery/`](figure-gallery/) | 六个学科的 18 组改前改后、可编辑图稿和 30 件自绘零件 |
 | 做图形摘要 | [`graphical-abstract/`](graphical-abstract/) | 先选结论再画的步骤、五个专业的改前改后 |
-| 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比和多方法颜色示例 |
+| 画结果图 | [`result-figures/`](result-figures/) | matplotlib 样式、改图脚本、前后对比、多方法颜色示例，以及两套 CC BY 4.0 低饱和自然色板（含 UCI 真数据四图） |
 | 整理表格和图注 | [`tables/`](tables/) | LaTeX 模板、数值标记、提升量写法和图注好坏对照 |
 | 交图前核对 | [`figure-review/`](figure-review/) | 结构图核对表、8 个容易写过头的词、拿 CSV 核图注的脚本、可编辑的 U-Net |
 | 投稿前先查内容 | [`checklist/REJECTION_PRECHECK.md`](checklist/REJECTION_PRECHECK.md) | 十分钟八项自审：验证、贡献、范围、对比、正确性和可读性 |

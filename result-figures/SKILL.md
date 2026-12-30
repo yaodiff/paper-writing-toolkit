@@ -12,7 +12,7 @@ description: 把论文实验结果（柱状图、折线图、热力图）从一�
 - `--both` 一次产出 `*_before.*` 与 `*_after.*`；
 - 默认输出 PNG（300 dpi）+ PDF（TrueType 字体，文字可选中），可选 SVG 与灰度自检图。
 
-> 红线：本模块**不编造任何统计结论**。本次 67 篇样本的结论见 [`../research/findings.md`](https://github.com/yaodiff/paper-writing-toolkit/blob/main/research/findings.md)：仅 1/44 篇严格采用“自己彩色、其他全灰”，22/44 篇把自己与基线同等对待；10/59 篇画了误差，其中 5 篇未解释含义；27/50 篇未找到重复次数；6/65 篇图注首句给结论；4/22 篇柱状基线非 0 且无断轴标记，16/22 篇柱顶未标数值。这些比例只描述非随机样本，不是“效果最好”的证明。作者自己实验的数值、样本量、误差口径等写成 `[填：……]`，不得编造。示例数据全部是**虚构示例**，不得当作实验证据。
+> 红线：本模块**不编造任何统计结论**。本次 67 篇样本的结论见 [`../research/findings.md`](https://github.com/yaodiff/paper-writing-toolkit/blob/main/research/findings.md)：仅 1/44 篇严格采用“自己彩色、其他全灰”，22/44 篇把自己与基线同等对待；10/59 篇画了误差，其中 5 篇未解释含义；27/50 篇未找到重复次数；6/65 篇图注首句给结论；4/22 篇柱状基线非 0 且无断轴标记，16/22 篇柱顶未标数值。这些比例只描述非随机样本，不是“效果最好”的证明。作者自己实验的数值、样本量、误差口径等写成 `[填：……]`，不得编造。`examples/bar|line|heatmap` 的数据是**虚构示例**，不得当作实验证据；`examples/palettes/` 是注明出处的 UCI 公开真实数据（CC BY 4.0），仅用于演示配色。
 
 ## 0. 安装与运行
 
@@ -24,8 +24,9 @@ python scripts/redraw.py --data <数据文件> --chart auto --both \
 
 - 无网络/系统 Python 缺 matplotlib 时，可把已装好的库目录通过 `PYTHONPATH` 指过去；脚本本身不依赖任何绝对路径。
 - 输出默认写到数据文件同目录；`--out-dir` 可改；`--name` 改前缀。
-- `--chart auto` 按数据推断：有 `matrix` 字段→热力图；有 `x`/首列数值→折线；否则柱状。
+- `--chart auto` 按数据推断：有 `matrix` 字段→热力图；有 `points`/`chart: scatter`→散点；有 `x`/首列数值→折线；否则柱状。
 - 支持 `--panel "(a)"` 加面板标签（左上角加粗）。
+- `--palette a|b` 切换低饱和自然色板（见 2.1b）；`--font-family serif` 把图内英文/数字换成 Times 系。不传 `--palette` 时输出与历史版本完全一致。
 
 ## 1. 数据格式
 
@@ -73,7 +74,22 @@ JSON 可给每条曲线独立 `x`、`values`、`errors`，或 `lower`/`upper` �
 - `outside`：图例置于图上方（曲线多、标签长时）；
 - `none`：不画图例（图注或正文已说明时）。
 
-### 1.3 热力图（JSON）
+### 1.3 散点图（CSV 或 JSON）
+
+CSV：首列为分组名（如产地、组别），第 2、3 列为 x、y 数值；元信息行支持 `# chart: scatter`、`# x_label`、`# y_label`：
+
+```csv
+# chart: scatter
+# x_label: Vehicle weight (kg)
+# y_label: Fuel efficiency (MPG)
+name,weight_kg,mpg
+USA,1589.4,18.0
+...
+```
+
+JSON 用 `"chart": "scatter"` + `"points": [{"name": ..., "x": [...], "y": [...]}]`。`--palette a/b` 下每组自动配不同点形；默认模式统一圆点。
+
+### 1.4 热力图（JSON）
 
 ```json
 {
@@ -88,7 +104,8 @@ JSON 可给每条曲线独立 `x`、`values`、`errors`，或 `lower`/`upper` �
 ```
 
 - 矩阵元素为数值；`annotate_cells` 缺省在 ≤96 格时自动标注，文字颜色按背景亮度自适应（深底白字/浅底深字）。
-- 色带固定 `viridis`（色觉友好、灰度单调）；`before` 刻意用 `jet` 做反面教材。
+- 色带默认 `viridis`（色觉友好、灰度单调）；`before` 刻意用 `jet` 做反面教材。
+- `"correlation": true` 时强制 `vmin=-1, vmax=1`（相关性矩阵专用，0 固定为色带中点）；也可显式给 `vmin`/`vmax`。`--palette a` 时 after 自动改用蓝→白→杏发散色带，`--palette b` 用青→白→赭发散色带。
 
 ## 2. 具体可执行的绘图规则
 
@@ -101,6 +118,17 @@ JSON 可给每条曲线独立 `x`、`values`、`errors`，或 `lower`/`upper` �
 3. 同一方法在同一篇论文的所有图中颜色、线型、标记必须一致；在图注或图例中给全称，不要只用缩写。
 4. 禁止用红/绿作为唯一区分手段（红绿色盲不可辨）；需要区分时同时用颜色 + 线型/标记/直接标签。
 5. 示例：`examples/line/line_after.png` 是“单主角蓝+灰阶”；`examples/line/line_multi.png` 是“多方法保留颜色，并用线型/标记/线宽突出主角”。后者的数据文件通过 `# color_mode: multi` 启用。
+
+### 2.1b 低饱和自然色板 A/B（可选，`--palette a|b`）
+
+当目标期刊/专辑偏好柔和、低饱和的“自然期刊风”配色，或用户明确要求抄这套色号时，用 `--palette a` 或 `--palette b`；**不传参数时仍走 2.1 的 Okabe-Ito/灰阶默认方案，输出不变**。两套色号与出处（CC BY 4.0，Nature Communications 2024 两篇论文的 Fig. 2 / Fig. 1）见 [`examples/palettes/README.md`](examples/palettes/README.md)，禁止只搬色号不写出处。
+
+- **A 套**：`#EFA895 #A1C4DB #B099BD #4FAD93` + 浅底 `#D8CCDE`；热图自动使用 `#A1C4DB → 白 → #EFA895` 发散色带，数据标 `"correlation": true` 时固定 `vmin=-1, vmax=1`，0 锁在白色。
+- **B 套**：`#5D929F #73A1AC #C9E6E6 #ECBA96 #CD8F6A`；相关性热图用 `#5D929F → 白 → #CD8F6A`。
+- 色板模式下多组线/点**默认同时换线型与点形**（实/虚/点划/点 + o/s/^/D/v），柱顶数值用本组颜色；这与默认模式的“单主角加粗+灰阶”不同，A/B 套各系列平等着色。
+- **黑白限制必须照实写**：A 套四主色 CIE L\* 约 65–77，转灰度后明度接近、会混（实测 Rec.601 灰度约为 142/164/187/188）。线型/点形/末端标签只能部分缓解，**不得宣称黑白打印下可完全区分**；交付前跑 `--gray-check` 并逐张查看，必要时减少同图系列数或改用灰阶主角方案。B 套明度跨度更大，但最浅的 `#C9E6E6` 与白底对比弱，散点已加细深边。
+- 图内英文要求 Times 衬线时加 `--font-family serif`（Liberation Serif 度量兼容 Times New Roman）；该参数只影响 after，不影响 before 对照。
+- 真实数据最小示例（UCI Auto MPG、Forest Fires，四图）在 `examples/palettes/`，一键运行 `bash examples/palettes/run_examples.sh /tmp/palettes`；数据来源与许可见该目录 README。
 
 ### 2.2 标签、图例与线尾标注
 
@@ -189,6 +217,6 @@ JSON 可给每条曲线独立 `x`、`values`、`errors`，或 `lower`/`upper` �
 - 不做子图网格（多面板 `(a)(b)(c)` 自动排版）、双轴图、箱线图/小提琴图、散点回归、生存曲线、ROC/PR 曲线；需要时在 `redraw.py` 中按现有 `draw_*` 模式扩展。
 - 不做统计检验与显著性标注（星号、p 值）；只画数据与误差，检验由作者用真实统计完成。
 - 不处理中文长标签的自动换行（当前需在数据里手动换行或缩短）；字体回退依赖系统安装的 CJK 字体。
-- 热力图不支持非均匀网格、对数色标、annotate 自动换行；跨图统一色标需手动给 `vmin/vmax`（当前 JSON 读取尚未透传这两个键，需要时在 `draw_heatmap` 增加）。
+- 热力图不支持非均匀网格、对数色标、annotate 自动换行；跨图统一色标在 JSON 里给 `vmin/vmax`（已透传），相关性矩阵可直接给 `"correlation": true` 锁定 `[-1, 1]`。
 - 灰度自检是亮度近似，不能替代真实打印机/期刊灰度预览；投稿前应按目标期刊要求实际打印或用其模板检查。
-- 不读取、不引用任何论文原图；所有示例数据均为虚构。
+- 不读取、不引用任何论文原图；`examples/bar|line|heatmap` 数据为虚构，`examples/palettes/` 为注明出处的 UCI 真实数据。
