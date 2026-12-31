@@ -12,21 +12,21 @@
   <strong>01 光充锌电池的复合电极</strong>（化学与材料）<br>
   <a href="figure-gallery/01-solar-zinc/before.png"><img src="figure-gallery/01-solar-zinc/before.png" width="430" alt="光充锌电池复合电极 论文原图"></a>
   <a href="figure-gallery/01-solar-zinc/after.png"><img src="figure-gallery/01-solar-zinc/after.png" width="430" alt="光充锌电池复合电极 改绘后"></a><br>
-  Peng Chen 等（2022），<em>Nature Communications</em>，图 1，DOI `10.1038/s41467-021-27791-7`，原图 © The Author(s) 2022，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本，非原图复制。
+  Peng Chen 等（2022），<em>Nature Communications</em>，图 1，DOI <a href="https://doi.org/10.1038/s41467-021-27791-7">10.1038/s41467-021-27791-7</a>，原图 © The Author(s) 2022，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本，非原图复制。
 </p>
 
 <p>
   <strong>08 斑马鱼肾单位再生</strong>（生物医学）<br>
   <a href="figure-gallery/08-nephron/before.png"><img src="figure-gallery/08-nephron/before.png" width="430" alt="斑马鱼肾单位再生 论文原图"></a>
   <a href="figure-gallery/08-nephron/after.png"><img src="figure-gallery/08-nephron/after.png" width="430" alt="斑马鱼肾单位再生 改绘后"></a><br>
-  Hannah M. Wesselman、Rebecca A. Wingert（2023），<em>eLife</em>，图 1，DOI `10.7554/eLife.86268`，原图绘制 Hannah Wesselman，© 2023 Wesselman and Wingert，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本。
+  Hannah M. Wesselman、Rebecca A. Wingert（2023），<em>eLife</em>，图 1，DOI <a href="https://doi.org/10.7554/eLife.86268">10.7554/eLife.86268</a>，原图绘制 Hannah Wesselman，© 2023 Wesselman and Wingert，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本。
 </p>
 
 <p>
   <strong>07 酵母线粒体分裂</strong>（生物医学）<br>
   <a href="figure-gallery/07-fission/before.png"><img src="figure-gallery/07-fission/before.png" width="430" alt="酵母线粒体分裂 论文原图"></a>
   <a href="figure-gallery/07-fission/after.png"><img src="figure-gallery/07-fission/after.png" width="430" alt="酵母线粒体分裂 改绘后"></a><br>
-  Catherine L. Nezich、Richard J. Youle（2013），<em>eLife</em>，图 1，DOI `10.7554/eLife.00804`，原图绘制 Catherine L. Nezich，Copyright © 2013 Nezich and Youle，<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>；改绘后为本库练习版本。
+  Catherine L. Nezich、Richard J. Youle（2013），<em>eLife</em>，图 1，DOI <a href="https://doi.org/10.7554/eLife.00804">10.7554/eLife.00804</a>，原图绘制 Catherine L. Nezich，Copyright © 2013 Nezich and Youle，<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>；改绘后为本库练习版本。
 </p>
 
 更多学科的 18 组见 [`figure-gallery/README.md`](figure-gallery/README.md)；完整 293 组与 30 件可编辑零件在[配套图库](https://github.com/yaodiff/paper-figure-redraws)。
@@ -36,7 +36,7 @@
 1. 先检查最重要的结论有没有被直接验证。在均分 5.5 到 6.5 的 140 篇拒稿里，67 篇被主席指出缺少关键验证，61 篇被质疑贡献。详见 [`why-rejected/FINDINGS.md`](why-rejected/FINDINGS.md)。
 2. 论文的总分、贡献和可靠性评分相近时，表达分高一点，录用率几乎一样（55.65% 对 55.99%）。先补关键证据，再逐句润色。[匹配口径和组内人数](why-rejected/FINDINGS.md#表达分接近时微调文字的差别很小)
 3. 写清你比最接近的工作多做了哪一步，这一步有什么用。61 篇贡献受质疑的稿件里，40 篇被认为新增价值有限，25 篇被认为主要是组合、移植或小改。同一篇可能两项都算。详见 [`why-rejected/FINDINGS.md`](why-rejected/FINDINGS.md)。
-4. 回审稿意见时先回答问题，字数不用凑。作者答复后，同一位审稿人继续留言的 23,603 条评审里，按文本规则识别出 6,629 条（28.09%）明确提分，另有 1,608 条（6.81%）改分方向不明；规则有误报和漏报，更正说明见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md)。抽样细读时，作者首条回复的中位数分别是 314 词和 325 词。
+4. 回审稿意见时先回答问题，字数不用凑。作者答复后，同一位审稿人继续留言的 23,603 条评审里，按文本规则识别出 6,629 条（28.09%）明确提分，另有 1,608 条（6.81%）改分方向不明；规则有误报和漏报，更正说明见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md)。抽样细读时，审稿人留言表示加分和明确保留原分的两组，作者首条回复的中位数分别是 314 词和 325 词。
 5. 手上已有关键证据，写进这次回复。审稿人明确说保留原分、没加分的往来中，18/89 把关键证据留到终稿再补。审稿人说已加分或会加分的往来中，8/77 这样写。详见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md)。
 6. 让读者能顺着论文读下去，也能说清你和最接近的工作差在哪。研究方向和技术评分相近的 32 对稿件中，表达分较低组更常被指出结构、重复或措辞问题（20/32 对 9/32），也更常被问和前人具体差在哪（13/32 对 4/32）。详见 [`sections/相关工作.md`](sections/相关工作.md)。
 
