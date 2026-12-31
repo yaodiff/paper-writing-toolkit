@@ -34,7 +34,7 @@
 | 检查 | 命令/来源 | 结果 |
 |---|---|---|
 | 拒稿理由汇总复算 | `analyze_reviews.py`、`analyze_meta_reviews.py`、`summarize_readings.py` 读取公开快照 | 退出码均为 0；生成的 `summary.json`、`meta_summary.json`、`review_stats.csv`、`paper_stats.csv`、`subscore_stats.csv`、`reading_summary.json` 与验收汇总一致 |
-| 回复全量计数复算 | `iclr2025_population.py` 读取公开 JSONL | 退出码 0；23,603 条后续留言、5,814 条提分表态及时间桶计数一致；分层录用需要完整 `papers.jsonl` 方向元数据，本地仅有 reviews 快照，未复现该分层 |
+| 回复全量计数复算 | `iclr2025_population.py` 读取公开 JSONL | 退出码 0；23,603 条后续留言、5,814 条提分表态及时间桶计数一致；分层录用需要完整 `papers.jsonl` 方向元数据，本地仅有 reviews 快照，未复现该分层。**注（2026-12-31）**：此处 5,814 为旧规则复算值，新规则结果为明确提分 6,629、方向不明 1,608，见 `../rebuttal/FINDINGS.md` 更正说明；本行为当时验证记录 |
 | 回复精读编码复算 | `rebuttal.py summarize` 读取本地匿名编码 | 退出码 0；覆盖计数、77/89 深读样本和作者编码一致 |
 | 章节汇总核对 | `presentation_summary.json`、`abstract_summary.json`、`summary.json` | 与验收文件逐字段一致；只含聚合数字 |
 | 投稿检查脚本 | `check_submission.py examples/sample_paper` / `broken_paper` | 退出码 0 / 1；问题样例 `FAIL=8 WARN=4` |
