@@ -2,38 +2,41 @@
 
 给研究生的本地写作工具：从章节、图表、表格到投稿前自审和审稿回复，都有可复制的模板、示例和检查脚本。
 
-> 想直接对照真实论文图的改前改后、下载可编辑 PPTX/SVG 和 30 件通用零件，去姊妹库 [论文图重画对照库 paper-figure-redraws](https://github.com/yaodiff/paper-figure-redraws)：293 组开放获取论文图的同图重画或由数据表新画，覆盖 6 大学科，每组都附原作者、期刊、图号、DOI 和许可。本仓库 `figure-gallery/` 里也收了其中 18 组的精选。
+> 配套图库 [paper-figure-redraws](https://github.com/yaodiff/paper-figure-redraws) 有 293 组论文图改前改后、可编辑 PPTX/SVG 和 30 件零件，每组附原作者、期刊、图号、DOI 与许可；本仓库 `figure-gallery/` 收了其中 18 组精选。
 
-## 改前改后（已改绘）
+## 改前改后
 
-下面三组都取自本仓库 `figure-gallery/`，左为论文原图，右为按同一内容**已改绘**的版本；点图看大图，每组可下载 PPTX/SVG 自己改。
+下面三组取自本仓库 `figure-gallery/`，左为论文原图，右为改绘后版本；点图看大图，每组可下载 PPTX/SVG 自己改。
 
-| 论文原图 | 改绘（已改绘） |
-|:---:|:---:|
-| ![光充锌电池复合电极原图](figure-gallery/01-solar-zinc/before.png) | ![光充锌电池复合电极改绘](figure-gallery/01-solar-zinc/after.png) |
+<p>
+  <strong>01 光充锌电池的复合电极</strong>（化学与材料）<br>
+  <a href="figure-gallery/01-solar-zinc/before.png"><img src="figure-gallery/01-solar-zinc/before.png" width="430" alt="光充锌电池复合电极 论文原图"></a>
+  <a href="figure-gallery/01-solar-zinc/after.png"><img src="figure-gallery/01-solar-zinc/after.png" width="430" alt="光充锌电池复合电极 改绘后"></a><br>
+  Peng Chen 等（2022），<em>Nature Communications</em>，图 1，DOI `10.1038/s41467-021-27791-7`，原图 © The Author(s) 2022，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本，非原图复制。
+</p>
 
-**01　光充锌电池的复合电极**（化学与材料）：Peng Chen 等，《Coupling aqueous zinc batteries and perovskite solar cells for simultaneous energy harvest, conversion and storage》，*Nature Communications*（2022），图 1，DOI `10.1038/s41467-021-27791-7`，原图 © The Author(s) 2022，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；改绘为本库练习版本，非原图复制。
+<p>
+  <strong>08 斑马鱼肾单位再生</strong>（生物医学）<br>
+  <a href="figure-gallery/08-nephron/before.png"><img src="figure-gallery/08-nephron/before.png" width="430" alt="斑马鱼肾单位再生 论文原图"></a>
+  <a href="figure-gallery/08-nephron/after.png"><img src="figure-gallery/08-nephron/after.png" width="430" alt="斑马鱼肾单位再生 改绘后"></a><br>
+  Hannah M. Wesselman、Rebecca A. Wingert（2023），<em>eLife</em>，图 1，DOI `10.7554/eLife.86268`，原图绘制 Hannah Wesselman，© 2023 Wesselman and Wingert，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>；改绘后为本库练习版本。
+</p>
 
-| 论文原图 | 改绘（已改绘） |
-|:---:|:---:|
-| ![斑马鱼肾单位再生原图](figure-gallery/08-nephron/before.png) | ![斑马鱼肾单位再生改绘](figure-gallery/08-nephron/after.png) |
+<p>
+  <strong>07 酵母线粒体分裂</strong>（生物医学）<br>
+  <a href="figure-gallery/07-fission/before.png"><img src="figure-gallery/07-fission/before.png" width="430" alt="酵母线粒体分裂 论文原图"></a>
+  <a href="figure-gallery/07-fission/after.png"><img src="figure-gallery/07-fission/after.png" width="430" alt="酵母线粒体分裂 改绘后"></a><br>
+  Catherine L. Nezich、Richard J. Youle（2013），<em>eLife</em>，图 1，DOI `10.7554/eLife.00804`，原图绘制 Catherine L. Nezich，Copyright © 2013 Nezich and Youle，<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>；改绘后为本库练习版本。
+</p>
 
-**08　斑马鱼肾单位再生**（生物医学）：Hannah M. Wesselman、Rebecca A. Wingert，《Renal interstitial cells to the rescue》，*eLife*（2023），图 1，DOI `10.7554/eLife.86268`，原图绘制 Hannah Wesselman，© 2023 Wesselman and Wingert，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；改绘为本库练习版本。
-
-| 论文原图 | 改绘（已改绘） |
-|:---:|:---:|
-| ![碳移除论文与评估报告引文原图](figure-gallery/18-bibliometrics/before.png) | ![碳移除论文与评估报告引文改绘](figure-gallery/18-bibliometrics/after.png) |
-
-**18　碳移除论文与评估报告引文**（社科与教育）：Sarah Lück 等，《Scientific literature on carbon dioxide removal revealed as much larger through AI-enhanced systematic mapping》，*Nature Communications*（2025），图 6，DOI `10.1038/s41467-025-61485-8`，原图 © The Author(s) 2025，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；改绘为本库练习版本，百分比与图例按源表重排。
-
-更多学科的 18 组见 [`figure-gallery/README.md`](figure-gallery/README.md)；完整 293 组与 30 件可编辑零件在[对照库](https://github.com/yaodiff/paper-figure-redraws)。
+更多学科的 18 组见 [`figure-gallery/README.md`](figure-gallery/README.md)；完整 293 组与 30 件可编辑零件在[配套图库](https://github.com/yaodiff/paper-figure-redraws)。
 
 ## 先看这六条
 
 1. 先检查最重要的结论有没有被直接验证。在均分 5.5 到 6.5 的 140 篇拒稿里，67 篇被主席指出缺少关键验证，61 篇被质疑贡献。详见 [`why-rejected/FINDINGS.md`](why-rejected/FINDINGS.md)。
 2. 论文的总分、贡献和可靠性评分相近时，表达分高一点，录用率几乎一样（55.65% 对 55.99%）。先补关键证据，再逐句润色。[匹配口径和组内人数](why-rejected/FINDINGS.md#表达分接近时微调文字的差别很小)
 3. 写清你比最接近的工作多做了哪一步，这一步有什么用。61 篇贡献受质疑的稿件里，40 篇被认为新增价值有限，25 篇被认为主要是组合、移植或小改。同一篇可能两项都算。详见 [`why-rejected/FINDINGS.md`](why-rejected/FINDINGS.md)。
-4. 回审稿意见时先回答问题，字数不用凑。作者答复后，同一位审稿人继续留言的 23,603 条评审里，按 2026-12-31 更正后的新规则，6,629 条（28.09%）明确提分，另有 1,608 条（6.81%）改分方向不明；旧版“5,814 条说已加分或会加分”是旧规则口径，详见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md) 的更正说明。抽样细读时，按留言表态分组的提分组与维持组（77 组、89 组，未按实际净升降分组），作者首条回复的中位数分别是 314 词和 325 词。
+4. 回审稿意见时先回答问题，字数不用凑。作者答复后，同一位审稿人继续留言的 23,603 条评审里，按文本规则识别出 6,629 条（28.09%）明确提分，另有 1,608 条（6.81%）改分方向不明；规则有误报和漏报，更正说明见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md)。抽样细读时，作者首条回复的中位数分别是 314 词和 325 词。
 5. 手上已有关键证据，写进这次回复。审稿人明确说保留原分、没加分的往来中，18/89 把关键证据留到终稿再补。审稿人说已加分或会加分的往来中，8/77 这样写。详见 [`rebuttal/FINDINGS.md`](rebuttal/FINDINGS.md)。
 6. 让读者能顺着论文读下去，也能说清你和最接近的工作差在哪。研究方向和技术评分相近的 32 对稿件中，表达分较低组更常被指出结构、重复或措辞问题（20/32 对 9/32），也更常被问和前人具体差在哪（13/32 对 4/32）。详见 [`sections/相关工作.md`](sections/相关工作.md)。
 
