@@ -127,7 +127,7 @@ Yoon Chang Jeong、Seung Chul Han、Cheng Han Wu、Kiju Kang。© The Author(s) 
 |:---:|:---:|
 | [<img src="07-fission/before.png" alt="酵母线粒体分裂原图" width="440">](07-fission/before.png) | [<img src="07-fission/after.png" alt="酵母线粒体分裂改绘" width="440">](07-fission/after.png) |
 
-用箭头串起接触、收缩和分裂，在下排并列野生型和突变型。A 图引线落在复制中的类核内，A、B 图的内质网从背后绕到线粒体前方。沿连通的分叉对照粉色连接复合物，就能看出分裂后有几个子体仍连着内质网。
+结构、数量和标注按原图重描，只换画法：渐变、阴影和黑框去掉，线粒体用浅粉，内质网用浅绿，Dnm1 仍是 8 颗圆珠。下排左右对照蓝紫色的 ERMES，就能看出分裂后有几个子体仍连着内质网。Mitochondrion 改成直排，拟核线团是示意重画。
 
 [改绘版 PPTX](07-fission/after.pptx) · [改绘版 SVG](07-fission/after.svg) · 图 1 · [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/)
 
