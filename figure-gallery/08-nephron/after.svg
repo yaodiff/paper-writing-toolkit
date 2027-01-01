@@ -20,12 +20,10 @@
 <circle fill="#FFFFFF" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="-111" cy="-5" r="2"/>
 <path fill="#C86361" stroke="#78443F" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M-73 -23 Q-15 -36 33 -17 Q4 -21 -8 -19 Q-17 -13 -27 -20 L-45 -20 Q-59 -10 -73 -23Z"/>
 </g>
-<text x="417" y="57" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="29" text-anchor="start" font-weight="bold" font-style="normal" fill="#192832">Zebrafish Adult Kidney</text>
-<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M398,51 340,51 201,67"/>
-<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="201" cy="67" r="2.7"/>
-<text x="417" y="100" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#192832">After injury, renal interstitial cells (RICs) secrete PGE<tspan baseline-shift="sub" font-size="70%">2</tspan>,</text>
-<text x="417" y="139" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="21" text-anchor="start" font-weight="normal" font-style="normal" fill="#192832">promoting proliferation of renal progenitor cells (RPCs).</text>
-<line fill="none" stroke="#8AA2AC" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" x1="24" y1="175" x2="1036" y2="175"/>
+<text x="392" y="166" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#192832">Zebrafish Adult Kidney</text>
+<rect fill="none" stroke="#111619" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" x="10" y="184" width="1040" height="412" rx="0"/>
+<line fill="none" stroke="#111619" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" x1="104" y1="76" x2="10" y2="184"/>
+<line fill="none" stroke="#111619" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" x1="231" y1="73" x2="1050" y2="184"/>
 <text x="24" y="216" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#192832">A</text>
 <text x="56" y="216" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="23" text-anchor="start" font-weight="normal" font-style="normal" fill="#192832">Aggregation and Proliferation of RPCs</text>
 <text x="548" y="216" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="28" text-anchor="start" font-weight="bold" font-style="normal" fill="#192832">B</text>
@@ -328,36 +326,33 @@
 <ellipse fill="#355684" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="6" cy="20" rx="4" ry="2" transform="rotate(24 6 20)"/>
 <ellipse fill="#355684" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="22" cy="10" rx="4" ry="2" transform="rotate(88 22 10)"/>
 </g>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="290.079,320.43 288.323,327.987 280.593,328.652 277.571,321.506 283.434,316.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="281.079,345.43 279.323,352.987 271.593,353.652 268.571,346.506 274.434,341.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="312.079,364.43 310.323,371.987 302.593,372.652 299.571,365.506 305.434,360.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="324.079,341.43 322.323,348.987 314.593,349.652 311.571,342.506 317.434,337.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="343.079,324.43 341.323,331.987 333.593,332.652 330.571,325.506 336.434,320.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="362.079,346.43 360.323,353.987 352.593,354.652 349.571,347.506 355.434,342.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="388.079,366.43 386.323,373.987 378.593,374.652 375.571,367.506 381.434,362.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="320.079,313.43 318.323,320.987 310.593,321.652 307.571,314.506 313.434,309.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="290.079,327.43 288.323,334.987 280.593,335.652 277.571,328.506 283.434,323.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="276.079,349.43 274.323,356.987 266.593,357.652 263.571,350.506 269.434,345.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="306.079,347.43 304.323,354.987 296.593,355.652 293.571,348.506 299.434,343.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="328.079,364.43 326.323,371.987 318.593,372.652 315.571,365.506 321.434,360.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="298.079,371.43 296.323,378.987 288.593,379.652 285.571,372.506 291.434,367.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="364.079,335.43 362.323,342.987 354.593,343.652 351.571,336.506 357.434,331.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="386.079,352.43 384.323,359.987 376.593,360.652 373.571,353.506 379.434,348.424"/>
+<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="392.079,377.43 390.323,384.987 382.593,385.652 379.571,378.506 385.434,373.424"/>
 <polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="437.079,403.43 435.323,410.987 427.593,411.652 424.571,404.506 430.434,399.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="280.079,373.43 278.323,380.987 270.593,381.652 267.571,374.506 273.434,369.424"/>
-<polygon fill="#A4A8AD" stroke="#192832" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" points="340.079,368.43 338.323,375.987 330.593,376.652 327.571,369.506 333.434,364.424"/>
 <g id="Direction-37" transform="translate(0 0) rotate(0) scale(1 1)">
-<path fill="none" stroke="#111619" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" d="M301 314 Q336 337 348.216 371.903"/>
-<polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="350.0,377.0 339.227,365.18 351.051,361.042"/>
+<path fill="none" stroke="#111619" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" d="M322 324 L350.072 371.994"/>
+<polygon fill="#111619" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" points="353.0,377.0 339.213,366.754 350.828,359.96"/>
 </g>
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M186,270 224,270 278,280"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="278" cy="280" r="2.7"/>
 <text x="176" y="276" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="end" font-weight="normal" font-style="normal" fill="#168277">RIC</text>
 <text x="390" y="272" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">PGE<tspan baseline-shift="sub" font-size="70%">2</tspan></text>
-<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M387,282 362,296 337,327"/>
-<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="337" cy="327" r="2.7"/>
+<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M374,274 350,284 320,311"/>
+<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="320" cy="311" r="2.7"/>
 <text x="158" y="412" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#355684">RPC</text>
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M192,406 234,406 299,442"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="299" cy="442" r="2.7"/>
 <text x="249" y="559" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Mature nephron</text>
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M249,536 249,491"/>
 <circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="249" cy="491" r="2.7"/>
-<line fill="none" stroke="#B3C3C9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" x1="523" y1="244" x2="523" y2="562"/>
+<line fill="none" stroke="#111619" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" x1="530" y1="184" x2="530" y2="596"/>
 <text x="762" y="270" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">New nephron</text>
 <path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M701,279 673,292 664,310"/>
-<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="664" cy="310" r="2.7"/>
-<text x="806" y="559" font-family="&#x27;Times New Roman&#x27;,&#x27;Liberation Serif&#x27;,Times,serif" font-size="22" text-anchor="middle" font-weight="normal" font-style="normal" fill="#192832">Mature nephron</text>
-<path fill="none" stroke="#192832" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M806,536 806,491"/>
-<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="806" cy="491" r="2.7"/></svg>
+<circle fill="#192832" stroke="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" cx="664" cy="310" r="2.7"/></svg>

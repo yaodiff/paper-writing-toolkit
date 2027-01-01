@@ -87,7 +87,7 @@ Chu Ma、Seok Kim、Nicholas X. Fang，《[Far-field acoustic subwavelength imag
 |:---:|:---:|
 | [<img src="05-patterning/before.png" alt="应变传感阵列的六步加工原图" width="440">](05-patterning/before.png) | [<img src="05-patterning/after.png" alt="应变传感阵列的六步加工改绘" width="440">](05-patterning/after.png) |
 
-给六幅图编号，把基底名称移到图上方。最后一步拉开四层，沿引线就能区分两层互连、绝缘层和传感层。
+给六幅图编号，把基底名称移到图上方。最后一步拉开四层，沿引线就能区分两层互连、绝缘层和传感层。步骤号和第 6 步标题按论文正文补写，原图没有。
 
 [改绘版 PPTX](05-patterning/after.pptx) · [改绘版 SVG](05-patterning/after.svg) · 图 2a · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
@@ -296,7 +296,7 @@ Zhongjin Lin、Bhavin J. Shastri、Shangxuan Yu、Jingxiang Song、Yuntao Zhu、
 |:---:|:---:|
 | [<img src="16-browsing/before.png" alt="网页浏览与心境自评原图" width="440">](16-browsing/before.png) | [<img src="16-browsing/after.png" alt="网页浏览与心境自评改绘" width="440">](16-browsing/after.png) |
 
-把浏览、文本提取和算法评分放在一条线上，另用底部箭头连接自评问卷。两项研究的浏览时长和天数放在起点，方便核对实验安排。
+把浏览、文本提取和算法评分放在一条线上，另用底部箭头连接自评问卷。两项研究的浏览时长和天数放在起点，方便核对实验安排。时长、Mozilla Firefox 和段落文本的说明按论文图注补写，原图没有。
 
 [改绘版 PPTX](16-browsing/after.pptx) · [改绘版 SVG](16-browsing/after.svg) · 图 1 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
